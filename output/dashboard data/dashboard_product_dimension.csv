@@ -1,0 +1,21 @@
+product_category,product_name,product_id,product_type,launch_year
+Computing,Tablets,1,Home Appliances,2021
+Accessories,Adapters,2,Electronics,2020
+Accessories,Stands,3,Electronics,2017
+Home,TVs,4,Accessories,2016
+Mobile,Smartphones,5,Home Appliances,2019
+Mobile,Smart Watches,6,Electronics,2019
+Home,Smart Home Devices,7,Electronics,2022
+Computing,Monitors,8,Computing,2016
+Audio,Bluetooth Speakers,9,Electronics,2020
+Audio,Earbuds,10,Accessories,2018
+Home,Gaming Consoles,11,Computing,2021
+Accessories,Batteries,12,Computing,2022
+Computing,Laptops,13,Computing,2017
+Accessories,Cables,14,Accessories,2020
+Mobile,Chargers,15,Accessories,2016
+Audio,Wireless Headphones,16,Accessories,2018
+Mobile,Phone Cases,17,Computing,2021
+Audio,Soundbars,18,Home Appliances,2018
+Home,Cameras,19,Accessories,2017
+Computing,Desktop Computers,20,Accessories,2017

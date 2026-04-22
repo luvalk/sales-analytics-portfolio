@@ -1,0 +1,11 @@
+KPI,Value,Target,Status
+Total Revenue,"$864,358","$10,000,000",⚠️ Below Target
+Total Profit,"$220,128","$2,000,000",⚠️ Below Target
+Average Profit Margin,0.3%,20%,⚠️ Below Target
+Total Orders,950,"50,000",⚠️ Below Target
+Total Customers,948,"25,000",⚠️ Below Target
+Average Order Value,$910,$250,✅ Exceeded
+Return Rate,5.6%,<5%,⚠️ Above Target
+Customer Acquisition Cost,$91,$150,✅ Good
+Customer Lifetime Value,$2735,"$1,200",✅ Good
+Repeat Purchase Rate,0.2%,30%,⚠️ Low

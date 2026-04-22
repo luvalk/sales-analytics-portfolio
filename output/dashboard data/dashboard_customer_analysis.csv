@@ -1,0 +1,13 @@
+customer_tier,customer_segment,customer_count,total_revenue,total_profit,total_orders,avg_order_value,avg_profit_margin,revenue_per_customer
+Bronze,Consumer,484,97601.61,27139.43,485,201.62,0.28,201.66
+Bronze,Education,36,7118.24,2025.29,36,197.73,0.31,197.73
+Bronze,Enterprise,76,15800.06,4309.88,77,208.11,0.27,207.9
+Bronze,Small Business,121,23579.67,6770.7,121,194.87,0.28,194.87
+Gold,Consumer,118,489785.03,121282.64,121,4115.84,0.24,4150.72
+Gold,Education,10,32481.25,7684.31,10,3248.12,0.23,3248.12
+Gold,Enterprise,18,89198.36,22731.05,18,4955.46,0.24,4955.46
+Gold,Small Business,19,63136.96,16009.24,19,3323.0,0.25,3323.0
+Silver,Consumer,49,32582.54,8448.39,49,664.95,0.26,664.95
+Silver,Education,1,947.92,284.38,1,947.92,0.3,947.92
+Silver,Enterprise,7,4599.89,1394.11,7,657.13,0.31,657.13
+Silver,Small Business,10,7526.85,2048.76,10,752.68,0.27,752.68

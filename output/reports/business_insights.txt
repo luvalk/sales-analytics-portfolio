@@ -1,0 +1,38 @@
+🎯 **OVERALL PERFORMANCE**
+   • Total Revenue: $864,358.38
+   • Total Profit: $220,128.19
+   • Average Profit Margin: 0.3%
+   • Customer Base: 948 unique customers
+
+📦 **PRODUCT PERFORMANCE**
+   • **Star Product**: TVs
+     - Revenue: $325,181.08
+     - Profit Margin: 0.3%
+   • **Most Profitable**: Batteries (0.4% margin)
+
+🌍 **GEOGRAPHIC INSIGHTS**
+   • **Top Region**: North America
+     - Revenue: $373,690.81
+     - Profit Margin: 0.3%
+   • ⚠️ **Alert**: South Asia has 12.0% return rate
+
+👥 **CUSTOMER INSIGHTS**
+   • **Gold Customers** (165 customers):
+     - Generate 78.0% of total revenue
+     - Average order value: $4,063.87
+   • **Top Segment**: Consumer
+     - Revenue: $619,969.18
+     - Profit Margin: 0.3%
+
+📅 **SEASONAL TRENDS**
+   • Spring: $294,108.38 (34.0%)
+   • Winter: $217,763.52 (25.2%)
+   • Summer: $196,289.79 (22.7%)
+   • Fall: $156,196.68 (18.1%)
+
+💡 **STRATEGIC RECOMMENDATIONS**
+   1. **Double down on top products**: Focus marketing on star performers
+   2. **Optimize regional strategies**: Address high return regions
+   3. **Gold customer retention**: Enhance loyalty programs for top 10%
+   4. **Seasonal planning**: Allocate resources based on peak seasons
+   5. **Product bundling**: Combine high-margin accessories with core products

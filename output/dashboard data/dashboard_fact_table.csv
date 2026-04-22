@@ -1,0 +1,951 @@
+order_id,order_date,customer_id,country,region,product_category,product_name,quantity,unit_price,revenue,profit,profit_margin,customer_tier,customer_segment,is_returned,shipping_efficiency,avg_order_value,total_revenue,order_count
+ORD-115666,2018-01-04,CUST-72582,South Korea,Asia,Computing,Tablets,3.0,95.01,285.02,42.75,0.15,Bronze,Consumer,False,1.0,285.02,56747.87,1
+ORD-198532,2018-01-04,CUST-73156,China,Asia,Accessories,Adapters,4.0,71.87,287.47,114.99,0.4,Bronze,Consumer,False,0.0,287.47,56747.87,1
+ORD-236252,2018-01-05,CUST-37053,Japan,Asia,Accessories,Stands,2.0,39.42,78.83,31.53,0.4,Bronze,Consumer,False,2.0,78.83,56747.87,1
+ORD-205081,2018-01-09,CUST-99705,USA,North America,Home,TVs,5.0,2789.0,13945.01,4601.85,0.33,Gold,Consumer,False,3.0,13945.01,373690.81,1
+ORD-218713,2018-01-10,CUST-17744,USA,North America,Mobile,Smartphones,2.0,1132.25,2264.5,498.19,0.22,Gold,Consumer,False,1.0,2264.5,373690.81,1
+ORD-197520,2018-01-10,CUST-86940,Malaysia,Southeast Asia,Accessories,Adapters,2.0,31.15,62.3,24.92,0.4,Bronze,Consumer,True,1.0,62.3,70281.44,1
+ORD-248330,2018-01-12,CUST-74519,UK,Europe,Accessories,Adapters,2.0,25.7,51.4,20.56,0.4,Bronze,Consumer,False,1.0,51.4,250119.23,1
+ORD-130468,2018-01-13,CUST-14159,France,Europe,Mobile,Smart Watches,2.0,41.38,82.77,16.55,0.2,Bronze,Small Business,False,1.0,82.77,250119.23,1
+ORD-157244,2018-01-16,CUST-65163,Canada,North America,Mobile,Smart Watches,2.0,29.29,58.58,12.89,0.22,Bronze,Consumer,False,-1.0,58.58,373690.81,1
+ORD-249917,2018-01-17,CUST-88871,Canada,North America,Home,Smart Home Devices,5.0,235.79,1178.96,389.06,0.33,Gold,Consumer,False,0.0,1178.96,373690.81,1
+ORD-239078,2018-01-17,CUST-58461,Netherlands,Europe,Mobile,Smartphones,3.0,643.76,1931.28,386.26,0.2,Gold,Consumer,False,3.0,1931.28,250119.23,1
+ORD-167811,2018-01-17,CUST-91150,Japan,Asia,Computing,Monitors,3.0,64.2,192.59,28.89,0.15,Bronze,Consumer,False,-1.0,192.59,56747.87,1
+ORD-117840,2018-01-19,CUST-80928,USA,North America,Audio,Bluetooth Speakers,3.0,36.87,110.62,30.42,0.27,Bronze,Education,False,2.0,110.62,373690.81,1
+ORD-201373,2018-01-19,CUST-87983,USA,North America,Computing,Tablets,3.0,29.71,89.14,14.71,0.17,Bronze,Consumer,False,3.0,89.14,373690.81,1
+ORD-202438,2018-01-22,CUST-70238,USA,North America,Audio,Earbuds,3.0,96.17,288.52,79.34,0.27,Bronze,Consumer,True,3.0,288.52,373690.81,1
+ORD-204781,2018-01-23,CUST-77615,USA,North America,Home,Gaming Consoles,4.0,99.01,396.03,130.69,0.33,Bronze,Small Business,False,1.0,396.03,373690.81,1
+ORD-150188,2018-01-24,CUST-10708,USA,North America,Computing,Tablets,3.0,86.17,258.51,42.65,0.16,Bronze,Enterprise,False,0.0,258.51,373690.81,1
+ORD-146030,2018-01-25,CUST-47073,USA,North America,Audio,Bluetooth Speakers,4.0,56.49,225.95,62.14,0.28,Bronze,Consumer,False,3.0,225.95,373690.81,1
+ORD-234582,2018-01-25,CUST-45502,Singapore,Southeast Asia,Mobile,Smartphones,2.0,464.93,929.86,185.97,0.2,Silver,Consumer,False,2.0,929.86,70281.44,1
+ORD-144647,2018-01-30,CUST-84222,South Korea,Asia,Home,Smart Home Devices,1.0,479.07,479.07,143.72,0.3,Bronze,Consumer,False,1.0,479.07,56747.87,1
+ORD-196614,2018-01-30,CUST-49271,Germany,Europe,Mobile,Smartphones,3.0,557.53,1672.6,367.97,0.22,Gold,Consumer,False,3.0,1672.6,250119.23,1
+ORD-241961,2018-02-01,CUST-75935,USA,North America,Accessories,Batteries,3.0,46.27,138.81,61.08,0.44,Bronze,Consumer,True,1.0,138.81,373690.81,1
+ORD-245976,2018-02-01,CUST-24871,Netherlands,Europe,Accessories,Adapters,1.0,22.65,22.65,9.06,0.4,Bronze,Consumer,True,0.0,22.65,250119.23,1
+ORD-240113,2018-02-02,CUST-63326,UK,Europe,Accessories,Batteries,4.0,43.93,175.73,70.29,0.4,Bronze,Small Business,False,-1.0,175.73,250119.23,1
+ORD-210063,2018-02-04,CUST-74806,China,Asia,Home,TVs,2.0,1750.25,3500.5,1050.15,0.3,Gold,Consumer,False,0.0,3500.5,56747.87,1
+ORD-175078,2018-02-04,CUST-74149,USA,North America,Home,Smart Home Devices,2.0,429.47,858.94,283.45,0.33,Silver,Consumer,False,1.0,858.94,373690.81,1
+ORD-236098,2018-02-08,CUST-56947,Canada,North America,Computing,Laptops,4.0,1102.97,4411.9,727.96,0.16,Gold,Consumer,True,2.0,4411.9,373690.81,1
+ORD-203876,2018-02-09,CUST-96482,Japan,Asia,Accessories,Batteries,1.0,36.0,36.0,14.4,0.4,Bronze,Small Business,True,-1.0,36.0,56747.87,1
+ORD-163780,2018-02-12,CUST-87626,Italy,Europe,Accessories,Cables,5.0,80.87,404.36,161.75,0.4,Bronze,Consumer,False,1.0,404.36,250119.23,1
+ORD-154329,2018-02-15,CUST-16575,Canada,North America,Mobile,Smart Watches,1.0,96.0,96.0,21.12,0.22,Bronze,Consumer,False,2.0,96.0,373690.81,1
+ORD-249983,2018-02-20,CUST-92702,UK,Europe,Audio,Bluetooth Speakers,4.0,51.22,204.89,51.22,0.25,Bronze,Consumer,False,0.0,204.89,250119.23,1
+ORD-196398,2018-02-20,CUST-59080,Germany,Europe,Mobile,Smart Watches,3.0,92.82,278.45,61.26,0.22,Bronze,Consumer,False,-1.0,278.45,250119.23,1
+ORD-127145,2018-02-25,CUST-19155,USA,North America,Audio,Bluetooth Speakers,1.0,35.42,35.42,9.74,0.27,Bronze,Consumer,False,1.0,35.42,373690.81,1
+ORD-167233,2018-02-27,CUST-29679,USA,North America,Audio,Bluetooth Speakers,1.0,68.31,68.31,18.79,0.28,Bronze,Consumer,False,-1.0,68.31,373690.81,1
+ORD-102071,2018-02-27,CUST-40139,USA,North America,Mobile,Chargers,4.0,86.05,344.19,75.72,0.22,Bronze,Enterprise,False,1.0,344.19,373690.81,1
+ORD-141493,2018-03-09,CUST-95590,USA,North America,Home,Gaming Consoles,4.0,59.98,239.93,79.18,0.33,Bronze,Consumer,False,0.0,239.93,373690.81,1
+ORD-126882,2018-03-10,CUST-93627,UK,Europe,Audio,Wireless Headphones,3.0,269.94,809.81,202.45,0.25,Silver,Enterprise,False,0.0,809.81,250119.23,1
+ORD-155874,2018-03-15,CUST-41791,Japan,Asia,Mobile,Smartphones,6.0,314.37,1886.23,377.25,0.2,Gold,Consumer,False,0.0,1886.23,56747.87,1
+ORD-216686,2018-03-22,CUST-20849,Brazil,South America,Mobile,Smartphones,3.0,363.6,1090.79,218.16,0.2,Gold,Consumer,False,1.0,1090.79,9366.88,1
+ORD-143014,2018-03-23,CUST-85830,Canada,North America,Mobile,Phone Cases,3.0,41.07,123.21,27.11,0.22,Bronze,Consumer,False,3.0,123.21,373690.81,1
+ORD-229824,2018-03-24,CUST-25033,USA,North America,Audio,Soundbars,2.0,56.59,113.18,31.13,0.28,Bronze,Enterprise,False,-1.0,113.18,373690.81,1
+ORD-199669,2018-03-26,CUST-89326,UK,Europe,Mobile,Smartphones,5.0,418.09,2090.43,418.09,0.2,Gold,Consumer,False,0.0,2090.43,250119.23,1
+ORD-158027,2018-03-26,CUST-37230,Brazil,South America,Home,Smart Home Devices,4.0,466.46,1865.86,559.76,0.3,Gold,Consumer,False,1.0,1865.86,9366.88,1
+ORD-108341,2018-03-26,CUST-36153,UK,Europe,Mobile,Smart Watches,3.0,57.31,171.94,34.39,0.2,Bronze,Consumer,False,1.0,171.94,250119.23,1
+ORD-159611,2018-03-28,CUST-95771,Canada,North America,Mobile,Phone Cases,1.0,51.52,51.52,11.34,0.22,Bronze,Enterprise,False,1.0,51.52,373690.81,1
+ORD-213529,2018-03-31,CUST-88406,UK,Europe,Mobile,Chargers,2.0,56.75,113.5,22.7,0.2,Bronze,Consumer,False,3.0,113.5,250119.23,1
+ORD-231922,2018-03-31,CUST-19596,USA,North America,Computing,Monitors,1.0,87.26,87.26,14.4,0.17,Bronze,Small Business,False,-1.0,87.26,373690.81,1
+ORD-141258,2018-04-04,CUST-40154,China,Asia,Mobile,Phone Cases,3.0,55.04,165.13,33.03,0.2,Bronze,Consumer,False,2.0,165.13,56747.87,1
+ORD-168283,2018-04-05,CUST-28022,UK,Europe,Mobile,Smartphones,4.0,865.72,3462.89,692.58,0.2,Gold,Consumer,False,1.0,3462.89,250119.23,1
+ORD-215654,2018-04-06,CUST-70686,USA,North America,Home,Cameras,2.0,94.8,189.6,62.57,0.33,Bronze,Consumer,False,3.0,189.6,373690.81,1
+ORD-228764,2018-04-08,CUST-46862,USA,North America,Mobile,Smart Watches,2.0,94.93,189.86,41.77,0.22,Bronze,Consumer,False,1.0,189.86,373690.81,1
+ORD-189863,2018-04-09,CUST-65334,Canada,North America,Accessories,Stands,2.0,67.46,134.92,59.37,0.44,Bronze,Small Business,False,0.0,134.92,373690.81,1
+ORD-190726,2018-04-11,CUST-81299,USA,North America,Computing,Tablets,2.0,88.4,176.8,29.17,0.16,Bronze,Consumer,False,2.0,176.8,373690.81,1
+ORD-153009,2018-04-13,CUST-58343,USA,North America,Computing,Laptops,1.0,1077.93,1077.93,177.86,0.17,Gold,Enterprise,False,-1.0,1077.93,373690.81,1
+ORD-204175,2018-04-13,CUST-82772,USA,North America,Home,TVs,2.0,1979.22,3958.43,1306.28,0.33,Gold,Consumer,False,0.0,3958.43,373690.81,1
+ORD-202847,2018-04-15,CUST-69429,Italy,Europe,Accessories,Cables,4.0,69.29,277.17,110.87,0.4,Bronze,Consumer,False,1.0,277.17,250119.23,1
+ORD-141678,2018-04-21,CUST-33149,USA,North America,Accessories,Cables,4.0,97.89,391.55,172.28,0.44,Bronze,Enterprise,False,2.0,391.55,373690.81,1
+ORD-223514,2018-04-25,CUST-39065,USA,North America,Computing,Monitors,4.0,24.28,97.14,16.03,0.17,Bronze,Consumer,False,0.0,97.14,373690.81,1
+ORD-240219,2018-04-27,CUST-13645,UK,Europe,Audio,Earbuds,5.0,45.82,229.09,57.27,0.25,Bronze,Small Business,False,1.0,229.09,250119.23,1
+ORD-203668,2018-05-09,CUST-41893,USA,North America,Home,TVs,4.0,722.47,2889.88,953.66,0.33,Gold,Small Business,False,2.0,2889.88,373690.81,1
+ORD-179101,2018-05-09,CUST-15168,USA,North America,Accessories,Adapters,3.0,27.83,83.49,36.74,0.44,Bronze,Consumer,False,-1.0,83.49,373690.81,1
+ORD-234975,2018-05-10,CUST-52067,Japan,Asia,Mobile,Smartphones,4.0,363.34,1453.37,290.67,0.2,Gold,Enterprise,False,2.0,1453.37,56747.87,1
+ORD-152888,2018-05-10,CUST-12034,South Korea,Asia,Home,TVs,2.0,1347.7,2695.39,808.62,0.3,Gold,Consumer,False,3.0,2695.39,56747.87,1
+ORD-199939,2018-05-12,CUST-99962,France,Europe,Home,Cameras,2.0,74.73,149.47,44.84,0.3,Bronze,Small Business,True,2.0,149.47,250119.23,1
+ORD-189820,2018-05-13,CUST-12269,Canada,North America,Accessories,Cables,2.0,86.17,172.34,75.83,0.44,Bronze,Consumer,True,2.0,172.34,373690.81,1
+ORD-150318,2018-05-14,CUST-99984,Germany,Europe,Accessories,Stands,1.0,66.42,66.42,29.23,0.44,Bronze,Consumer,False,3.0,66.42,250119.23,1
+ORD-199178,2018-05-15,CUST-35188,USA,North America,Home,TVs,1.0,434.31,434.31,143.32,0.33,Bronze,Small Business,False,3.0,434.31,373690.81,1
+ORD-129318,2018-05-16,CUST-83753,Germany,Europe,Audio,Bluetooth Speakers,4.0,25.67,102.67,28.23,0.27,Bronze,Consumer,False,1.0,102.67,250119.23,1
+ORD-198711,2018-05-20,CUST-50769,USA,North America,Accessories,Adapters,2.0,37.75,75.49,33.22,0.44,Bronze,Consumer,False,0.0,75.49,373690.81,1
+ORD-136675,2018-05-21,CUST-40021,USA,North America,Home,TVs,4.0,2858.05,11432.2,3772.63,0.33,Gold,Consumer,False,-1.0,11432.2,373690.81,1
+ORD-165093,2018-05-28,CUST-77509,Canada,North America,Accessories,Adapters,8.0,95.56,764.49,336.38,0.44,Silver,Consumer,False,1.0,764.49,373690.81,1
+ORD-104878,2018-05-29,CUST-32630,USA,North America,Home,TVs,4.0,1525.29,6101.16,2013.38,0.33,Gold,Education,False,1.0,6101.16,373690.81,1
+ORD-158110,2018-05-30,CUST-40697,Vietnam,Southeast Asia,Mobile,Phone Cases,4.0,58.7,234.79,46.96,0.2,Bronze,Enterprise,False,2.0,234.79,70281.44,1
+ORD-157280,2018-06-01,CUST-56039,Germany,Europe,Home,TVs,5.0,1997.94,9989.68,3296.59,0.33,Gold,Enterprise,False,2.0,9989.68,250119.23,1
+ORD-198195,2018-06-01,CUST-22598,Germany,Europe,Computing,Tablets,1.0,78.97,78.97,13.03,0.16,Bronze,Consumer,False,1.0,78.97,250119.23,1
+ORD-107321,2018-06-04,CUST-67770,Germany,Europe,Computing,Laptops,2.0,1199.81,2399.62,395.94,0.17,Gold,Consumer,False,3.0,2399.62,250119.23,1
+ORD-201380,2018-06-07,CUST-36529,Netherlands,Europe,Computing,Monitors,3.0,77.64,232.92,34.94,0.15,Bronze,Consumer,False,2.0,232.92,250119.23,1
+ORD-177363,2018-06-12,CUST-26976,USA,North America,Audio,Wireless Headphones,3.0,296.58,889.75,244.68,0.27,Silver,Consumer,False,3.0,889.75,373690.81,1
+ORD-109459,2018-06-16,CUST-14190,Malaysia,Southeast Asia,Audio,Soundbars,6.0,99.33,595.96,148.99,0.25,Silver,Consumer,False,1.0,595.96,70281.44,1
+ORD-141483,2018-06-17,CUST-46699,Spain,Europe,Mobile,Phone Cases,5.0,23.21,116.07,23.21,0.2,Bronze,Small Business,False,3.0,116.07,250119.23,1
+ORD-118349,2018-06-19,CUST-39749,Canada,North America,Audio,Soundbars,2.0,40.6,81.2,22.33,0.27,Bronze,Consumer,False,-1.0,81.2,373690.81,1
+ORD-175843,2018-06-22,CUST-15152,Japan,Asia,Accessories,Cables,1.0,92.31,92.31,36.92,0.4,Bronze,Small Business,False,-1.0,92.31,56747.87,1
+ORD-190202,2018-06-24,CUST-10553,Brazil,South America,Mobile,Smartphones,3.0,1134.43,3403.28,680.66,0.2,Gold,Consumer,True,0.0,3403.28,9366.88,1
+ORD-166585,2018-06-26,CUST-21842,USA,North America,Mobile,Chargers,3.0,24.02,72.07,15.86,0.22,Bronze,Consumer,False,0.0,72.07,373690.81,1
+ORD-219166,2018-06-27,CUST-42667,Germany,Europe,Audio,Wireless Headphones,2.0,101.97,203.94,56.08,0.27,Bronze,Small Business,False,3.0,203.94,250119.23,1
+ORD-107255,2018-06-28,CUST-33079,Mexico,Latin America,Home,Smart Home Devices,4.0,77.33,309.31,92.79,0.3,Bronze,Small Business,False,0.0,309.31,32549.43,1
+ORD-219290,2018-07-07,CUST-17159,Canada,North America,Mobile,Smart Watches,5.0,71.33,356.67,78.47,0.22,Bronze,Consumer,False,3.0,356.67,373690.81,1
+ORD-217427,2018-07-11,CUST-41760,USA,North America,Accessories,Batteries,4.0,40.37,161.5,71.06,0.44,Bronze,Consumer,False,0.0,161.5,373690.81,1
+ORD-125245,2018-07-13,CUST-65657,Canada,North America,Accessories,Adapters,4.0,66.92,267.69,117.78,0.44,Bronze,Consumer,False,3.0,267.69,373690.81,1
+ORD-186738,2018-07-16,CUST-36071,Mexico,Latin America,Mobile,Smart Watches,1.0,58.7,58.7,11.74,0.2,Bronze,Consumer,False,-1.0,58.7,32549.43,1
+ORD-191083,2018-07-18,CUST-69775,France,Europe,Audio,Earbuds,3.0,94.53,283.58,70.9,0.25,Bronze,Consumer,False,3.0,283.58,250119.23,1
+ORD-198022,2018-07-27,CUST-71863,Canada,North America,Computing,Monitors,1.0,67.72,67.72,11.17,0.16,Bronze,Consumer,False,2.0,67.72,373690.81,1
+ORD-157838,2018-07-28,CUST-16315,Netherlands,Europe,Audio,Bluetooth Speakers,1.0,33.85,33.85,8.46,0.25,Bronze,Consumer,False,2.0,33.85,250119.23,1
+ORD-167284,2018-07-29,CUST-16943,USA,North America,Mobile,Smartphones,1.0,1053.83,1053.83,231.84,0.22,Gold,Small Business,False,0.0,1053.83,373690.81,1
+ORD-129531,2018-08-01,CUST-49169,Canada,North America,Home,TVs,3.0,1375.64,4126.92,1361.88,0.33,Gold,Enterprise,False,-1.0,4126.92,373690.81,1
+ORD-173453,2018-08-02,CUST-23440,Canada,North America,Audio,Wireless Headphones,3.0,146.54,439.63,120.9,0.28,Bronze,Consumer,False,1.0,439.63,373690.81,1
+ORD-194808,2018-08-06,CUST-87439,UK,Europe,Accessories,Adapters,4.0,58.52,234.08,93.63,0.4,Bronze,Consumer,False,2.0,234.08,250119.23,1
+ORD-115838,2018-08-07,CUST-23442,USA,North America,Audio,Earbuds,7.0,56.31,394.17,108.4,0.28,Bronze,Consumer,False,2.0,394.17,373690.81,1
+ORD-200418,2018-08-07,CUST-32636,USA,North America,Home,Smart Home Devices,6.0,124.01,744.06,245.54,0.33,Silver,Small Business,False,1.0,744.06,373690.81,1
+ORD-147200,2018-08-08,CUST-92502,Germany,Europe,Accessories,Stands,1.0,56.24,56.24,24.75,0.44,Bronze,Consumer,False,2.0,56.24,250119.23,1
+ORD-124803,2018-08-09,CUST-44721,USA,North America,Computing,Desktop Computers,2.0,32.04,64.08,10.57,0.16,Bronze,Enterprise,False,1.0,64.08,373690.81,1
+ORD-199982,2018-08-10,CUST-57431,UK,Europe,Home,Gaming Consoles,6.0,79.08,474.49,142.35,0.3,Bronze,Enterprise,False,2.0,474.49,250119.23,1
+ORD-221406,2018-08-10,CUST-30483,Canada,North America,Accessories,Stands,2.0,44.3,88.6,38.98,0.44,Bronze,Consumer,False,0.0,88.6,373690.81,1
+ORD-142210,2018-08-13,CUST-37889,Japan,Asia,Computing,Monitors,4.0,91.92,367.66,55.15,0.15,Bronze,Small Business,False,1.0,367.66,56747.87,1
+ORD-121271,2018-08-14,CUST-76255,USA,North America,Computing,Tablets,2.0,28.35,56.7,9.35,0.16,Bronze,Consumer,True,3.0,56.7,373690.81,1
+ORD-232910,2018-08-16,CUST-50496,Canada,North America,Mobile,Smart Watches,7.0,63.24,442.69,97.39,0.22,Bronze,Education,False,3.0,442.69,373690.81,1
+ORD-216889,2018-08-17,CUST-30094,USA,North America,Accessories,Batteries,7.0,32.87,230.06,101.22,0.44,Bronze,Education,False,1.0,230.06,373690.81,1
+ORD-139344,2018-08-18,CUST-32625,South Korea,Asia,Mobile,Smartphones,6.0,561.08,3366.46,673.29,0.2,Gold,Consumer,False,2.0,3366.46,56747.87,1
+ORD-226741,2018-08-20,CUST-29105,UK,Europe,Accessories,Batteries,3.0,34.4,103.2,41.28,0.4,Bronze,Consumer,False,-1.0,103.2,250119.23,1
+ORD-120216,2018-08-20,CUST-90234,UK,Europe,Audio,Bluetooth Speakers,4.0,54.42,217.68,54.42,0.25,Bronze,Consumer,False,0.0,217.68,250119.23,1
+ORD-168257,2018-08-21,CUST-24548,USA,North America,Audio,Bluetooth Speakers,2.0,91.14,182.28,50.13,0.28,Bronze,Consumer,False,2.0,182.28,373690.81,1
+ORD-133404,2018-08-22,CUST-42146,South Korea,Asia,Computing,Laptops,1.0,1852.88,1852.88,277.93,0.15,Gold,Consumer,False,1.0,1852.88,56747.87,1
+ORD-158030,2018-08-23,CUST-36668,Canada,North America,Accessories,Stands,3.0,54.11,162.34,71.43,0.44,Bronze,Consumer,False,0.0,162.34,373690.81,1
+ORD-157555,2018-08-24,CUST-74336,Mexico,Latin America,Computing,Tablets,2.0,47.28,94.56,14.18,0.15,Bronze,Consumer,False,-1.0,94.56,32549.43,1
+ORD-207921,2018-08-25,CUST-33155,France,Europe,Home,Smart Home Devices,3.0,110.72,332.15,99.64,0.3,Bronze,Small Business,False,0.0,332.15,250119.23,1
+ORD-153058,2018-08-26,CUST-29686,UK,Europe,Accessories,Cables,7.0,67.74,474.21,189.68,0.4,Bronze,Consumer,False,3.0,474.21,250119.23,1
+ORD-131587,2018-08-28,CUST-79540,Japan,Asia,Accessories,Batteries,4.0,78.67,314.68,125.87,0.4,Bronze,Small Business,False,2.0,314.68,56747.87,1
+ORD-197011,2018-08-30,CUST-50833,USA,North America,Computing,Tablets,1.0,66.15,66.15,10.91,0.16,Bronze,Consumer,False,1.0,66.15,373690.81,1
+ORD-192106,2018-08-30,CUST-31647,UAE,Middle East,Computing,Tablets,3.0,92.74,278.21,41.73,0.15,Bronze,Consumer,False,-1.0,278.21,12357.53,1
+ORD-140168,2018-08-30,CUST-26775,UK,Europe,Audio,Soundbars,2.0,91.57,183.13,45.78,0.25,Bronze,Small Business,False,3.0,183.13,250119.23,1
+ORD-181716,2018-09-05,CUST-74239,USA,North America,Home,Gaming Consoles,2.0,96.2,192.4,63.49,0.33,Bronze,Consumer,False,0.0,192.4,373690.81,1
+ORD-235636,2018-09-07,CUST-59032,USA,North America,Audio,Earbuds,3.0,53.95,161.84,44.51,0.28,Bronze,Consumer,False,-1.0,161.84,373690.81,1
+ORD-130174,2018-09-08,CUST-86007,USA,North America,Audio,Earbuds,3.0,69.5,208.5,57.34,0.28,Bronze,Consumer,False,1.0,208.5,373690.81,1
+ORD-191388,2018-09-12,CUST-67411,Canada,North America,Home,Cameras,5.0,90.71,453.55,149.67,0.33,Bronze,Consumer,False,1.0,453.55,373690.81,1
+ORD-164066,2018-09-13,CUST-55990,USA,North America,Audio,Wireless Headphones,4.0,153.86,615.43,169.24,0.27,Silver,Enterprise,False,0.0,615.43,373690.81,1
+ORD-195895,2018-09-14,CUST-25921,UK,Europe,Home,Smart Home Devices,6.0,333.09,1998.54,599.56,0.3,Gold,Consumer,False,-1.0,1998.54,250119.23,1
+ORD-204158,2018-09-15,CUST-36947,USA,North America,Audio,Bluetooth Speakers,3.0,25.99,77.96,21.44,0.28,Bronze,Consumer,False,3.0,77.96,373690.81,1
+ORD-168559,2018-09-16,CUST-95061,Canada,North America,Mobile,Phone Cases,1.0,27.64,27.64,6.08,0.22,Bronze,Small Business,False,3.0,27.64,373690.81,1
+ORD-237737,2018-09-20,CUST-67197,Italy,Europe,Mobile,Smartphones,3.0,974.96,2924.88,584.98,0.2,Gold,Small Business,False,1.0,2924.88,250119.23,1
+ORD-215706,2018-09-20,CUST-91155,Canada,North America,Computing,Tablets,5.0,96.61,483.06,79.71,0.17,Bronze,Consumer,False,3.0,483.06,373690.81,1
+ORD-168566,2018-09-21,CUST-61381,Germany,Europe,Mobile,Smartphones,1.0,403.12,403.12,88.69,0.22,Bronze,Enterprise,False,1.0,403.12,250119.23,1
+ORD-228011,2018-09-23,CUST-65599,USA,North America,Audio,Bluetooth Speakers,3.0,44.82,134.45,36.97,0.27,Bronze,Small Business,False,3.0,134.45,373690.81,1
+ORD-213829,2018-09-28,CUST-96711,Italy,Europe,Accessories,Stands,4.0,27.72,110.9,44.36,0.4,Bronze,Small Business,False,2.0,110.9,250119.23,1
+ORD-212366,2018-09-30,CUST-94799,USA,North America,Home,TVs,2.0,1218.93,2437.86,804.49,0.33,Gold,Consumer,False,-1.0,2437.86,373690.81,1
+ORD-142061,2018-10-05,CUST-63805,USA,North America,Home,TVs,2.0,969.28,1938.56,639.72,0.33,Gold,Small Business,False,2.0,1938.56,373690.81,1
+ORD-196934,2018-10-07,CUST-31378,Spain,Europe,Mobile,Smartphones,3.0,338.87,1016.61,203.32,0.2,Gold,Small Business,False,3.0,1016.61,250119.23,1
+ORD-124033,2018-10-08,CUST-92432,UK,Europe,Home,Gaming Consoles,4.0,41.41,165.66,49.7,0.3,Bronze,Enterprise,False,0.0,165.66,250119.23,1
+ORD-237024,2018-10-09,CUST-55868,France,Europe,Audio,Soundbars,3.0,99.63,298.89,74.72,0.25,Bronze,Consumer,False,-1.0,298.89,250119.23,1
+ORD-129972,2018-10-10,CUST-37492,USA,North America,Home,TVs,5.0,1697.9,8489.48,2801.53,0.33,Gold,Consumer,False,-1.0,8489.48,373690.81,1
+ORD-209110,2018-10-12,CUST-69118,Canada,North America,Accessories,Adapters,2.0,39.73,79.47,34.97,0.44,Bronze,Consumer,False,1.0,79.47,373690.81,1
+ORD-169883,2018-10-13,CUST-95016,Germany,Europe,Home,TVs,2.0,999.87,1999.74,659.92,0.33,Gold,Consumer,False,3.0,1999.74,250119.23,1
+ORD-134965,2018-10-21,CUST-53366,Brazil,South America,Audio,Soundbars,1.0,68.61,68.61,17.15,0.25,Bronze,Enterprise,False,3.0,68.61,9366.88,1
+ORD-113240,2018-10-22,CUST-66591,UK,Europe,Computing,Tablets,3.0,81.02,243.07,36.46,0.15,Bronze,Consumer,False,0.0,243.07,250119.23,1
+ORD-149687,2018-10-22,CUST-34496,USA,North America,Accessories,Batteries,3.0,76.68,230.05,101.22,0.44,Bronze,Education,False,1.0,230.05,373690.81,1
+ORD-244278,2018-10-22,CUST-64759,France,Europe,Audio,Soundbars,5.0,67.72,338.61,84.65,0.25,Bronze,Consumer,False,-1.0,338.61,250119.23,1
+ORD-112581,2018-10-23,CUST-14307,USA,North America,Computing,Monitors,7.0,55.11,385.79,63.65,0.16,Bronze,Consumer,False,0.0,385.79,373690.81,1
+ORD-216661,2018-10-25,CUST-88524,UAE,Middle East,Accessories,Cables,1.0,93.84,93.84,37.53,0.4,Bronze,Consumer,False,2.0,93.84,12357.53,1
+ORD-225077,2018-10-27,CUST-27628,UK,Europe,Computing,Monitors,3.0,70.67,212.02,31.8,0.15,Bronze,Consumer,False,1.0,212.02,250119.23,1
+ORD-220939,2018-10-28,CUST-16933,Spain,Europe,Accessories,Stands,2.0,81.39,162.79,65.12,0.4,Bronze,Consumer,False,0.0,162.79,250119.23,1
+ORD-187992,2018-10-29,CUST-31196,USA,North America,Mobile,Smart Watches,2.0,80.11,160.22,35.25,0.22,Bronze,Consumer,True,1.0,160.22,373690.81,1
+ORD-152001,2018-10-31,CUST-22570,Canada,North America,Accessories,Adapters,1.0,57.6,57.6,25.35,0.44,Bronze,Enterprise,False,-1.0,57.6,373690.81,1
+ORD-185378,2018-10-31,CUST-91195,Canada,North America,Mobile,Smartphones,5.0,897.43,4487.15,987.17,0.22,Gold,Small Business,False,1.0,4487.15,373690.81,1
+ORD-172339,2018-10-31,CUST-24389,USA,North America,Computing,Monitors,4.0,71.26,285.05,47.03,0.16,Bronze,Consumer,False,2.0,285.05,373690.81,1
+ORD-204667,2018-11-02,CUST-14688,France,Europe,Home,Cameras,3.0,61.61,184.83,55.45,0.3,Bronze,Enterprise,False,-1.0,184.83,250119.23,1
+ORD-232900,2018-11-04,CUST-36858,Canada,North America,Computing,Laptops,2.0,727.16,1454.32,239.96,0.16,Gold,Consumer,True,1.0,1454.32,373690.81,1
+ORD-230664,2018-11-05,CUST-88491,Germany,Europe,Home,Smart Home Devices,1.0,276.98,276.98,91.4,0.33,Bronze,Small Business,False,0.0,276.98,250119.23,1
+ORD-144018,2018-11-08,CUST-75290,Canada,North America,Computing,Desktop Computers,4.0,54.25,216.98,35.8,0.16,Bronze,Consumer,False,2.0,216.98,373690.81,1
+ORD-218434,2018-11-09,CUST-12629,Canada,North America,Mobile,Smart Watches,1.0,44.73,44.73,9.84,0.22,Bronze,Small Business,False,2.0,44.73,373690.81,1
+ORD-119697,2018-11-16,CUST-35227,UK,Europe,Mobile,Smart Watches,2.0,61.12,122.24,24.45,0.2,Bronze,Consumer,False,1.0,122.24,250119.23,1
+ORD-193934,2018-11-18,CUST-75373,Canada,North America,Home,Cameras,2.0,26.78,53.56,17.67,0.33,Bronze,Consumer,False,2.0,53.56,373690.81,1
+ORD-200884,2018-11-20,CUST-42620,Canada,North America,Accessories,Batteries,2.0,38.85,77.7,34.19,0.44,Bronze,Consumer,False,0.0,77.7,373690.81,1
+ORD-126203,2018-11-20,CUST-20155,India,South Asia,Accessories,Adapters,1.0,82.99,82.99,33.19,0.4,Bronze,Consumer,False,2.0,82.99,27200.41,1
+ORD-240147,2018-11-22,CUST-94739,Australia,Oceania,Home,Gaming Consoles,6.0,80.31,481.85,144.55,0.3,Bronze,Consumer,False,1.0,481.85,32044.77,1
+ORD-188782,2018-11-25,CUST-16789,USA,North America,Mobile,Smart Watches,3.0,68.2,204.61,45.01,0.22,Bronze,Education,False,1.0,204.61,373690.81,1
+ORD-242944,2018-11-26,CUST-28529,Canada,North America,Accessories,Stands,4.0,94.88,379.53,166.99,0.44,Bronze,Enterprise,False,-1.0,379.53,373690.81,1
+ORD-227324,2018-11-26,CUST-44535,USA,North America,Accessories,Cables,2.0,96.02,192.05,84.5,0.44,Bronze,Consumer,False,-1.0,192.05,373690.81,1
+ORD-177615,2018-11-27,CUST-83502,Mexico,Latin America,Home,TVs,4.0,2862.75,11451.01,3435.3,0.3,Gold,Consumer,False,3.0,11451.01,32549.43,1
+ORD-227035,2018-12-03,CUST-41872,USA,North America,Accessories,Batteries,3.0,38.78,116.33,51.18,0.44,Bronze,Small Business,False,2.0,116.33,373690.81,1
+ORD-169047,2018-12-09,CUST-21996,USA,North America,Home,Cameras,4.0,78.23,312.92,103.26,0.33,Bronze,Consumer,False,-1.0,312.92,373690.81,1
+ORD-183909,2018-12-13,CUST-58078,USA,North America,Audio,Wireless Headphones,2.0,228.14,456.29,125.48,0.28,Bronze,Small Business,False,1.0,456.29,373690.81,1
+ORD-193111,2018-12-16,CUST-64284,Brazil,South America,Audio,Earbuds,2.0,65.1,130.21,32.55,0.25,Bronze,Enterprise,False,1.0,130.21,9366.88,1
+ORD-154033,2018-12-17,CUST-92907,Canada,North America,Mobile,Chargers,1.0,27.03,27.03,5.95,0.22,Bronze,Enterprise,False,0.0,27.03,373690.81,1
+ORD-120590,2018-12-22,CUST-91266,Canada,North America,Accessories,Stands,2.0,34.59,69.18,30.44,0.44,Bronze,Education,False,3.0,69.18,373690.81,1
+ORD-116622,2019-01-04,CUST-96872,Canada,North America,Accessories,Cables,3.0,40.75,134.48600000000002,59.18,0.44,Bronze,Education,False,3.0,134.49,373690.81,1
+ORD-111830,2019-01-05,CUST-66839,USA,North America,Audio,Bluetooth Speakers,3.0,69.01,227.73300000000003,62.623000000000005,0.27,Bronze,Consumer,False,2.0,227.73,373690.81,1
+ORD-215960,2019-01-10,CUST-90980,USA,North America,Computing,Desktop Computers,4.0,37.82,166.43000000000004,27.456000000000003,0.16,Bronze,Consumer,False,-1.0,166.43,373690.81,1
+ORD-153067,2019-01-11,CUST-14201,USA,North America,Audio,Earbuds,2.0,39.39,86.66900000000001,23.837000000000003,0.28,Bronze,Consumer,False,2.0,86.67,373690.81,1
+ORD-105954,2019-01-11,CUST-86138,Germany,Europe,Accessories,Cables,3.0,22.41,73.964,32.549,0.44,Bronze,Small Business,False,0.0,73.96,250119.23,1
+ORD-147253,2019-01-11,CUST-83801,USA,North America,Audio,Bluetooth Speakers,3.0,90.42,298.386,82.06,0.28,Bronze,Small Business,False,3.0,298.39,373690.81,1
+ORD-211114,2019-01-13,CUST-23929,UK,Europe,Home,TVs,2.0,430.88,947.925,284.383,0.3,Silver,Education,False,2.0,947.92,250119.23,1
+ORD-172763,2019-01-14,CUST-66874,USA,North America,Audio,Earbuds,3.0,35.52,117.216,32.230000000000004,0.27,Bronze,Small Business,False,0.0,117.22,373690.81,1
+ORD-182026,2019-01-19,CUST-84986,USA,North America,Computing,Tablets,2.0,53.9,118.56900000000002,19.569,0.17,Bronze,Small Business,False,2.0,118.57,373690.81,1
+ORD-145218,2019-01-25,CUST-40822,UK,Europe,Accessories,Batteries,2.0,24.8,54.56000000000001,21.824,0.4,Bronze,Consumer,False,1.0,54.56,250119.23,1
+ORD-188630,2019-01-28,CUST-54188,Germany,Europe,Audio,Soundbars,3.0,72.3,238.60100000000003,65.61500000000001,0.27,Bronze,Consumer,False,0.0,238.6,250119.23,1
+ORD-150596,2019-02-01,CUST-50960,UK,Europe,Computing,Desktop Computers,1.0,88.8,97.68,14.652,0.15,Bronze,Small Business,False,-1.0,97.68,250119.23,1
+ORD-225502,2019-02-02,CUST-53483,USA,North America,Audio,Soundbars,2.0,36.41,80.113,22.033000000000005,0.28,Bronze,Education,False,1.0,80.11,373690.81,1
+ORD-227082,2019-02-05,CUST-19280,USA,North America,Accessories,Batteries,2.0,25.75,56.661,24.926,0.44,Bronze,Small Business,False,-1.0,56.66,373690.81,1
+ORD-233126,2019-02-09,CUST-14090,Canada,North America,Accessories,Cables,3.0,25.96,85.668,37.69700000000001,0.44,Bronze,Education,False,-1.0,85.67,373690.81,1
+ORD-230562,2019-02-10,CUST-72729,Germany,Europe,Accessories,Batteries,5.0,42.04,231.22,101.739,0.44,Bronze,Enterprise,False,0.0,231.22,250119.23,1
+ORD-218573,2019-02-16,CUST-66833,UK,Europe,Home,Cameras,2.0,80.51,177.133,53.141000000000005,0.3,Bronze,Consumer,False,-1.0,177.13,250119.23,1
+ORD-211237,2019-02-17,CUST-24157,UK,Europe,Accessories,Adapters,4.0,51.98,228.723,91.487,0.4,Bronze,Consumer,False,0.0,228.72,250119.23,1
+ORD-150196,2019-02-19,CUST-13695,USA,North America,Accessories,Stands,2.0,89.56,197.02100000000004,86.691,0.44,Bronze,Small Business,False,2.0,197.02,373690.81,1
+ORD-125882,2019-02-24,CUST-41801,Vietnam,Southeast Asia,Accessories,Adapters,5.0,63.61,349.86600000000004,139.942,0.4,Bronze,Consumer,False,2.0,349.87,70281.44,1
+ORD-169079,2019-02-27,CUST-53390,USA,North America,Computing,Tablets,4.0,85.9,377.97100000000006,62.37000000000001,0.17,Bronze,Consumer,False,0.0,377.97,373690.81,1
+ORD-125144,2019-02-28,CUST-74549,Canada,North America,Home,TVs,2.0,417.36,918.1810000000002,303.00600000000003,0.33,Silver,Small Business,False,1.0,918.18,373690.81,1
+ORD-124369,2019-03-01,CUST-54808,UK,Europe,Computing,Laptops,2.0,1905.62,4192.375,628.8590000000002,0.15,Gold,Consumer,False,1.0,4192.38,250119.23,1
+ORD-144298,2019-03-03,CUST-72736,UK,Europe,Audio,Wireless Headphones,4.0,193.17,849.9700000000001,212.487,0.25,Silver,Consumer,False,0.0,849.97,250119.23,1
+ORD-103166,2019-03-07,CUST-46727,Canada,North America,Computing,Laptops,1.0,526.34,578.974,95.535,0.17,Silver,Consumer,False,1.0,578.97,373690.81,1
+ORD-123164,2019-03-12,CUST-62553,Germany,Europe,Mobile,Chargers,3.0,88.88,293.293,64.526,0.22,Bronze,Consumer,False,2.0,293.29,250119.23,1
+ORD-145214,2019-03-13,CUST-14881,USA,North America,Computing,Tablets,1.0,48.13,52.943000000000005,8.734000000000002,0.16,Bronze,Consumer,False,2.0,52.94,373690.81,1
+ORD-213004,2019-03-13,CUST-63173,Brazil,South America,Mobile,Smartphones,2.0,556.48,1224.256,244.849,0.2,Gold,Small Business,False,0.0,1224.26,9366.88,1
+ORD-209728,2019-03-14,CUST-98781,USA,North America,Accessories,Adapters,2.0,20.4,44.891000000000005,19.745,0.44,Bronze,Consumer,False,1.0,44.89,373690.81,1
+ORD-119078,2019-03-17,CUST-16984,USA,North America,Mobile,Phone Cases,2.0,36.79,80.92699999999999,17.809000000000005,0.22,Bronze,Consumer,True,2.0,80.93,373690.81,1
+ORD-200594,2019-03-18,CUST-55657,Germany,Europe,Accessories,Adapters,3.0,70.06,231.187,101.717,0.44,Bronze,Consumer,False,2.0,231.19,250119.23,1
+ORD-236572,2019-03-19,CUST-76462,Spain,Europe,Mobile,Chargers,3.0,80.78,266.574,53.317,0.2,Bronze,Enterprise,False,0.0,266.57,250119.23,1
+ORD-203643,2019-03-21,CUST-92263,France,Europe,Audio,Wireless Headphones,3.0,88.32,291.445,72.864,0.25,Bronze,Education,False,-1.0,291.44,250119.23,1
+ORD-138264,2019-03-26,CUST-16141,UK,Europe,Computing,Tablets,4.0,20.71,91.113,13.673,0.15,Bronze,Small Business,False,1.0,91.11,250119.23,1
+ORD-135275,2019-03-29,CUST-71656,USA,North America,Home,Smart Home Devices,2.0,467.12,1027.664,339.13000000000005,0.33,Gold,Education,False,0.0,1027.66,373690.81,1
+ORD-220646,2019-04-02,CUST-49492,USA,North America,Accessories,Batteries,5.0,99.2,545.6,240.064,0.44,Silver,Consumer,False,1.0,545.6,373690.81,1
+ORD-196906,2019-04-05,CUST-70499,France,Europe,Accessories,Adapters,2.0,91.89,202.158,80.86100000000002,0.4,Bronze,Enterprise,False,0.0,202.16,250119.23,1
+ORD-245166,2019-04-05,CUST-17511,Canada,North America,Mobile,Smart Watches,5.0,51.22,281.699,61.97400000000001,0.22,Bronze,Consumer,False,3.0,281.7,373690.81,1
+ORD-109502,2019-04-06,CUST-25204,USA,North America,Accessories,Batteries,2.0,88.61,194.942,85.778,0.44,Bronze,Small Business,False,0.0,194.94,373690.81,1
+ORD-132459,2019-04-06,CUST-81957,USA,North America,Computing,Tablets,4.0,83.69,368.21400000000006,60.753,0.16,Bronze,Enterprise,False,2.0,368.21,373690.81,1
+ORD-121540,2019-04-08,CUST-89547,Vietnam,Southeast Asia,Computing,Laptops,2.0,1922.47,4229.423,634.4140000000001,0.15,Gold,Consumer,False,-1.0,4229.42,70281.44,1
+ORD-231353,2019-04-10,CUST-18160,Malaysia,Southeast Asia,Audio,Soundbars,3.0,92.2,304.249,76.06500000000001,0.25,Bronze,Consumer,False,1.0,304.25,70281.44,1
+ORD-227041,2019-04-11,CUST-29903,USA,North America,Audio,Bluetooth Speakers,4.0,65.2,286.88000000000005,78.89200000000001,0.27,Bronze,Small Business,False,1.0,286.88,373690.81,1
+ORD-205877,2019-04-13,CUST-13420,Germany,Europe,Audio,Wireless Headphones,3.0,187.22,617.837,169.90600000000003,0.28,Silver,Small Business,False,1.0,617.84,250119.23,1
+ORD-218337,2019-04-15,CUST-82309,France,Europe,Home,TVs,1.0,2182.48,2400.728,720.225,0.3,Gold,Consumer,False,0.0,2400.73,250119.23,1
+ORD-237635,2019-04-19,CUST-23961,UAE,Middle East,Audio,Soundbars,2.0,47.16,103.763,25.938,0.25,Bronze,Consumer,False,0.0,103.76,12357.53,1
+ORD-186835,2019-04-19,CUST-93037,USA,North America,Accessories,Stands,3.0,94.31,311.23400000000004,136.939,0.44,Bronze,Enterprise,False,2.0,311.23,373690.81,1
+ORD-132810,2019-04-20,CUST-43743,Singapore,Southeast Asia,Audio,Earbuds,1.0,83.93,92.32300000000002,23.078000000000003,0.25,Bronze,Consumer,False,-1.0,92.32,70281.44,1
+ORD-230537,2019-04-20,CUST-18579,Canada,North America,Computing,Desktop Computers,3.0,21.04,69.432,11.462000000000002,0.17,Bronze,Small Business,False,2.0,69.43,373690.81,1
+ORD-103222,2019-04-21,CUST-48153,China,Asia,Computing,Desktop Computers,1.0,72.99,80.289,12.045,0.15,Bronze,Consumer,False,2.0,80.29,56747.87,1
+ORD-221038,2019-04-22,CUST-42432,Canada,North America,Home,Gaming Consoles,2.0,32.67,71.863,23.716,0.33,Bronze,Consumer,False,1.0,71.86,373690.81,1
+ORD-177101,2019-04-22,CUST-64370,UK,Europe,Audio,Soundbars,4.0,22.24,97.878,24.464,0.25,Bronze,Consumer,True,1.0,97.88,250119.23,1
+ORD-249343,2019-04-24,CUST-67614,UK,Europe,Computing,Laptops,2.0,794.66,1748.2520000000002,262.24,0.15,Gold,Consumer,False,1.0,1748.25,250119.23,1
+ORD-132049,2019-04-24,CUST-31571,Germany,Europe,Mobile,Smart Watches,3.0,25.47,84.051,18.491,0.22,Bronze,Enterprise,False,0.0,84.05,250119.23,1
+ORD-187324,2019-04-25,CUST-23182,Singapore,Southeast Asia,Computing,Tablets,4.0,88.43,389.081,58.36600000000001,0.15,Bronze,Small Business,False,1.0,389.08,70281.44,1
+ORD-166016,2019-04-26,CUST-65915,Brazil,South America,Audio,Earbuds,4.0,70.39,309.72700000000003,77.429,0.25,Bronze,Consumer,False,0.0,309.73,9366.88,1
+ORD-191131,2019-04-27,CUST-45044,UK,Europe,Accessories,Cables,2.0,79.58,175.07600000000002,70.037,0.4,Bronze,Education,False,2.0,175.08,250119.23,1
+ORD-195328,2019-04-27,CUST-56639,France,Europe,Home,Cameras,4.0,22.56,99.275,29.788,0.3,Bronze,Consumer,False,1.0,99.28,250119.23,1
+ORD-157137,2019-04-30,CUST-44676,Canada,North America,Home,Smart Home Devices,4.0,337.14,1483.427,489.533,0.33,Gold,Consumer,False,0.0,1483.43,373690.81,1
+ORD-211060,2019-05-01,CUST-14139,Vietnam,Southeast Asia,Computing,Monitors,1.0,34.32,37.752,5.665000000000001,0.15,Bronze,Small Business,False,0.0,37.75,70281.44,1
+ORD-216627,2019-05-02,CUST-66961,USA,North America,Accessories,Cables,3.0,44.79,147.80700000000002,65.032,0.44,Bronze,Education,False,0.0,147.81,373690.81,1
+ORD-188051,2019-05-03,CUST-84145,Canada,North America,Home,Cameras,3.0,26.99,89.056,29.392,0.33,Bronze,Consumer,False,3.0,89.06,373690.81,1
+ORD-229696,2019-05-05,CUST-79764,UK,Europe,Computing,Tablets,2.0,93.34,205.348,30.800000000000004,0.15,Bronze,Consumer,False,2.0,205.35,250119.23,1
+ORD-175598,2019-05-08,CUST-91185,Australia,Oceania,Home,Smart Home Devices,1.0,455.17,500.68700000000007,150.205,0.3,Silver,Enterprise,False,0.0,500.69,32044.77,1
+ORD-231782,2019-05-10,CUST-54071,Canada,North America,Audio,Bluetooth Speakers,1.0,98.21,108.031,29.71100000000001,0.28,Bronze,Consumer,False,3.0,108.03,373690.81,1
+ORD-233142,2019-05-11,CUST-44977,South Korea,Asia,Accessories,Batteries,4.0,37.65,165.67100000000002,66.26400000000001,0.4,Bronze,Consumer,False,3.0,165.67,56747.87,1
+ORD-173035,2019-05-12,CUST-95400,France,Europe,Mobile,Smart Watches,3.0,30.66,101.167,20.229000000000003,0.2,Bronze,Consumer,False,2.0,101.17,250119.23,1
+ORD-198055,2019-05-12,CUST-19511,Australia,Oceania,Mobile,Smart Watches,2.0,48.31,106.293,21.263,0.2,Bronze,Consumer,False,1.0,106.29,32044.77,1
+ORD-236206,2019-05-14,CUST-12807,Italy,Europe,Home,Gaming Consoles,7.0,48.16,370.8320000000001,111.254,0.3,Bronze,Consumer,False,3.0,370.83,250119.23,1
+ORD-124845,2019-05-15,CUST-18051,UK,Europe,Accessories,Stands,1.0,49.43,54.373000000000005,21.747,0.4,Bronze,Consumer,False,1.0,54.37,250119.23,1
+ORD-239215,2019-05-15,CUST-31741,Spain,Europe,Mobile,Smartphones,4.0,1161.02,5108.488,1021.702,0.2,Gold,Enterprise,False,0.0,5108.49,250119.23,1
+ORD-198998,2019-05-17,CUST-61124,USA,North America,Computing,Monitors,2.0,23.42,51.535,8.503000000000002,0.16,Bronze,Consumer,False,0.0,51.54,373690.81,1
+ORD-112245,2019-05-18,CUST-96965,Mexico,Latin America,Home,TVs,3.0,2488.02,8210.466,2463.142,0.3,Gold,Consumer,False,0.0,8210.47,32549.43,1
+ORD-152537,2019-05-20,CUST-25370,Germany,Europe,Home,Cameras,1.0,80.6,88.66,29.260000000000005,0.33,Bronze,Small Business,True,-1.0,88.66,250119.23,1
+ORD-158378,2019-05-22,CUST-39798,USA,North America,Mobile,Smartphones,4.0,1030.19,4532.858,997.227,0.22,Gold,Consumer,False,3.0,4532.86,373690.81,1
+ORD-236764,2019-05-23,CUST-59937,Canada,North America,Home,Smart Home Devices,4.0,197.16,867.5150000000001,286.27500000000003,0.33,Silver,Consumer,False,0.0,867.52,373690.81,1
+ORD-168110,2019-05-24,CUST-92282,Canada,North America,Audio,Bluetooth Speakers,3.0,76.37,252.01,69.30000000000001,0.27,Bronze,Consumer,False,3.0,252.01,373690.81,1
+ORD-216121,2019-05-25,CUST-45140,Spain,Europe,Mobile,Smart Watches,4.0,39.36,173.20600000000002,34.639,0.2,Bronze,Consumer,False,1.0,173.21,250119.23,1
+ORD-141109,2019-05-26,CUST-55583,USA,North America,Mobile,Phone Cases,2.0,54.03,118.866,26.147,0.22,Bronze,Small Business,False,-1.0,118.87,373690.81,1
+ORD-233613,2019-05-29,CUST-81007,India,South Asia,Audio,Earbuds,6.0,76.83,507.06700000000006,126.764,0.25,Silver,Small Business,False,1.0,507.07,27200.41,1
+ORD-141756,2019-05-29,CUST-55242,USA,North America,Home,Gaming Consoles,2.0,59.8,131.56,43.417,0.33,Bronze,Consumer,False,-1.0,131.56,373690.81,1
+ORD-217338,2019-05-30,CUST-78511,Canada,North America,Mobile,Smart Watches,6.0,66.06,435.974,95.909,0.22,Bronze,Consumer,False,3.0,435.97,373690.81,1
+ORD-102062,2019-06-01,CUST-94101,Canada,North America,Audio,Soundbars,2.0,32.18,70.785,19.47,0.28,Bronze,Consumer,False,1.0,70.78,373690.81,1
+ORD-141134,2019-06-01,CUST-41033,Thailand,Southeast Asia,Home,Smart Home Devices,3.0,207.18,683.694,205.106,0.3,Silver,Small Business,False,-1.0,683.69,70281.44,1
+ORD-181820,2019-06-07,CUST-49628,UK,Europe,Accessories,Stands,3.0,41.88,138.193,55.275000000000006,0.4,Bronze,Consumer,False,0.0,138.19,250119.23,1
+ORD-159436,2019-06-08,CUST-70306,USA,North America,Accessories,Cables,3.0,85.92,283.536,124.751,0.44,Bronze,Consumer,False,3.0,283.54,373690.81,1
+ORD-125878,2019-06-09,CUST-52829,India,South Asia,Audio,Bluetooth Speakers,2.0,40.8,89.76,22.44,0.25,Bronze,Small Business,False,3.0,89.76,27200.41,1
+ORD-195047,2019-06-11,CUST-41706,USA,North America,Computing,Laptops,1.0,1795.72,1975.292,325.91900000000004,0.16,Gold,Education,False,0.0,1975.29,373690.81,1
+ORD-242771,2019-06-18,CUST-87082,Canada,North America,Mobile,Chargers,3.0,33.34,110.022,24.200000000000003,0.22,Bronze,Consumer,False,1.0,110.02,373690.81,1
+ORD-119315,2019-06-19,CUST-42615,Canada,North America,Audio,Bluetooth Speakers,1.0,59.67,65.637,18.051,0.28,Bronze,Consumer,False,-1.0,65.64,373690.81,1
+ORD-146504,2019-06-21,CUST-80126,Singapore,Southeast Asia,Mobile,Chargers,3.0,20.31,67.012,13.398,0.2,Bronze,Consumer,False,-1.0,67.01,70281.44,1
+ORD-208995,2019-06-24,CUST-33380,Germany,Europe,Audio,Earbuds,5.0,86.21,474.177,130.394,0.27,Bronze,Consumer,False,-1.0,474.18,250119.23,1
+ORD-217836,2019-06-25,CUST-92350,Netherlands,Europe,Computing,Monitors,2.0,82.88,182.34700000000004,27.346,0.15,Bronze,Consumer,False,1.0,182.35,250119.23,1
+ORD-196162,2019-06-30,CUST-58956,UK,Europe,Computing,Laptops,3.0,1749.47,5773.24,865.9860000000001,0.15,Gold,Consumer,False,0.0,5773.24,250119.23,1
+ORD-168215,2019-07-01,CUST-18657,Australia,Oceania,Accessories,Cables,4.0,45.6,200.662,80.26700000000001,0.4,Bronze,Consumer,False,3.0,200.66,32044.77,1
+ORD-212283,2019-07-02,CUST-73898,China,Asia,Audio,Earbuds,2.0,43.35,95.37,23.837000000000003,0.25,Bronze,Consumer,False,-1.0,95.37,56747.87,1
+ORD-219877,2019-07-12,CUST-89799,Japan,Asia,Mobile,Smartphones,1.0,459.97,505.9670000000001,101.189,0.2,Silver,Consumer,False,-1.0,505.97,56747.87,1
+ORD-217162,2019-07-14,CUST-44372,Mexico,Latin America,Mobile,Chargers,3.0,63.62,209.935,41.987,0.2,Bronze,Enterprise,False,0.0,209.94,32549.43,1
+ORD-201585,2019-07-21,CUST-80921,USA,North America,Computing,Tablets,4.0,85.87,377.81700000000006,62.33700000000001,0.16,Bronze,Small Business,False,1.0,377.82,373690.81,1
+ORD-194660,2019-07-22,CUST-37648,Japan,Asia,Computing,Desktop Computers,1.0,37.52,41.272000000000006,6.1930000000000005,0.15,Bronze,Consumer,False,1.0,41.27,56747.87,1
+ORD-181378,2019-07-22,CUST-68203,Canada,North America,Computing,Monitors,3.0,57.73,190.52,31.438,0.17,Bronze,Enterprise,False,3.0,190.52,373690.81,1
+ORD-229670,2019-07-23,CUST-32418,France,Europe,Computing,Laptops,4.0,1062.64,4675.616000000001,701.3380000000001,0.15,Gold,Consumer,False,2.0,4675.62,250119.23,1
+ORD-232045,2019-07-24,CUST-12658,USA,North America,Accessories,Stands,2.0,84.71,186.373,82.00500000000001,0.44,Bronze,Small Business,False,0.0,186.37,373690.81,1
+ORD-110898,2019-07-25,CUST-89931,Brazil,South America,Accessories,Stands,4.0,20.91,91.993,36.79500000000001,0.4,Bronze,Enterprise,False,3.0,91.99,9366.88,1
+ORD-184949,2019-07-26,CUST-13982,USA,North America,Accessories,Cables,3.0,36.0,118.789,52.261,0.44,Bronze,Consumer,False,0.0,118.79,373690.81,1
+ORD-208660,2019-07-29,CUST-60906,Mexico,Latin America,Computing,Tablets,1.0,51.14,56.254000000000005,8.437000000000001,0.15,Bronze,Small Business,False,3.0,56.25,32549.43,1
+ORD-209661,2019-07-29,CUST-52838,USA,North America,Mobile,Chargers,3.0,33.56,110.74800000000002,24.365,0.22,Bronze,Consumer,False,-1.0,110.75,373690.81,1
+ORD-195304,2019-07-30,CUST-78435,UK,Europe,Mobile,Phone Cases,3.0,95.61,315.502,63.096,0.2,Bronze,Consumer,False,0.0,315.5,250119.23,1
+ORD-199638,2019-08-03,CUST-86274,France,Europe,Home,TVs,4.0,2034.32,8951.019,2685.309,0.3,Gold,Consumer,False,0.0,8951.02,250119.23,1
+ORD-111863,2019-08-04,CUST-62766,Thailand,Southeast Asia,Accessories,Adapters,8.0,30.87,271.66700000000003,108.669,0.4,Bronze,Consumer,False,1.0,271.67,70281.44,1
+ORD-108395,2019-08-08,CUST-71068,UK,Europe,Computing,Laptops,3.0,1656.19,5465.427,819.8190000000001,0.15,Gold,Small Business,False,2.0,5465.43,250119.23,1
+ORD-201813,2019-08-08,CUST-24202,USA,North America,Home,Smart Home Devices,1.0,116.59,128.24900000000002,42.317,0.33,Bronze,Consumer,False,3.0,128.25,373690.81,1
+ORD-195546,2019-08-09,CUST-86209,Spain,Europe,Accessories,Batteries,4.0,97.97,431.079,172.425,0.4,Bronze,Consumer,True,1.0,431.08,250119.23,1
+ORD-126379,2019-08-09,CUST-37278,USA,North America,Audio,Soundbars,4.0,34.36,151.17300000000003,41.569,0.27,Bronze,Consumer,False,-1.0,151.17,373690.81,1
+ORD-125066,2019-08-11,CUST-44539,India,South Asia,Computing,Tablets,2.0,83.46,183.612,27.544,0.15,Bronze,Consumer,False,1.0,183.61,27200.41,1
+ORD-150691,2019-08-16,CUST-63036,USA,North America,Mobile,Phone Cases,1.0,75.83,83.41300000000001,18.348000000000003,0.22,Bronze,Education,False,1.0,83.41,373690.81,1
+ORD-156426,2019-08-17,CUST-36200,USA,North America,Home,Cameras,6.0,58.56,386.48500000000007,127.54500000000002,0.33,Bronze,Small Business,False,-1.0,386.49,373690.81,1
+ORD-176987,2019-08-23,CUST-86697,Germany,Europe,Audio,Wireless Headphones,3.0,110.56,364.848,100.331,0.27,Bronze,Small Business,False,1.0,364.85,250119.23,1
+ORD-100949,2019-08-24,CUST-80225,Canada,North America,Mobile,Phone Cases,5.0,85.64,471.02,103.62,0.22,Bronze,Consumer,False,3.0,471.02,373690.81,1
+ORD-150463,2019-08-28,CUST-84191,USA,North America,Accessories,Stands,2.0,30.74,67.63900000000001,29.755000000000003,0.44,Bronze,Small Business,False,0.0,67.64,373690.81,1
+ORD-155868,2019-08-28,CUST-54374,Canada,North America,Accessories,Batteries,4.0,75.74,333.278,146.64100000000002,0.44,Bronze,Small Business,False,3.0,333.28,373690.81,1
+ORD-165481,2019-08-31,CUST-65419,USA,North America,Computing,Desktop Computers,4.0,59.14,260.20500000000004,42.93300000000001,0.16,Bronze,Enterprise,False,2.0,260.21,373690.81,1
+ORD-151909,2019-08-31,CUST-29876,USA,North America,Mobile,Phone Cases,4.0,52.07,229.119,50.402,0.22,Bronze,Consumer,False,1.0,229.12,373690.81,1
+ORD-198436,2019-08-31,CUST-14261,USA,North America,Audio,Wireless Headphones,2.0,182.24,400.9170000000001,110.253,0.28,Bronze,Consumer,False,1.0,400.92,373690.81,1
+ORD-125705,2019-09-01,CUST-83360,Germany,Europe,Accessories,Stands,7.0,72.34,557.0070000000001,245.08000000000004,0.44,Silver,Consumer,False,2.0,557.01,250119.23,1
+ORD-203829,2019-09-05,CUST-82055,UK,Europe,Audio,Wireless Headphones,4.0,252.22,1109.757,277.442,0.25,Gold,Education,False,3.0,1109.76,250119.23,1
+ORD-223138,2019-09-07,CUST-57814,Thailand,Southeast Asia,Home,Cameras,5.0,79.26,435.941,130.77900000000002,0.3,Bronze,Consumer,False,-1.0,435.94,70281.44,1
+ORD-213276,2019-09-07,CUST-12686,USA,North America,Audio,Wireless Headphones,3.0,145.08,478.753,131.65900000000002,0.28,Bronze,Consumer,False,0.0,478.75,373690.81,1
+ORD-128201,2019-09-08,CUST-43559,China,Asia,Mobile,Smart Watches,2.0,88.37,194.414,38.885000000000005,0.2,Bronze,Small Business,True,3.0,194.41,56747.87,1
+ORD-177223,2019-09-09,CUST-12756,USA,North America,Home,Gaming Consoles,1.0,26.52,29.172,9.625,0.33,Bronze,Consumer,False,2.0,29.17,373690.81,1
+ORD-129474,2019-09-10,CUST-87674,USA,North America,Computing,Tablets,2.0,98.72,217.17300000000003,35.838,0.17,Bronze,Consumer,False,-1.0,217.17,373690.81,1
+ORD-185147,2019-09-11,CUST-49256,UK,Europe,Audio,Soundbars,1.0,61.75,67.92500000000001,16.984,0.25,Bronze,Consumer,False,3.0,67.93,250119.23,1
+ORD-216699,2019-09-11,CUST-55721,UK,Europe,Home,TVs,3.0,717.4,2367.431,710.226,0.3,Gold,Small Business,False,2.0,2367.43,250119.23,1
+ORD-114806,2019-09-15,CUST-47682,UK,Europe,Home,Cameras,2.0,70.9,155.969,46.794,0.3,Bronze,Consumer,False,2.0,155.97,250119.23,1
+ORD-140206,2019-09-15,CUST-87901,UK,Europe,Computing,Desktop Computers,4.0,24.49,107.767,16.17,0.15,Bronze,Consumer,False,3.0,107.77,250119.23,1
+ORD-115291,2019-09-16,CUST-29218,USA,North America,Computing,Tablets,3.0,89.18,294.29400000000004,48.554,0.16,Bronze,Consumer,False,1.0,294.29,373690.81,1
+ORD-134410,2019-09-17,CUST-63870,USA,North America,Accessories,Batteries,3.0,63.8,210.54,92.642,0.44,Bronze,Consumer,False,2.0,210.54,373690.81,1
+ORD-234200,2019-09-17,CUST-40120,UAE,Middle East,Home,Cameras,1.0,84.76,93.23600000000002,27.973000000000003,0.3,Bronze,Consumer,True,3.0,93.24,12357.53,1
+ORD-160871,2019-09-19,CUST-77768,Malaysia,Southeast Asia,Mobile,Phone Cases,4.0,28.37,124.82800000000002,24.97,0.2,Bronze,Enterprise,False,-1.0,124.83,70281.44,1
+ORD-220142,2019-09-19,CUST-36563,Canada,North America,Computing,Monitors,4.0,72.84,320.51800000000003,52.888000000000005,0.17,Bronze,Education,False,2.0,320.52,373690.81,1
+ORD-166970,2019-09-20,CUST-49303,USA,North America,Mobile,Smart Watches,3.0,92.56,305.459,67.19900000000001,0.22,Bronze,Consumer,False,-1.0,305.46,373690.81,1
+ORD-210241,2019-09-21,CUST-91593,USA,North America,Home,Cameras,3.0,51.75,170.764,56.353,0.33,Bronze,Consumer,False,3.0,170.76,373690.81,1
+ORD-134590,2019-09-22,CUST-41450,Mexico,Latin America,Mobile,Chargers,4.0,85.55,376.398,75.284,0.2,Bronze,Consumer,False,2.0,376.4,32549.43,1
+ORD-151323,2019-10-04,CUST-42783,Canada,North America,Accessories,Stands,3.0,60.19,198.63800000000003,87.406,0.44,Bronze,Consumer,False,1.0,198.64,373690.81,1
+ORD-221936,2019-10-10,CUST-30519,UK,Europe,Computing,Monitors,1.0,88.6,97.46,14.619,0.15,Bronze,Consumer,False,-1.0,97.46,250119.23,1
+ORD-129762,2019-10-13,CUST-47343,Canada,North America,Mobile,Chargers,3.0,65.08,214.775,47.245000000000005,0.22,Bronze,Small Business,False,1.0,214.78,373690.81,1
+ORD-185460,2019-10-28,CUST-96533,Brazil,South America,Home,Gaming Consoles,2.0,45.87,100.914,30.272,0.3,Bronze,Consumer,False,2.0,100.91,9366.88,1
+ORD-192187,2019-11-01,CUST-14559,USA,North America,Computing,Desktop Computers,2.0,39.61,87.131,14.377,0.17,Bronze,Consumer,False,-1.0,87.13,373690.81,1
+ORD-165235,2019-11-02,CUST-83055,Germany,Europe,Mobile,Smartphones,3.0,468.27,1545.28,339.966,0.22,Gold,Consumer,False,0.0,1545.28,250119.23,1
+ORD-159770,2019-11-05,CUST-92059,Canada,North America,Accessories,Stands,4.0,20.96,92.213,40.568000000000005,0.44,Bronze,Consumer,False,2.0,92.21,373690.81,1
+ORD-124643,2019-11-08,CUST-57612,Italy,Europe,Computing,Desktop Computers,3.0,83.9,276.85900000000004,41.525000000000006,0.15,Bronze,Enterprise,True,0.0,276.86,250119.23,1
+ORD-133116,2019-11-11,CUST-31220,USA,North America,Computing,Desktop Computers,4.0,67.01,294.84400000000005,48.653,0.17,Bronze,Consumer,False,2.0,294.84,373690.81,1
+ORD-167554,2019-11-13,CUST-44102,UK,Europe,Accessories,Stands,1.0,33.23,36.553,14.619,0.4,Bronze,Consumer,False,3.0,36.55,250119.23,1
+ORD-149187,2019-11-22,CUST-79864,Malaysia,Southeast Asia,Audio,Soundbars,5.0,69.91,384.516,96.129,0.25,Bronze,Small Business,False,0.0,384.52,70281.44,1
+ORD-208933,2019-11-29,CUST-85279,UAE,Middle East,Audio,Bluetooth Speakers,4.0,67.8,298.32,74.58,0.25,Bronze,Consumer,False,0.0,298.32,12357.53,1
+ORD-196278,2019-12-04,CUST-64259,USA,North America,Audio,Earbuds,1.0,44.16,48.576,13.354,0.27,Bronze,Consumer,False,-1.0,48.58,373690.81,1
+ORD-229111,2019-12-09,CUST-80676,Vietnam,Southeast Asia,Mobile,Chargers,1.0,96.45,106.095,21.219,0.2,Bronze,Consumer,False,-1.0,106.1,70281.44,1
+ORD-108906,2019-12-10,CUST-17342,USA,North America,Home,Gaming Consoles,5.0,61.48,338.129,111.584,0.33,Bronze,Consumer,False,0.0,338.13,373690.81,1
+ORD-186745,2019-12-11,CUST-43467,UAE,Middle East,Computing,Desktop Computers,2.0,73.27,161.205,24.178,0.15,Bronze,Consumer,False,0.0,161.21,12357.53,1
+ORD-215809,2019-12-14,CUST-29781,Canada,North America,Home,Gaming Consoles,2.0,41.92,92.213,30.426,0.33,Bronze,Small Business,False,1.0,92.21,373690.81,1
+ORD-103057,2019-12-14,CUST-72868,USA,North America,Audio,Earbuds,3.0,73.45,242.374,66.64900000000002,0.27,Bronze,Consumer,False,-1.0,242.37,373690.81,1
+ORD-208791,2019-12-16,CUST-59754,USA,North America,Audio,Earbuds,3.0,42.4,139.90900000000002,38.478,0.28,Bronze,Small Business,False,2.0,139.91,373690.81,1
+ORD-216460,2019-12-16,CUST-86893,Germany,Europe,Accessories,Stands,3.0,49.65,163.845,72.09400000000001,0.44,Bronze,Consumer,False,0.0,163.84,250119.23,1
+ORD-142433,2019-12-17,CUST-69882,China,Asia,Home,TVs,4.0,2881.54,12678.765,3803.624,0.3,Gold,Consumer,False,2.0,12678.76,56747.87,1
+ORD-243757,2019-12-17,CUST-94329,Malaysia,Southeast Asia,Mobile,Smart Watches,1.0,82.41,90.651,18.128000000000004,0.2,Bronze,Enterprise,False,-1.0,90.65,70281.44,1
+ORD-117709,2019-12-21,CUST-27700,Canada,North America,Mobile,Smart Watches,1.0,73.58,80.938,17.809000000000005,0.22,Bronze,Consumer,False,1.0,80.94,373690.81,1
+ORD-240868,2019-12-23,CUST-94522,France,Europe,Computing,Tablets,4.0,62.36,274.395,41.162000000000006,0.15,Bronze,Consumer,False,2.0,274.4,250119.23,1
+ORD-248382,2019-12-26,CUST-79427,Canada,North America,Mobile,Phone Cases,2.0,22.49,49.489,10.89,0.22,Bronze,Consumer,False,0.0,49.49,373690.81,1
+ORD-124393,2020-01-02,CUST-67036,USA,North America,Accessories,Cables,1.0,45.71,47.9955,21.1155,0.44,Bronze,Consumer,False,2.0,48.0,373690.81,1
+ORD-198161,2020-01-04,CUST-52344,South Korea,Asia,Computing,Laptops,4.0,1277.12,5363.8935,804.5835,0.15,Gold,Consumer,False,3.0,5363.89,56747.87,1
+ORD-192592,2020-01-04,CUST-78967,Australia,Oceania,Computing,Laptops,2.0,1154.0,2423.4,363.51,0.15,Gold,Consumer,False,3.0,2423.4,32044.77,1
+ORD-114961,2020-01-05,CUST-81132,Italy,Europe,Mobile,Smartphones,3.0,496.48,1563.9225,312.7845,0.2,Gold,Education,False,2.0,1563.92,250119.23,1
+ORD-148955,2020-01-06,CUST-82915,Canada,North America,Home,Cameras,6.0,80.04,504.2205,166.39350000000002,0.33,Silver,Consumer,False,-1.0,504.22,373690.81,1
+ORD-154408,2020-01-06,CUST-43147,USA,North America,Accessories,Batteries,2.0,31.82,66.822,29.4,0.44,Bronze,Consumer,False,3.0,66.82,373690.81,1
+ORD-192014,2020-01-07,CUST-75684,France,Europe,Mobile,Phone Cases,2.0,60.69,127.449,25.494000000000003,0.2,Bronze,Consumer,False,3.0,127.45,250119.23,1
+ORD-100821,2020-01-09,CUST-24610,France,Europe,Accessories,Cables,5.0,96.44,506.3205,202.524,0.4,Silver,Enterprise,False,1.0,506.32,250119.23,1
+ORD-160890,2020-01-09,CUST-95234,France,Europe,Audio,Soundbars,1.0,57.63,60.511500000000005,15.1305,0.25,Bronze,Consumer,False,0.0,60.51,250119.23,1
+ORD-159493,2020-01-09,CUST-12391,Australia,Oceania,Mobile,Phone Cases,3.0,67.84,213.7065,42.7455,0.2,Bronze,Small Business,True,-1.0,213.71,32044.77,1
+ORD-133820,2020-01-10,CUST-97628,South Korea,Asia,Home,Gaming Consoles,7.0,52.39,385.035,115.5105,0.3,Bronze,Small Business,False,1.0,385.04,56747.87,1
+ORD-197215,2020-01-14,CUST-78217,France,Europe,Mobile,Chargers,3.0,25.0,78.75,15.75,0.2,Bronze,Consumer,False,2.0,78.75,250119.23,1
+ORD-163369,2020-01-14,CUST-10534,USA,North America,Accessories,Adapters,1.0,74.76,78.498,34.5345,0.44,Bronze,Consumer,False,3.0,78.5,373690.81,1
+ORD-146237,2020-01-16,CUST-19841,Canada,North America,Accessories,Stands,2.0,56.3,118.2405,52.0275,0.44,Bronze,Consumer,False,2.0,118.24,373690.81,1
+ORD-150068,2020-01-16,CUST-73159,Netherlands,Europe,Computing,Desktop Computers,5.0,71.41,374.9025,56.23800000000001,0.15,Bronze,Education,False,1.0,374.9,250119.23,1
+ORD-154600,2020-01-19,CUST-96529,USA,North America,Accessories,Adapters,2.0,75.6,158.76,69.85650000000001,0.44,Bronze,Enterprise,False,3.0,158.76,373690.81,1
+ORD-201722,2020-01-21,CUST-38885,Canada,North America,Home,Smart Home Devices,4.0,425.29,1786.197,589.4490000000001,0.33,Gold,Consumer,False,1.0,1786.2,373690.81,1
+ORD-101966,2020-01-21,CUST-86339,Canada,North America,Computing,Laptops,5.0,1469.83,7716.618,1273.2405,0.16,Gold,Enterprise,False,-1.0,7716.62,373690.81,1
+ORD-171051,2020-01-21,CUST-85717,India,South Asia,Home,Gaming Consoles,1.0,39.11,41.0655,12.3165,0.3,Bronze,Consumer,False,3.0,41.07,27200.41,1
+ORD-138882,2020-01-29,CUST-80556,Canada,North America,Accessories,Adapters,1.0,38.4,40.32,17.7345,0.44,Bronze,Consumer,False,1.0,40.32,373690.81,1
+ORD-149328,2020-02-05,CUST-20015,USA,North America,Accessories,Cables,2.0,30.59,64.239,28.266,0.44,Bronze,Consumer,False,0.0,64.24,373690.81,1
+ORD-189435,2020-02-06,CUST-38086,France,Europe,Accessories,Stands,2.0,81.54,171.24450000000002,68.502,0.4,Bronze,Consumer,False,3.0,171.24,250119.23,1
+ORD-173976,2020-02-12,CUST-59771,USA,North America,Home,Smart Home Devices,4.0,251.93,1058.085,349.16700000000003,0.33,Gold,Consumer,False,0.0,1058.08,373690.81,1
+ORD-205034,2020-02-12,CUST-24774,USA,North America,Mobile,Phone Cases,3.0,98.79,311.17800000000005,68.46000000000001,0.22,Bronze,Consumer,False,2.0,311.18,373690.81,1
+ORD-144466,2020-02-13,CUST-95730,France,Europe,Mobile,Chargers,3.0,57.28,180.4215,36.0885,0.2,Bronze,Consumer,False,2.0,180.42,250119.23,1
+ORD-229658,2020-02-17,CUST-48662,Spain,Europe,Home,Cameras,2.0,60.22,126.4515,37.9365,0.3,Bronze,Consumer,False,0.0,126.45,250119.23,1
+ORD-143823,2020-02-18,CUST-57641,Thailand,Southeast Asia,Audio,Bluetooth Speakers,3.0,85.76,270.1335,67.536,0.25,Bronze,Enterprise,False,0.0,270.13,70281.44,1
+ORD-164154,2020-02-19,CUST-88131,Canada,North America,Accessories,Batteries,2.0,88.33,185.4825,81.6165,0.44,Bronze,Consumer,False,-1.0,185.48,373690.81,1
+ORD-142457,2020-02-20,CUST-90213,Thailand,Southeast Asia,Mobile,Chargers,3.0,45.34,142.8315,28.570500000000003,0.2,Bronze,Consumer,True,1.0,142.83,70281.44,1
+ORD-171722,2020-02-20,CUST-38602,Canada,North America,Audio,Earbuds,2.0,30.74,64.5435,17.745,0.27,Bronze,Small Business,False,1.0,64.54,373690.81,1
+ORD-127726,2020-02-22,CUST-70256,Thailand,Southeast Asia,Accessories,Adapters,4.0,69.46,291.732,116.6865,0.4,Bronze,Enterprise,False,1.0,291.73,70281.44,1
+ORD-157579,2020-02-22,CUST-49363,USA,North America,Home,Smart Home Devices,3.0,230.3,725.4555,239.4,0.33,Silver,Consumer,False,0.0,725.46,373690.81,1
+ORD-174832,2020-02-23,CUST-92969,UAE,Middle East,Mobile,Phone Cases,4.0,49.57,208.1835,41.6325,0.2,Bronze,Small Business,False,3.0,208.18,12357.53,1
+ORD-201116,2020-02-24,CUST-49421,Germany,Europe,Audio,Earbuds,3.0,55.4,174.51,47.98500000000001,0.27,Bronze,Consumer,False,3.0,174.51,250119.23,1
+ORD-165403,2020-02-25,CUST-57257,Singapore,Southeast Asia,Accessories,Cables,3.0,79.0,248.8605,99.5505,0.4,Bronze,Consumer,False,-1.0,248.86,70281.44,1
+ORD-137983,2020-02-27,CUST-73840,UK,Europe,Computing,Laptops,1.0,1776.69,1865.5245,279.825,0.15,Gold,Small Business,False,3.0,1865.52,250119.23,1
+ORD-248287,2020-02-27,CUST-81133,India,South Asia,Accessories,Stands,4.0,54.82,230.244,92.0955,0.4,Bronze,Small Business,False,3.0,230.24,27200.41,1
+ORD-238302,2020-02-28,CUST-60014,UK,Europe,Computing,Monitors,5.0,41.61,218.4315,32.76,0.15,Bronze,Consumer,False,-1.0,218.43,250119.23,1
+ORD-200983,2020-03-02,CUST-81768,Canada,North America,Home,Cameras,3.0,47.55,149.793,49.434,0.33,Bronze,Consumer,False,-1.0,149.79,373690.81,1
+ORD-181653,2020-03-02,CUST-38455,South Korea,Asia,Computing,Desktop Computers,5.0,51.22,268.8945,40.3305,0.15,Bronze,Consumer,False,0.0,268.89,56747.87,1
+ORD-130633,2020-03-04,CUST-55093,USA,North America,Home,Gaming Consoles,2.0,91.05,191.205,63.0945,0.33,Bronze,Consumer,False,-1.0,191.2,373690.81,1
+ORD-138249,2020-03-06,CUST-18694,UAE,Middle East,Home,TVs,1.0,2194.38,2304.099,691.2255,0.3,Gold,Small Business,False,0.0,2304.1,12357.53,1
+ORD-238734,2020-03-08,CUST-64911,India,South Asia,Audio,Bluetooth Speakers,3.0,81.58,256.9665,64.239,0.25,Bronze,Consumer,False,3.0,256.97,27200.41,1
+ORD-246285,2020-03-13,CUST-73118,USA,North America,Home,Smart Home Devices,1.0,413.41,434.0805,143.241,0.33,Bronze,Consumer,False,2.0,434.08,373690.81,1
+ORD-200164,2020-03-14,CUST-51062,Germany,Europe,Home,TVs,4.0,609.88,2561.4855,845.292,0.33,Gold,Consumer,False,3.0,2561.49,250119.23,1
+ORD-233890,2020-03-16,CUST-41121,Canada,North America,Computing,Desktop Computers,4.0,52.15,219.03,36.141000000000005,0.17,Bronze,Small Business,False,2.0,219.03,373690.81,1
+ORD-223558,2020-03-16,CUST-85055,USA,North America,Accessories,Adapters,2.0,47.4,99.54,43.7955,0.44,Bronze,Small Business,False,3.0,99.54,373690.81,1
+ORD-216507,2020-03-18,CUST-48789,UK,Europe,Audio,Earbuds,3.0,65.66,206.829,51.702000000000005,0.25,Bronze,Consumer,False,0.0,206.83,250119.23,1
+ORD-192619,2020-03-18,CUST-92767,USA,North America,Accessories,Adapters,5.0,94.77,497.532,218.91450000000003,0.44,Bronze,Consumer,False,2.0,497.53,373690.81,1
+ORD-207131,2020-03-21,CUST-48784,Canada,North America,Computing,Tablets,3.0,47.23,148.764,24.549,0.17,Bronze,Enterprise,True,2.0,148.76,373690.81,1
+ORD-141660,2020-03-26,CUST-23657,USA,North America,Mobile,Chargers,2.0,67.71,142.191,31.2795,0.22,Bronze,Consumer,False,3.0,142.19,373690.81,1
+ORD-117835,2020-03-26,CUST-41150,Italy,Europe,Mobile,Chargers,6.0,79.72,502.2675,100.4535,0.2,Silver,Consumer,False,1.0,502.27,250119.23,1
+ORD-220534,2020-03-26,CUST-30071,Vietnam,Southeast Asia,Accessories,Adapters,3.0,35.01,110.29200000000002,44.121,0.4,Bronze,Consumer,False,0.0,110.29,70281.44,1
+ORD-110628,2020-03-29,CUST-38561,USA,North America,Mobile,Smart Watches,4.0,84.14,353.367,77.742,0.22,Bronze,Consumer,False,3.0,353.37,373690.81,1
+ORD-138452,2020-03-29,CUST-26015,USA,North America,Audio,Soundbars,5.0,54.09,283.983,78.099,0.28,Bronze,Consumer,False,-1.0,283.98,373690.81,1
+ORD-107847,2020-03-29,CUST-19401,UK,Europe,Home,Smart Home Devices,3.0,142.52,448.9275,134.673,0.3,Bronze,Consumer,False,3.0,448.93,250119.23,1
+ORD-176504,2020-03-30,CUST-65132,Canada,North America,Accessories,Adapters,5.0,96.49,506.562,222.88350000000003,0.44,Silver,Consumer,False,1.0,506.56,373690.81,1
+ORD-247958,2020-03-31,CUST-14044,France,Europe,Home,TVs,3.0,2204.91,6945.456,2083.641,0.3,Gold,Consumer,False,3.0,6945.46,250119.23,1
+ORD-114499,2020-04-04,CUST-79156,USA,North America,Home,Smart Home Devices,4.0,450.44,1891.827,624.3090000000001,0.33,Gold,Consumer,False,-1.0,1891.83,373690.81,1
+ORD-181415,2020-04-06,CUST-86556,USA,North America,Mobile,Smartphones,6.0,630.93,3974.8695,874.4715000000001,0.22,Gold,Enterprise,False,1.0,3974.87,373690.81,1
+ORD-132354,2020-04-07,CUST-40758,Spain,Europe,Computing,Desktop Computers,2.0,53.91,113.211,16.978500000000004,0.15,Bronze,Consumer,False,3.0,113.21,250119.23,1
+ORD-239450,2020-04-09,CUST-59478,Canada,North America,Computing,Desktop Computers,5.0,49.67,260.778,43.029,0.17,Bronze,Consumer,True,2.0,260.78,373690.81,1
+ORD-129064,2020-04-10,CUST-58821,France,Europe,Computing,Tablets,6.0,90.51,570.213,85.533,0.15,Silver,Consumer,False,3.0,570.21,250119.23,1
+ORD-214111,2020-04-12,CUST-11678,Mexico,Latin America,Mobile,Phone Cases,2.0,32.21,67.641,13.524,0.2,Bronze,Consumer,False,0.0,67.64,32549.43,1
+ORD-151156,2020-04-13,CUST-42408,USA,North America,Accessories,Adapters,4.0,20.39,85.638,37.6845,0.44,Bronze,Small Business,False,3.0,85.64,373690.81,1
+ORD-147432,2020-04-19,CUST-63631,Canada,North America,Computing,Monitors,3.0,72.66,228.879,37.7685,0.17,Bronze,Consumer,False,0.0,228.88,373690.81,1
+ORD-123530,2020-04-20,CUST-59348,South Korea,Asia,Home,Cameras,2.0,28.02,58.842,17.6505,0.3,Bronze,Consumer,False,-1.0,58.84,56747.87,1
+ORD-111080,2020-04-23,CUST-83958,Canada,North America,Audio,Bluetooth Speakers,2.0,73.89,155.169,42.672,0.28,Bronze,Consumer,False,3.0,155.17,373690.81,1
+ORD-116245,2020-04-23,CUST-36452,USA,North America,Home,TVs,2.0,2815.79,5913.1695,1951.341,0.33,Gold,Consumer,False,3.0,5913.17,373690.81,1
+ORD-109656,2020-04-28,CUST-73298,Vietnam,Southeast Asia,Mobile,Phone Cases,6.0,96.33,606.9,121.38,0.2,Silver,Consumer,False,3.0,606.9,70281.44,1
+ORD-205215,2020-05-02,CUST-68449,USA,North America,Audio,Earbuds,5.0,65.33,343.00350000000003,94.3215,0.27,Bronze,Small Business,False,2.0,343.0,373690.81,1
+ORD-148837,2020-05-03,CUST-65294,USA,North America,Accessories,Adapters,2.0,42.81,89.90100000000001,39.55350000000001,0.44,Bronze,Consumer,False,-1.0,89.9,373690.81,1
+ORD-113216,2020-05-05,CUST-83807,Australia,Oceania,Accessories,Stands,3.0,80.53,253.66950000000003,101.472,0.4,Bronze,Education,False,3.0,253.67,32044.77,1
+ORD-140009,2020-05-06,CUST-59120,China,Asia,Mobile,Smart Watches,4.0,94.09,395.1885,79.0335,0.2,Bronze,Consumer,False,2.0,395.19,56747.87,1
+ORD-204096,2020-05-07,CUST-10740,Canada,North America,Mobile,Chargers,6.0,55.03,346.689,76.272,0.22,Bronze,Consumer,False,-1.0,346.69,373690.81,1
+ORD-248555,2020-05-08,CUST-13527,USA,North America,Mobile,Smartphones,2.0,809.07,1699.0365000000002,373.7895,0.22,Gold,Education,False,3.0,1699.04,373690.81,1
+ORD-142312,2020-05-08,CUST-33031,Malaysia,Southeast Asia,Home,TVs,3.0,2190.65,6900.5475,2070.1695,0.3,Gold,Education,False,1.0,6900.55,70281.44,1
+ORD-140011,2020-05-10,CUST-10328,Canada,North America,Accessories,Cables,3.0,48.65,153.258,67.431,0.44,Bronze,Consumer,False,2.0,153.26,373690.81,1
+ORD-188748,2020-05-14,CUST-24681,Canada,North America,Audio,Wireless Headphones,2.0,213.95,449.30550000000005,123.5535,0.27,Bronze,Education,False,-1.0,449.31,373690.81,1
+ORD-112387,2020-05-17,CUST-36029,Canada,North America,Accessories,Batteries,3.0,81.37,256.31550000000004,112.7805,0.44,Bronze,Consumer,False,3.0,256.32,373690.81,1
+ORD-232363,2020-05-18,CUST-68794,India,South Asia,Home,TVs,5.0,2693.81,14142.492000000002,4242.7455,0.3,Gold,Enterprise,False,1.0,14142.49,27200.41,1
+ORD-158363,2020-05-18,CUST-35733,Brazil,South America,Accessories,Stands,5.0,42.04,220.71,88.284,0.4,Bronze,Small Business,False,2.0,220.71,9366.88,1
+ORD-141996,2020-05-20,CUST-95217,USA,North America,Computing,Desktop Computers,3.0,88.07,277.4205,45.76950000000001,0.16,Bronze,Consumer,True,2.0,277.42,373690.81,1
+ORD-198675,2020-05-20,CUST-21278,USA,North America,Computing,Tablets,2.0,89.25,187.4145,30.9225,0.16,Bronze,Small Business,False,3.0,187.41,373690.81,1
+ORD-184734,2020-05-21,CUST-19796,Spain,Europe,Mobile,Phone Cases,2.0,71.62,150.40200000000002,30.0825,0.2,Bronze,Small Business,False,0.0,150.4,250119.23,1
+ORD-176136,2020-05-23,CUST-95848,USA,North America,Audio,Soundbars,2.0,20.55,43.155,11.865000000000002,0.27,Bronze,Enterprise,False,1.0,43.16,373690.81,1
+ORD-164231,2020-05-28,CUST-36467,UAE,Middle East,Home,Gaming Consoles,3.0,62.71,197.5365,59.262,0.3,Bronze,Consumer,False,-1.0,197.54,12357.53,1
+ORD-195978,2020-05-31,CUST-99054,Japan,Asia,Home,Smart Home Devices,1.0,278.96,292.908,87.8745,0.3,Bronze,Consumer,False,1.0,292.91,56747.87,1
+ORD-240649,2020-06-01,CUST-36119,UK,Europe,Computing,Laptops,4.0,1469.91,6173.601000000001,926.037,0.15,Gold,Consumer,False,-1.0,6173.6,250119.23,1
+ORD-226985,2020-06-04,CUST-21115,UK,Europe,Home,Cameras,2.0,87.55,183.86550000000005,55.1565,0.3,Bronze,Enterprise,False,3.0,183.87,250119.23,1
+ORD-188364,2020-06-04,CUST-77316,Japan,Asia,Audio,Bluetooth Speakers,2.0,26.36,55.356,13.839,0.25,Bronze,Consumer,False,1.0,55.36,56747.87,1
+ORD-235759,2020-06-06,CUST-45895,France,Europe,Mobile,Smart Watches,2.0,26.98,56.6685,11.3295,0.2,Bronze,Consumer,False,1.0,56.67,250119.23,1
+ORD-110693,2020-06-09,CUST-94774,USA,North America,Computing,Laptops,4.0,1521.71,6391.161,1054.5465000000002,0.17,Gold,Consumer,False,0.0,6391.16,373690.81,1
+ORD-244297,2020-06-14,CUST-24112,UK,Europe,Computing,Tablets,2.0,61.51,129.171,19.3725,0.15,Bronze,Small Business,False,1.0,129.17,250119.23,1
+ORD-187136,2020-06-14,CUST-29703,France,Europe,Computing,Desktop Computers,1.0,68.67,72.10350000000001,10.815,0.15,Bronze,Consumer,False,1.0,72.1,250119.23,1
+ORD-160396,2020-06-16,CUST-59813,Japan,Asia,Audio,Soundbars,5.0,97.62,512.5260000000001,128.13150000000002,0.25,Silver,Consumer,False,3.0,512.53,56747.87,1
+ORD-130990,2020-06-16,CUST-50121,Canada,North America,Home,TVs,1.0,1443.92,1516.1160000000002,500.3145,0.33,Gold,Consumer,True,-1.0,1516.12,373690.81,1
+ORD-152639,2020-06-21,CUST-50741,Germany,Europe,Mobile,Smartphones,1.0,563.45,591.6225000000001,130.158,0.22,Silver,Consumer,False,-1.0,591.62,250119.23,1
+ORD-212394,2020-06-23,CUST-11692,Italy,Europe,Audio,Bluetooth Speakers,1.0,64.19,67.3995,16.852500000000003,0.25,Bronze,Small Business,False,3.0,67.4,250119.23,1
+ORD-230710,2020-06-25,CUST-28179,USA,North America,Home,Gaming Consoles,2.0,55.68,116.928,38.5875,0.33,Bronze,Consumer,True,-1.0,116.93,373690.81,1
+ORD-126210,2020-06-26,CUST-46277,France,Europe,Computing,Tablets,1.0,32.73,34.366499999999995,5.1555,0.15,Bronze,Small Business,False,1.0,34.37,250119.23,1
+ORD-117653,2020-06-29,CUST-89639,UK,Europe,Audio,Earbuds,3.0,39.74,125.1705,31.290000000000003,0.25,Bronze,Consumer,False,2.0,125.17,250119.23,1
+ORD-166285,2020-06-30,CUST-34206,Singapore,Southeast Asia,Home,Gaming Consoles,2.0,51.71,108.591,32.581500000000005,0.3,Bronze,Consumer,False,-1.0,108.59,70281.44,1
+ORD-202521,2020-07-01,CUST-31769,Thailand,Southeast Asia,Mobile,Smart Watches,5.0,54.75,287.448,57.4875,0.2,Bronze,Consumer,False,-1.0,287.45,70281.44,1
+ORD-233769,2020-07-03,CUST-91103,Germany,Europe,Computing,Monitors,2.0,84.47,177.37650000000002,29.2635,0.16,Bronze,Consumer,False,2.0,177.38,250119.23,1
+ORD-129384,2020-07-05,CUST-22766,USA,North America,Home,Cameras,4.0,31.57,132.594,43.7535,0.33,Bronze,Consumer,False,0.0,132.59,373690.81,1
+ORD-199944,2020-07-06,CUST-90496,Canada,North America,Mobile,Smartphones,3.0,719.73,2267.1495,498.771,0.22,Gold,Consumer,False,1.0,2267.15,373690.81,1
+ORD-172744,2020-07-08,CUST-13899,Canada,North America,Accessories,Adapters,3.0,50.03,157.5945,69.34200000000001,0.44,Bronze,Consumer,False,2.0,157.59,373690.81,1
+ORD-169160,2020-07-08,CUST-99231,Canada,North America,Home,Gaming Consoles,5.0,52.26,274.344,90.531,0.33,Bronze,Consumer,False,-1.0,274.34,373690.81,1
+ORD-200589,2020-07-10,CUST-85967,USA,North America,Computing,Desktop Computers,3.0,81.1,255.4545,42.147000000000006,0.16,Bronze,Consumer,False,0.0,255.45,373690.81,1
+ORD-142960,2020-07-14,CUST-71145,USA,North America,Mobile,Chargers,1.0,97.61,102.4905,22.5435,0.22,Bronze,Consumer,False,-1.0,102.49,373690.81,1
+ORD-168352,2020-07-14,CUST-78527,USA,North America,Mobile,Phone Cases,5.0,83.84,440.16,96.831,0.22,Bronze,Small Business,False,2.0,440.16,373690.81,1
+ORD-122605,2020-07-16,CUST-34473,USA,North America,Audio,Bluetooth Speakers,3.0,71.1,223.9545,61.593,0.28,Bronze,Consumer,False,2.0,223.95,373690.81,1
+ORD-100226,2020-07-17,CUST-35326,Brazil,South America,Mobile,Phone Cases,3.0,29.52,92.9985,18.5955,0.2,Bronze,Consumer,False,1.0,93.0,9366.88,1
+ORD-242621,2020-07-17,CUST-28347,Canada,North America,Mobile,Phone Cases,2.0,29.66,62.2965,13.7025,0.22,Bronze,Consumer,False,-1.0,62.3,373690.81,1
+ORD-132513,2020-07-26,CUST-26230,USA,North America,Computing,Tablets,3.0,88.52,278.8485,46.011,0.17,Bronze,Enterprise,False,1.0,278.85,373690.81,1
+ORD-141980,2020-07-26,CUST-47139,Germany,Europe,Mobile,Chargers,3.0,32.76,103.1835,22.701,0.22,Bronze,Consumer,True,3.0,103.18,250119.23,1
+ORD-149742,2020-07-28,CUST-50220,Canada,North America,Accessories,Adapters,4.0,45.69,191.919,84.441,0.44,Bronze,Consumer,False,-1.0,191.92,373690.81,1
+ORD-242066,2020-08-04,CUST-60560,USA,North America,Computing,Laptops,4.0,1513.99,6358.7685,1049.1915,0.16,Gold,Small Business,False,-1.0,6358.77,373690.81,1
+ORD-120489,2020-08-05,CUST-29266,USA,North America,Audio,Wireless Headphones,1.0,121.64,127.722,35.1225,0.27,Bronze,Small Business,False,1.0,127.72,373690.81,1
+ORD-137682,2020-08-09,CUST-92892,UK,Europe,Mobile,Chargers,2.0,23.66,49.686,9.933000000000002,0.2,Bronze,Consumer,False,1.0,49.69,250119.23,1
+ORD-154763,2020-08-09,CUST-96833,Singapore,Southeast Asia,Home,TVs,4.0,1165.01,4893.052500000001,1467.921,0.3,Gold,Consumer,False,1.0,4893.05,70281.44,1
+ORD-219248,2020-08-09,CUST-72706,Mexico,Latin America,Mobile,Smartphones,3.0,1156.56,3643.164,728.6370000000001,0.2,Gold,Consumer,False,-1.0,3643.16,32549.43,1
+ORD-235443,2020-08-10,CUST-43766,South Korea,Asia,Computing,Monitors,4.0,41.74,175.3185,26.3025,0.15,Bronze,Enterprise,False,2.0,175.32,56747.87,1
+ORD-190503,2020-08-11,CUST-91139,USA,North America,Mobile,Smart Watches,6.0,64.98,409.3845,90.069,0.22,Bronze,Consumer,False,0.0,409.38,373690.81,1
+ORD-107037,2020-08-15,CUST-86499,UK,Europe,Accessories,Cables,5.0,67.24,352.98900000000003,141.1935,0.4,Bronze,Small Business,False,3.0,352.99,250119.23,1
+ORD-158393,2020-08-16,CUST-22083,USA,North America,Audio,Wireless Headphones,6.0,209.97,1322.811,363.7725,0.27,Gold,Enterprise,False,-1.0,1322.81,373690.81,1
+ORD-219189,2020-08-18,CUST-87150,Canada,North America,Computing,Tablets,2.0,66.02,138.642,22.8795,0.17,Bronze,Small Business,True,2.0,138.64,373690.81,1
+ORD-201214,2020-08-19,CUST-34831,USA,North America,Accessories,Stands,4.0,24.44,102.6375,45.1605,0.44,Bronze,Consumer,False,0.0,102.64,373690.81,1
+ORD-105055,2020-08-19,CUST-99827,USA,North America,Audio,Bluetooth Speakers,6.0,50.43,317.688,87.36000000000001,0.27,Bronze,Enterprise,False,-1.0,317.69,373690.81,1
+ORD-197656,2020-08-25,CUST-63591,USA,North America,Mobile,Smartphones,5.0,372.9,1957.746,430.6995,0.22,Gold,Education,False,2.0,1957.75,373690.81,1
+ORD-229330,2020-08-25,CUST-24038,Spain,Europe,Computing,Monitors,2.0,85.14,178.794,26.817,0.15,Bronze,Consumer,False,2.0,178.79,250119.23,1
+ORD-205104,2020-08-27,CUST-51098,France,Europe,Computing,Tablets,5.0,46.59,244.587,36.687,0.15,Bronze,Consumer,False,0.0,244.59,250119.23,1
+ORD-170771,2020-09-02,CUST-25170,Vietnam,Southeast Asia,Computing,Desktop Computers,2.0,69.32,145.572,21.840000000000003,0.15,Bronze,Consumer,False,2.0,145.57,70281.44,1
+ORD-194268,2020-09-03,CUST-78351,Italy,Europe,Accessories,Adapters,1.0,69.05,72.5025,29.001,0.4,Bronze,Consumer,True,3.0,72.5,250119.23,1
+ORD-168123,2020-09-05,CUST-42841,Thailand,Southeast Asia,Audio,Earbuds,3.0,38.39,120.918,30.2295,0.25,Bronze,Enterprise,False,1.0,120.92,70281.44,1
+ORD-199293,2020-09-07,CUST-93750,Brazil,South America,Accessories,Stands,2.0,40.42,84.8925,33.95700000000001,0.4,Bronze,Consumer,False,0.0,84.89,9366.88,1
+ORD-129281,2020-09-08,CUST-75410,Canada,North America,Home,TVs,2.0,2992.1,6283.3995,2073.519,0.33,Gold,Enterprise,False,1.0,6283.4,373690.81,1
+ORD-101059,2020-09-09,CUST-96300,France,Europe,Accessories,Adapters,3.0,30.69,96.663,38.661,0.4,Bronze,Education,False,0.0,96.66,250119.23,1
+ORD-242502,2020-09-10,CUST-34443,Canada,North America,Mobile,Smartphones,1.0,771.64,810.222,178.248,0.22,Silver,Consumer,False,2.0,810.22,373690.81,1
+ORD-140842,2020-09-11,CUST-15573,China,Asia,Accessories,Batteries,3.0,34.27,107.94,43.176,0.4,Bronze,Education,False,-1.0,107.94,56747.87,1
+ORD-218031,2020-09-15,CUST-42433,USA,North America,Mobile,Smart Watches,2.0,69.46,145.866,32.088,0.22,Bronze,Consumer,False,-1.0,145.87,373690.81,1
+ORD-137502,2020-09-15,CUST-96372,France,Europe,Audio,Bluetooth Speakers,5.0,77.9,408.975,102.249,0.25,Bronze,Education,False,1.0,408.98,250119.23,1
+ORD-134127,2020-09-18,CUST-78980,Spain,Europe,Computing,Tablets,2.0,62.79,131.859,19.782,0.15,Bronze,Enterprise,False,-1.0,131.86,250119.23,1
+ORD-114468,2020-09-20,CUST-82280,Thailand,Southeast Asia,Accessories,Stands,4.0,20.77,87.23400000000001,34.8915,0.4,Bronze,Consumer,False,2.0,87.23,70281.44,1
+ORD-173031,2020-09-21,CUST-30640,South Korea,Asia,Mobile,Chargers,1.0,81.61,85.6905,17.136000000000003,0.2,Bronze,Consumer,False,-1.0,85.69,56747.87,1
+ORD-109663,2020-09-22,CUST-16208,USA,North America,Home,Gaming Consoles,4.0,41.36,173.71200000000002,57.330000000000005,0.33,Bronze,Consumer,False,0.0,173.71,373690.81,1
+ORD-189105,2020-09-23,CUST-73208,Canada,North America,Home,Smart Home Devices,3.0,147.12,463.4175,152.9325,0.33,Bronze,Consumer,False,1.0,463.42,373690.81,1
+ORD-109456,2020-09-24,CUST-25771,USA,North America,Mobile,Phone Cases,2.0,49.95,104.9055,23.079,0.22,Bronze,Small Business,False,1.0,104.91,373690.81,1
+ORD-247421,2020-09-25,CUST-20038,Germany,Europe,Computing,Desktop Computers,2.0,64.87,136.2375,22.480500000000003,0.17,Bronze,Small Business,False,1.0,136.24,250119.23,1
+ORD-214573,2020-09-25,CUST-61189,Spain,Europe,Computing,Laptops,4.0,1926.8,8092.570500000001,1213.884,0.15,Gold,Consumer,False,1.0,8092.57,250119.23,1
+ORD-220551,2020-09-29,CUST-58390,UK,Europe,Mobile,Phone Cases,1.0,82.55,86.6775,17.335500000000003,0.2,Bronze,Consumer,False,3.0,86.68,250119.23,1
+ORD-100378,2020-09-29,CUST-50742,USA,North America,Home,Gaming Consoles,4.0,88.07,369.8835,122.0625,0.33,Bronze,Consumer,False,3.0,369.88,373690.81,1
+ORD-123192,2020-10-01,CUST-82995,USA,North America,Accessories,Adapters,2.0,85.03,178.56300000000002,78.5715,0.44,Bronze,Consumer,False,-1.0,178.56,373690.81,1
+ORD-151817,2020-10-06,CUST-17748,Canada,North America,Audio,Earbuds,1.0,73.84,77.53200000000001,21.3255,0.28,Bronze,Enterprise,False,2.0,77.53,373690.81,1
+ORD-170690,2020-10-20,CUST-66561,Thailand,Southeast Asia,Accessories,Stands,2.0,53.87,113.127,45.255,0.4,Bronze,Consumer,True,2.0,113.13,70281.44,1
+ORD-177482,2020-10-23,CUST-97064,UK,Europe,Mobile,Smart Watches,1.0,79.76,83.748,16.7475,0.2,Bronze,Consumer,False,1.0,83.75,250119.23,1
+ORD-223628,2020-10-24,CUST-58211,Spain,Europe,Accessories,Stands,2.0,75.2,157.9305,63.168,0.4,Bronze,Consumer,False,-1.0,157.93,250119.23,1
+ORD-156197,2020-10-25,CUST-11042,USA,North America,Mobile,Smart Watches,3.0,68.51,215.817,47.481,0.22,Bronze,Small Business,False,0.0,215.82,373690.81,1
+ORD-239168,2020-10-25,CUST-27877,UAE,Middle East,Mobile,Smart Watches,6.0,74.24,467.68050000000005,93.534,0.2,Bronze,Consumer,False,3.0,467.68,12357.53,1
+ORD-112498,2020-10-30,CUST-25531,France,Europe,Mobile,Chargers,2.0,32.24,67.70400000000001,13.545000000000002,0.2,Bronze,Consumer,False,3.0,67.7,250119.23,1
+ORD-174523,2020-11-03,CUST-18631,Australia,Oceania,Accessories,Stands,2.0,47.91,100.611,40.2465,0.4,Bronze,Small Business,False,0.0,100.61,32044.77,1
+ORD-215289,2020-11-08,CUST-18852,Malaysia,Southeast Asia,Audio,Earbuds,2.0,61.58,129.318,32.3295,0.25,Bronze,Consumer,False,3.0,129.32,70281.44,1
+ORD-233634,2020-11-10,CUST-95832,USA,North America,Home,Gaming Consoles,3.0,36.81,115.9515,38.262,0.33,Bronze,Consumer,False,3.0,115.95,373690.81,1
+ORD-210429,2020-11-11,CUST-69409,Mexico,Latin America,Accessories,Stands,5.0,69.34,364.0455,145.614,0.4,Bronze,Consumer,False,2.0,364.05,32549.43,1
+ORD-186408,2020-11-13,CUST-87726,Spain,Europe,Mobile,Smartphones,1.0,887.38,931.749,186.354,0.2,Silver,Small Business,False,2.0,931.75,250119.23,1
+ORD-218936,2020-11-14,CUST-36445,Singapore,Southeast Asia,Computing,Tablets,4.0,76.02,319.2945,47.8905,0.15,Bronze,Consumer,False,3.0,319.29,70281.44,1
+ORD-246810,2020-11-16,CUST-72456,South Korea,Asia,Mobile,Phone Cases,4.0,87.71,368.3925,73.6785,0.2,Bronze,Consumer,False,-1.0,368.39,56747.87,1
+ORD-142859,2020-11-16,CUST-78508,Australia,Oceania,Accessories,Batteries,1.0,86.35,90.6675,36.267,0.4,Bronze,Enterprise,False,3.0,90.67,32044.77,1
+ORD-131599,2020-11-22,CUST-30920,Canada,North America,Mobile,Chargers,8.0,67.24,564.795,124.257,0.22,Silver,Enterprise,False,-1.0,564.79,373690.81,1
+ORD-181421,2020-11-22,CUST-48824,USA,North America,Home,TVs,4.0,2139.59,8986.2885,2965.4730000000004,0.33,Gold,Consumer,False,1.0,8986.29,373690.81,1
+ORD-212553,2020-11-26,CUST-24580,India,South Asia,Audio,Wireless Headphones,1.0,125.56,131.838,32.9595,0.25,Bronze,Education,False,3.0,131.84,27200.41,1
+ORD-239478,2020-12-04,CUST-13720,Thailand,Southeast Asia,Home,Smart Home Devices,5.0,258.8,1358.7105,407.61,0.3,Gold,Consumer,False,2.0,865.22,70281.44,2
+ORD-147446,2020-12-07,CUST-77958,UK,Europe,Audio,Earbuds,5.0,90.77,476.5425,119.133,0.25,Bronze,Consumer,False,-1.0,476.54,250119.23,1
+ORD-221045,2020-12-07,CUST-22949,USA,North America,Accessories,Batteries,1.0,63.61,66.79050000000001,29.3895,0.44,Bronze,Consumer,False,0.0,66.79,373690.81,1
+ORD-118539,2020-12-14,CUST-27339,Germany,Europe,Computing,Laptops,2.0,551.5,1158.15,191.1,0.17,Gold,Consumer,False,0.0,1158.15,250119.23,1
+ORD-184221,2020-12-16,CUST-53327,USA,North America,Audio,Bluetooth Speakers,2.0,39.21,82.34100000000001,22.6485,0.28,Bronze,Consumer,False,3.0,82.34,373690.81,1
+ORD-172798,2020-12-18,CUST-79435,Australia,Oceania,Accessories,Stands,2.0,83.82,176.022,70.41300000000001,0.4,Bronze,Small Business,False,3.0,176.02,32044.77,1
+ORD-122619,2020-12-19,CUST-86841,Germany,Europe,Mobile,Phone Cases,2.0,76.33,160.293,35.26950000000001,0.22,Bronze,Small Business,False,1.0,160.29,250119.23,1
+ORD-129755,2020-12-20,CUST-85750,Thailand,Southeast Asia,Audio,Earbuds,5.0,47.99,251.95800000000003,62.98950000000001,0.25,Bronze,Enterprise,False,3.0,251.96,70281.44,1
+ORD-137790,2020-12-22,CUST-90680,Vietnam,Southeast Asia,Accessories,Adapters,3.0,55.82,175.83300000000003,70.3395,0.4,Bronze,Consumer,False,1.0,175.83,70281.44,1
+ORD-187976,2020-12-23,CUST-57575,Germany,Europe,Audio,Soundbars,4.0,95.49,401.058,110.29200000000002,0.28,Bronze,Small Business,False,2.0,401.06,250119.23,1
+ORD-220809,2020-12-26,CUST-87696,UK,Europe,Computing,Desktop Computers,1.0,88.12,92.526,13.881000000000002,0.15,Bronze,Enterprise,False,1.0,92.53,250119.23,1
+ORD-142556,2020-12-27,CUST-75682,USA,North America,Computing,Desktop Computers,4.0,22.35,93.87,15.4875,0.16,Bronze,Consumer,False,1.0,93.87,373690.81,1
+ORD-174151,2020-12-27,CUST-85700,South Korea,Asia,Audio,Bluetooth Speakers,5.0,71.55,375.6585,93.912,0.25,Bronze,Consumer,False,0.0,375.66,56747.87,1
+ORD-235301,2020-12-29,CUST-23634,Canada,North America,Accessories,Stands,2.0,33.39,70.12950000000001,30.8595,0.44,Bronze,Small Business,False,-1.0,70.13,373690.81,1
+ORD-210590,2021-01-02,CUST-90075,UK,Europe,Home,TVs,2.0,578.77,1389.048,416.712,0.3,Gold,Consumer,True,2.0,1389.05,250119.23,1
+ORD-249158,2021-01-07,CUST-93584,South Korea,Asia,Computing,Monitors,3.0,20.23,72.84,10.92,0.15,Bronze,Consumer,False,0.0,72.84,56747.87,1
+ORD-106095,2021-01-07,CUST-16742,Singapore,Southeast Asia,Computing,Tablets,3.0,22.13,79.66799999999999,11.952,0.15,Bronze,Consumer,False,3.0,79.67,70281.44,1
+ORD-123947,2021-01-09,CUST-60360,USA,North America,Mobile,Smartphones,5.0,797.49,4784.928,1052.688,0.22,Gold,Consumer,False,-1.0,4784.93,373690.81,1
+ORD-218076,2021-01-09,CUST-57156,UK,Europe,Accessories,Batteries,2.0,70.1,168.22799999999998,67.29599999999999,0.4,Bronze,Consumer,False,-1.0,168.23,250119.23,1
+ORD-145695,2021-01-09,CUST-16942,Canada,North America,Mobile,Smartphones,2.0,313.4,752.1479999999999,165.468,0.22,Silver,Consumer,False,3.0,752.15,373690.81,1
+ORD-213441,2021-01-12,CUST-58452,Vietnam,Southeast Asia,Computing,Laptops,3.0,938.83,3379.776,506.964,0.15,Gold,Consumer,False,0.0,3379.78,70281.44,1
+ORD-110672,2021-01-21,CUST-12541,France,Europe,Mobile,Smart Watches,3.0,41.99,151.176,30.24,0.2,Bronze,Consumer,True,3.0,151.18,250119.23,1
+ORD-227073,2021-01-26,CUST-41299,USA,North America,Audio,Wireless Headphones,4.0,113.91,546.78,150.36,0.27,Silver,Consumer,False,-1.0,546.78,373690.81,1
+ORD-151285,2021-01-29,CUST-30405,Canada,North America,Home,TVs,2.0,943.71,2264.892,747.42,0.33,Gold,Small Business,False,0.0,2264.89,373690.81,1
+ORD-168888,2021-02-02,CUST-56613,UK,Europe,Audio,Earbuds,4.0,85.03,408.12,102.036,0.25,Bronze,Consumer,True,0.0,408.12,250119.23,1
+ORD-108926,2021-02-03,CUST-62633,Singapore,Southeast Asia,Home,Cameras,2.0,49.25,118.2,35.46,0.3,Bronze,Education,False,2.0,118.2,70281.44,1
+ORD-207674,2021-02-10,CUST-81549,Canada,North America,Home,TVs,1.0,1194.52,1433.424,473.028,0.33,Gold,Consumer,False,0.0,1433.42,373690.81,1
+ORD-134476,2021-02-11,CUST-58612,Canada,North America,Home,Smart Home Devices,2.0,99.32,238.356,78.66,0.33,Bronze,Consumer,False,1.0,238.36,373690.81,1
+ORD-222229,2021-02-13,CUST-24125,USA,North America,Audio,Earbuds,1.0,93.05,111.66,30.708,0.28,Bronze,Enterprise,False,1.0,111.66,373690.81,1
+ORD-198821,2021-02-13,CUST-38936,USA,North America,Home,TVs,3.0,1116.12,4018.032,1325.952,0.33,Gold,Consumer,False,1.0,4018.03,373690.81,1
+ORD-216221,2021-02-13,CUST-77846,USA,North America,Home,Smart Home Devices,4.0,325.99,1564.74,516.36,0.33,Gold,Consumer,False,-1.0,1564.74,373690.81,1
+ORD-244540,2021-02-14,CUST-44424,USA,North America,Audio,Soundbars,1.0,73.43,88.116,24.228,0.27,Bronze,Consumer,False,3.0,88.12,373690.81,1
+ORD-157060,2021-02-16,CUST-65439,Vietnam,Southeast Asia,Home,Cameras,5.0,60.29,361.74,108.528,0.3,Bronze,Consumer,False,2.0,361.74,70281.44,1
+ORD-137778,2021-02-17,CUST-80789,USA,North America,Computing,Monitors,2.0,98.2,235.692,38.892,0.17,Bronze,Consumer,False,-1.0,235.69,373690.81,1
+ORD-164123,2021-02-18,CUST-55606,Thailand,Southeast Asia,Home,TVs,5.0,1796.55,10779.276,3233.784,0.3,Gold,Consumer,False,3.0,10779.28,70281.44,1
+ORD-149802,2021-02-21,CUST-62670,Vietnam,Southeast Asia,Audio,Wireless Headphones,2.0,173.89,417.348,104.34,0.25,Bronze,Consumer,False,0.0,417.35,70281.44,1
+ORD-100213,2021-02-21,CUST-29114,Canada,North America,Computing,Laptops,3.0,1098.93,3956.136,652.764,0.17,Gold,Consumer,False,3.0,3956.14,373690.81,1
+ORD-212039,2021-02-22,CUST-28474,UK,Europe,Accessories,Cables,4.0,87.91,421.98,168.792,0.4,Bronze,Consumer,False,-1.0,421.98,250119.23,1
+ORD-182156,2021-02-23,CUST-17259,UK,Europe,Mobile,Smart Watches,4.0,55.78,267.732,53.544,0.2,Bronze,Consumer,False,0.0,267.73,250119.23,1
+ORD-183850,2021-02-24,CUST-53393,Canada,North America,Accessories,Adapters,6.0,36.61,263.58,115.968,0.44,Bronze,Consumer,False,3.0,263.58,373690.81,1
+ORD-223645,2021-02-28,CUST-70772,France,Europe,Home,TVs,3.0,2734.69,9844.872,2953.4639999999995,0.3,Gold,Small Business,False,2.0,9844.87,250119.23,1
+ORD-216159,2021-03-02,CUST-70728,Spain,Europe,Home,TVs,2.0,2978.67,7148.795999999999,2144.64,0.3,Gold,Consumer,False,2.0,7148.8,250119.23,1
+ORD-174296,2021-03-04,CUST-87954,UK,Europe,Home,Cameras,2.0,66.77,160.26000000000002,48.072,0.3,Bronze,Consumer,False,1.0,160.26,250119.23,1
+ORD-234480,2021-03-05,CUST-47992,Italy,Europe,Mobile,Smart Watches,5.0,98.9,593.4119999999999,118.68,0.2,Silver,Consumer,False,0.0,593.41,250119.23,1
+ORD-169238,2021-03-06,CUST-99598,USA,North America,Audio,Earbuds,3.0,72.84,262.212,72.108,0.27,Bronze,Consumer,False,-1.0,262.21,373690.81,1
+ORD-112184,2021-03-06,CUST-40687,UK,Europe,Computing,Desktop Computers,1.0,53.35,64.02,9.6,0.15,Bronze,Consumer,False,-1.0,64.02,250119.23,1
+ORD-184725,2021-03-14,CUST-95737,USA,North America,Audio,Wireless Headphones,5.0,186.47,1118.844,307.67999999999995,0.27,Gold,Enterprise,False,2.0,1118.84,373690.81,1
+ORD-186725,2021-03-18,CUST-75735,USA,North America,Home,TVs,4.0,1866.45,8958.972,2956.4639999999995,0.33,Gold,Consumer,False,3.0,8958.97,373690.81,1
+ORD-162360,2021-03-25,CUST-29653,Germany,Europe,Accessories,Cables,2.0,83.11,199.464,87.768,0.44,Bronze,Consumer,False,1.0,199.46,250119.23,1
+ORD-205624,2021-03-25,CUST-69058,China,Asia,Audio,Bluetooth Speakers,2.0,98.81,237.156,59.292,0.25,Bronze,Consumer,False,0.0,237.16,56747.87,1
+ORD-242842,2021-03-25,CUST-14338,China,Asia,Audio,Bluetooth Speakers,2.0,89.96,215.904,53.97599999999999,0.25,Bronze,Consumer,False,3.0,215.9,56747.87,1
+ORD-113380,2021-03-28,CUST-31865,USA,North America,Computing,Laptops,3.0,1027.73,3699.816,610.464,0.16,Gold,Consumer,False,3.0,3699.82,373690.81,1
+ORD-199589,2021-03-28,CUST-57229,USA,North America,Home,TVs,1.0,2886.07,3463.284,1142.88,0.33,Gold,Enterprise,False,-1.0,3463.28,373690.81,1
+ORD-148418,2021-04-02,CUST-53892,USA,North America,Computing,Desktop Computers,1.0,60.01,72.012,11.88,0.16,Bronze,Consumer,False,0.0,72.01,373690.81,1
+ORD-150957,2021-04-02,CUST-29442,Germany,Europe,Computing,Desktop Computers,3.0,35.39,127.404,21.024,0.17,Bronze,Consumer,False,0.0,127.4,250119.23,1
+ORD-128274,2021-04-03,CUST-32920,USA,North America,Home,TVs,2.0,2852.26,6845.424,2258.988,0.33,Gold,Consumer,True,1.0,6845.42,373690.81,1
+ORD-204483,2021-04-03,CUST-89717,USA,North America,Mobile,Smartphones,2.0,687.38,1649.712,362.94,0.22,Gold,Consumer,False,2.0,1649.71,373690.81,1
+ORD-141591,2021-04-03,CUST-83555,Canada,North America,Mobile,Chargers,4.0,92.18,442.464,97.344,0.22,Bronze,Consumer,False,0.0,442.46,373690.81,1
+ORD-218238,2021-04-06,CUST-11841,France,Europe,Mobile,Chargers,3.0,22.69,81.68399999999998,16.331999999999997,0.2,Bronze,Consumer,False,2.0,81.68,250119.23,1
+ORD-178809,2021-04-07,CUST-76568,Thailand,Southeast Asia,Audio,Earbuds,4.0,56.69,272.088,68.02799999999999,0.25,Bronze,Consumer,False,0.0,272.09,70281.44,1
+ORD-219332,2021-04-07,CUST-46423,Canada,North America,Audio,Wireless Headphones,1.0,84.09,100.908,27.744,0.27,Bronze,Consumer,False,1.0,100.91,373690.81,1
+ORD-214102,2021-04-08,CUST-86922,Thailand,Southeast Asia,Audio,Earbuds,3.0,73.8,265.68,66.42,0.25,Bronze,Consumer,False,1.0,265.68,70281.44,1
+ORD-210748,2021-04-09,CUST-30924,Germany,Europe,Home,Gaming Consoles,3.0,49.8,179.26799999999997,59.16,0.33,Bronze,Consumer,False,2.0,179.27,250119.23,1
+ORD-137534,2021-04-11,CUST-19779,Canada,North America,Audio,Soundbars,3.0,23.12,83.244,22.896,0.28,Bronze,Small Business,False,3.0,83.24,373690.81,1
+ORD-188638,2021-04-14,CUST-10297,Canada,North America,Accessories,Adapters,7.0,45.14,379.164,166.83599999999998,0.44,Bronze,Enterprise,False,-1.0,379.16,373690.81,1
+ORD-171498,2021-04-21,CUST-17154,USA,North America,Audio,Bluetooth Speakers,3.0,67.85,244.248,67.164,0.27,Bronze,Consumer,False,3.0,244.25,373690.81,1
+ORD-186606,2021-04-22,CUST-54564,Singapore,Southeast Asia,Audio,Wireless Headphones,1.0,184.13,220.956,55.236,0.25,Bronze,Small Business,False,0.0,220.96,70281.44,1
+ORD-202720,2021-04-24,CUST-56115,Canada,North America,Accessories,Batteries,2.0,99.78,239.472,105.372,0.44,Bronze,Consumer,False,0.0,239.47,373690.81,1
+ORD-145405,2021-04-25,CUST-13033,Canada,North America,Computing,Laptops,5.0,1700.06,10200.36,1683.06,0.17,Gold,Consumer,False,1.0,10200.36,373690.81,1
+ORD-183814,2021-04-26,CUST-30442,USA,North America,Mobile,Smart Watches,2.0,34.53,82.88399999999999,18.228,0.22,Bronze,Consumer,False,1.0,82.88,373690.81,1
+ORD-103711,2021-05-01,CUST-34132,India,South Asia,Accessories,Cables,5.0,35.22,211.344,84.54,0.4,Bronze,Consumer,False,0.0,211.34,27200.41,1
+ORD-238025,2021-05-01,CUST-20369,Australia,Oceania,Computing,Monitors,6.0,91.8,660.9599999999999,99.144,0.15,Silver,Consumer,False,1.0,660.96,32044.77,1
+ORD-153308,2021-05-06,CUST-50436,UK,Europe,Accessories,Cables,3.0,22.91,82.464,32.988,0.4,Bronze,Small Business,False,0.0,82.46,250119.23,1
+ORD-149177,2021-05-07,CUST-75663,USA,North America,Accessories,Batteries,1.0,44.58,53.496,23.544,0.44,Bronze,Consumer,False,2.0,53.5,373690.81,1
+ORD-172177,2021-05-09,CUST-91252,Spain,Europe,Accessories,Cables,3.0,50.07,180.264,72.108,0.4,Bronze,Small Business,False,2.0,180.26,250119.23,1
+ORD-201574,2021-05-10,CUST-77989,USA,North America,Audio,Earbuds,2.0,25.06,60.132,16.535999999999998,0.27,Bronze,Small Business,False,1.0,60.13,373690.81,1
+ORD-143427,2021-05-10,CUST-67823,Canada,North America,Accessories,Stands,5.0,76.37,458.208,201.612,0.44,Bronze,Small Business,False,3.0,458.21,373690.81,1
+ORD-105614,2021-05-11,CUST-70581,Canada,North America,Computing,Laptops,5.0,1202.11,7212.683999999999,1190.088,0.16,Gold,Consumer,False,2.0,7212.68,373690.81,1
+ORD-209648,2021-05-12,CUST-49037,Canada,North America,Mobile,Smart Watches,3.0,39.14,140.892,30.995999999999995,0.22,Bronze,Consumer,False,-1.0,140.89,373690.81,1
+ORD-134257,2021-05-15,CUST-71155,Germany,Europe,Audio,Soundbars,4.0,21.89,105.084,28.896,0.27,Bronze,Consumer,False,3.0,105.08,250119.23,1
+ORD-186380,2021-05-16,CUST-53664,Germany,Europe,Audio,Earbuds,2.0,68.61,164.676,45.288,0.28,Bronze,Enterprise,True,1.0,164.68,250119.23,1
+ORD-245538,2021-05-19,CUST-36624,UAE,Middle East,Audio,Soundbars,2.0,30.12,72.288,18.072,0.25,Bronze,Consumer,False,2.0,72.29,12357.53,1
+ORD-164067,2021-05-22,CUST-20006,South Korea,Asia,Audio,Earbuds,3.0,53.29,191.844,47.964,0.25,Bronze,Consumer,False,3.0,175.38,56747.87,2
+ORD-168984,2021-05-23,CUST-90484,China,Asia,Home,Cameras,3.0,73.41,264.288,79.28399999999999,0.3,Bronze,Consumer,False,3.0,264.29,56747.87,1
+ORD-100117,2021-05-26,CUST-84796,Thailand,Southeast Asia,Home,Smart Home Devices,1.0,473.54,568.248,170.472,0.3,Silver,Consumer,False,3.0,568.25,70281.44,1
+ORD-188468,2021-05-26,CUST-11681,UAE,Middle East,Computing,Tablets,3.0,48.22,173.60399999999998,26.04,0.15,Bronze,Consumer,False,1.0,173.6,12357.53,1
+ORD-168437,2021-05-26,CUST-93319,USA,North America,Computing,Desktop Computers,5.0,71.46,428.748,70.74,0.16,Bronze,Small Business,False,-1.0,428.75,373690.81,1
+ORD-190611,2021-05-27,CUST-13788,Thailand,Southeast Asia,Accessories,Stands,3.0,50.37,181.344,72.54,0.4,Bronze,Consumer,False,-1.0,181.34,70281.44,1
+ORD-200673,2021-05-27,CUST-89720,USA,North America,Mobile,Smart Watches,3.0,69.71,250.944,55.212,0.22,Bronze,Small Business,False,-1.0,250.94,373690.81,1
+ORD-171707,2021-05-29,CUST-89836,USA,North America,Computing,Laptops,2.0,704.05,1689.708,278.808,0.17,Gold,Consumer,False,1.0,1689.71,373690.81,1
+ORD-249614,2021-05-30,CUST-95659,Vietnam,Southeast Asia,Computing,Tablets,4.0,44.12,211.8,31.764,0.15,Bronze,Enterprise,False,-1.0,211.8,70281.44,1
+ORD-236068,2021-06-01,CUST-22604,Germany,Europe,Mobile,Smart Watches,3.0,79.07,284.664,62.62799999999999,0.22,Bronze,Consumer,False,0.0,284.66,250119.23,1
+ORD-142037,2021-06-03,CUST-66369,USA,North America,Computing,Tablets,3.0,20.94,75.384,12.444,0.17,Bronze,Consumer,False,3.0,75.38,373690.81,1
+ORD-199912,2021-06-04,CUST-72271,USA,North America,Mobile,Smartphones,1.0,808.03,969.636,213.324,0.22,Silver,Consumer,False,-1.0,969.64,373690.81,1
+ORD-183626,2021-06-04,CUST-71266,France,Europe,Home,TVs,4.0,1842.02,8841.672,2652.504,0.3,Gold,Consumer,False,0.0,8841.67,250119.23,1
+ORD-202590,2021-06-04,CUST-85808,Singapore,Southeast Asia,Computing,Monitors,1.0,37.67,45.204,6.78,0.15,Bronze,Consumer,False,0.0,45.2,70281.44,1
+ORD-248294,2021-06-06,CUST-20170,USA,North America,Computing,Desktop Computers,4.0,47.46,227.796,37.584,0.16,Bronze,Consumer,False,-1.0,227.8,373690.81,1
+ORD-216581,2021-06-09,CUST-38195,USA,North America,Home,Gaming Consoles,3.0,52.22,187.98,62.02799999999999,0.33,Bronze,Consumer,False,0.0,187.98,373690.81,1
+ORD-193641,2021-06-09,CUST-98753,UK,Europe,Audio,Wireless Headphones,5.0,141.85,851.076,212.772,0.25,Silver,Consumer,False,0.0,851.08,250119.23,1
+ORD-189672,2021-06-12,CUST-18141,Malaysia,Southeast Asia,Mobile,Smart Watches,4.0,97.64,468.684,93.732,0.2,Bronze,Consumer,False,0.0,468.68,70281.44,1
+ORD-161474,2021-06-13,CUST-18992,Germany,Europe,Computing,Laptops,3.0,823.32,2963.9639999999995,489.048,0.16,Gold,Consumer,False,-1.0,2963.96,250119.23,1
+ORD-187556,2021-06-15,CUST-54290,USA,North America,Accessories,Cables,2.0,72.03,172.872,76.068,0.44,Bronze,Consumer,False,1.0,172.87,373690.81,1
+ORD-118607,2021-06-16,CUST-64265,Germany,Europe,Audio,Soundbars,1.0,44.99,53.988,14.843999999999998,0.27,Bronze,Consumer,False,-1.0,53.99,250119.23,1
+ORD-218818,2021-06-17,CUST-64507,Thailand,Southeast Asia,Home,Gaming Consoles,2.0,82.45,197.868,59.364,0.3,Bronze,Consumer,True,-1.0,197.87,70281.44,1
+ORD-180276,2021-06-17,CUST-76238,Vietnam,Southeast Asia,Accessories,Batteries,1.0,81.31,97.572,39.036,0.4,Bronze,Consumer,False,0.0,97.57,70281.44,1
+ORD-224025,2021-06-20,CUST-23846,Canada,North America,Computing,Tablets,1.0,40.33,48.396,7.98,0.16,Bronze,Consumer,False,2.0,48.4,373690.81,1
+ORD-217263,2021-06-24,CUST-91995,UAE,Middle East,Accessories,Stands,4.0,99.97,479.832,191.928,0.4,Bronze,Small Business,False,2.0,479.83,12357.53,1
+ORD-213991,2021-06-27,CUST-89466,Australia,Oceania,Accessories,Batteries,3.0,32.34,116.412,46.56,0.4,Bronze,Consumer,False,-1.0,116.41,32044.77,1
+ORD-118633,2021-06-29,CUST-39727,USA,North America,Accessories,Adapters,3.0,46.46,167.26799999999997,73.59599999999999,0.44,Bronze,Small Business,False,0.0,167.27,373690.81,1
+ORD-199125,2021-07-04,CUST-84216,France,Europe,Accessories,Cables,3.0,65.73,236.64,94.656,0.4,Bronze,Consumer,False,-1.0,236.64,250119.23,1
+ORD-243576,2021-07-06,CUST-93685,USA,North America,Home,TVs,4.0,1456.31,6990.275999999999,2306.796,0.33,Gold,Small Business,False,-1.0,6990.28,373690.81,1
+ORD-175116,2021-07-10,CUST-81800,Canada,North America,Computing,Laptops,1.0,1701.55,2041.86,336.912,0.17,Gold,Enterprise,False,2.0,2041.86,373690.81,1
+ORD-105766,2021-07-16,CUST-10170,Canada,North America,Home,Cameras,1.0,67.74,81.288,26.82,0.33,Bronze,Consumer,False,2.0,81.29,373690.81,1
+ORD-139729,2021-07-20,CUST-55834,USA,North America,Audio,Earbuds,1.0,89.69,107.628,29.604,0.28,Bronze,Consumer,False,1.0,107.63,373690.81,1
+ORD-120332,2021-07-22,CUST-13777,UK,Europe,Audio,Bluetooth Speakers,1.0,83.22,99.864,24.972,0.25,Bronze,Enterprise,False,2.0,99.86,250119.23,1
+ORD-101812,2021-07-23,CUST-34225,UK,Europe,Mobile,Chargers,4.0,79.87,383.376,76.67999999999999,0.2,Bronze,Consumer,False,3.0,383.38,250119.23,1
+ORD-193533,2021-07-30,CUST-50319,USA,North America,Home,Cameras,3.0,97.53,351.10799999999995,115.86,0.33,Bronze,Consumer,False,2.0,351.11,373690.81,1
+ORD-231618,2021-07-30,CUST-29453,France,Europe,Home,Cameras,3.0,32.81,118.128,35.436,0.3,Bronze,Consumer,False,0.0,118.13,250119.23,1
+ORD-212642,2021-08-02,CUST-89914,Vietnam,Southeast Asia,Computing,Desktop Computers,4.0,24.13,115.8,17.376,0.15,Bronze,Consumer,False,-1.0,115.8,70281.44,1
+ORD-147389,2021-08-03,CUST-36214,USA,North America,Accessories,Cables,1.0,82.73,99.276,43.68,0.44,Bronze,Consumer,False,3.0,99.28,373690.81,1
+ORD-158640,2021-08-04,CUST-18363,UK,Europe,Accessories,Cables,4.0,75.95,364.572,145.82399999999998,0.4,Bronze,Enterprise,False,-1.0,364.57,250119.23,1
+ORD-195770,2021-08-05,CUST-82224,USA,North America,Audio,Earbuds,5.0,78.36,470.16,129.29999999999998,0.28,Bronze,Consumer,False,3.0,470.16,373690.81,1
+ORD-146592,2021-08-06,CUST-32550,USA,North America,Audio,Bluetooth Speakers,3.0,61.36,220.896,60.74399999999999,0.27,Bronze,Consumer,False,2.0,220.9,373690.81,1
+ORD-127829,2021-08-11,CUST-25842,France,Europe,Mobile,Smart Watches,3.0,94.62,340.644,68.124,0.2,Bronze,Consumer,False,1.0,340.64,250119.23,1
+ORD-197674,2021-08-11,CUST-75673,Germany,Europe,Accessories,Cables,6.0,42.11,303.192,133.404,0.44,Bronze,Consumer,False,1.0,303.19,250119.23,1
+ORD-177940,2021-08-13,CUST-90831,China,Asia,Computing,Tablets,1.0,41.02,49.224,7.38,0.15,Bronze,Consumer,False,2.0,49.22,56747.87,1
+ORD-226950,2021-08-15,CUST-13768,UAE,Middle East,Mobile,Smart Watches,2.0,88.06,211.332,42.264,0.2,Bronze,Consumer,True,1.0,211.33,12357.53,1
+ORD-204487,2021-08-16,CUST-75665,France,Europe,Computing,Laptops,4.0,1619.59,7774.031999999999,1166.1,0.15,Gold,Consumer,False,2.0,7774.03,250119.23,1
+ORD-104890,2021-08-18,CUST-52011,UK,Europe,Audio,Wireless Headphones,7.0,250.98,2108.232,527.064,0.25,Gold,Consumer,False,3.0,2108.23,250119.23,1
+ORD-175231,2021-08-22,CUST-67368,USA,North America,Computing,Laptops,3.0,1911.17,6880.2,1135.236,0.17,Gold,Enterprise,False,3.0,6880.2,373690.81,1
+ORD-179012,2021-08-23,CUST-13765,USA,North America,Computing,Tablets,3.0,82.7,297.72,49.12799999999999,0.17,Bronze,Small Business,False,3.0,297.72,373690.81,1
+ORD-183357,2021-08-24,CUST-52789,Malaysia,Southeast Asia,Audio,Wireless Headphones,3.0,261.86,942.684,235.668,0.25,Silver,Consumer,False,1.0,942.68,70281.44,1
+ORD-109358,2021-08-25,CUST-10069,UK,Europe,Home,Gaming Consoles,5.0,41.67,249.996,75.0,0.3,Bronze,Enterprise,False,0.0,250.0,250119.23,1
+ORD-182414,2021-08-27,CUST-56628,USA,North America,Mobile,Phone Cases,3.0,29.38,105.768,23.268,0.22,Bronze,Consumer,False,3.0,105.77,373690.81,1
+ORD-196370,2021-08-27,CUST-61177,Germany,Europe,Mobile,Chargers,2.0,61.97,148.716,32.712,0.22,Bronze,Education,False,1.0,148.72,250119.23,1
+ORD-183552,2021-08-29,CUST-50077,USA,North America,Accessories,Adapters,5.0,65.33,391.98,172.47599999999997,0.44,Bronze,Consumer,False,-1.0,391.98,373690.81,1
+ORD-139223,2021-08-30,CUST-79294,USA,North America,Mobile,Smart Watches,1.0,58.42,70.104,15.419999999999998,0.22,Bronze,Consumer,False,3.0,70.1,373690.81,1
+ORD-184864,2021-08-31,CUST-29146,UK,Europe,Computing,Monitors,4.0,28.86,138.552,20.784,0.15,Bronze,Enterprise,False,0.0,138.55,250119.23,1
+ORD-117766,2021-09-06,CUST-59101,Thailand,Southeast Asia,Home,Smart Home Devices,2.0,398.75,956.988,287.1,0.3,Silver,Enterprise,False,1.0,956.99,70281.44,1
+ORD-206959,2021-09-06,CUST-63623,USA,North America,Home,Cameras,3.0,58.18,209.46,69.12,0.33,Bronze,Small Business,False,1.0,209.46,373690.81,1
+ORD-238780,2021-09-08,CUST-35330,India,South Asia,Accessories,Stands,4.0,61.38,294.636,117.852,0.4,Bronze,Consumer,True,3.0,294.64,27200.41,1
+ORD-157909,2021-09-09,CUST-86835,UK,Europe,Mobile,Phone Cases,3.0,73.0,262.8,52.56,0.2,Bronze,Consumer,False,0.0,262.8,250119.23,1
+ORD-225561,2021-09-09,CUST-14847,UK,Europe,Accessories,Stands,4.0,63.25,303.612,121.45199999999998,0.4,Bronze,Consumer,False,1.0,303.61,250119.23,1
+ORD-123017,2021-09-11,CUST-65925,Netherlands,Europe,Home,Cameras,5.0,58.14,348.84,104.652,0.3,Bronze,Consumer,False,-1.0,348.84,250119.23,1
+ORD-161935,2021-09-11,CUST-99162,Mexico,Latin America,Computing,Desktop Computers,2.0,78.89,189.348,28.404,0.15,Bronze,Small Business,False,3.0,189.35,32549.43,1
+ORD-235950,2021-09-12,CUST-54701,USA,North America,Mobile,Smart Watches,2.0,77.47,185.928,40.908,0.22,Bronze,Consumer,False,0.0,185.93,373690.81,1
+ORD-205729,2021-09-13,CUST-73473,France,Europe,Home,Cameras,3.0,87.07,313.464,94.044,0.3,Bronze,Consumer,True,2.0,313.46,250119.23,1
+ORD-192383,2021-09-13,CUST-99277,UK,Europe,Home,Cameras,3.0,51.86,186.684,56.004,0.3,Bronze,Consumer,False,3.0,186.68,250119.23,1
+ORD-224521,2021-09-23,CUST-35879,South Korea,Asia,Home,Gaming Consoles,2.0,90.04,216.096,64.836,0.3,Bronze,Enterprise,False,-1.0,216.1,56747.87,1
+ORD-227165,2021-09-24,CUST-11014,Canada,North America,Mobile,Chargers,1.0,60.55,72.66,15.984,0.22,Bronze,Enterprise,False,1.0,72.66,373690.81,1
+ORD-152386,2021-09-28,CUST-68573,USA,North America,Mobile,Smartphones,3.0,814.3,2931.468,644.928,0.22,Gold,Consumer,False,3.0,2931.47,373690.81,1
+ORD-219122,2021-09-28,CUST-76942,Germany,Europe,Audio,Soundbars,4.0,62.84,301.632,82.95599999999999,0.28,Bronze,Consumer,False,2.0,301.63,250119.23,1
+ORD-196957,2021-09-29,CUST-81035,USA,North America,Home,Gaming Consoles,2.0,73.24,175.76399999999998,58.008,0.33,Bronze,Consumer,False,0.0,175.76,373690.81,1
+ORD-105431,2021-09-29,CUST-72871,USA,North America,Mobile,Smart Watches,2.0,50.02,120.036,26.412000000000003,0.22,Bronze,Consumer,False,2.0,120.04,373690.81,1
+ORD-126130,2021-10-01,CUST-30509,USA,North America,Audio,Earbuds,1.0,95.2,114.24,31.416,0.28,Bronze,Consumer,False,1.0,114.24,373690.81,1
+ORD-116889,2021-10-01,CUST-10477,Japan,Asia,Audio,Earbuds,3.0,25.13,90.48,22.62,0.25,Bronze,Consumer,False,2.0,90.48,56747.87,1
+ORD-139628,2021-10-03,CUST-36896,India,South Asia,Home,Smart Home Devices,4.0,343.89,1650.696,495.204,0.3,Gold,Consumer,False,-1.0,1650.7,27200.41,1
+ORD-158079,2021-10-05,CUST-84463,India,South Asia,Computing,Laptops,1.0,1267.78,1521.336,228.204,0.15,Gold,Consumer,False,0.0,1521.34,27200.41,1
+ORD-150488,2021-10-07,CUST-82969,UK,Europe,Audio,Earbuds,2.0,85.15,204.36,51.096,0.25,Bronze,Consumer,False,0.0,204.36,250119.23,1
+ORD-170364,2021-10-13,CUST-81514,China,Asia,Home,TVs,3.0,2513.06,9047.004,2714.1,0.3,Gold,Consumer,False,-1.0,9047.0,56747.87,1
+ORD-138347,2021-10-14,CUST-46399,Germany,Europe,Audio,Soundbars,1.0,57.64,69.16799999999999,19.02,0.27,Bronze,Consumer,False,2.0,69.17,250119.23,1
+ORD-141398,2021-10-16,CUST-13999,USA,North America,Home,TVs,7.0,959.51,8059.86,2659.752,0.33,Gold,Consumer,False,3.0,8059.86,373690.81,1
+ORD-187162,2021-10-17,CUST-73913,Canada,North America,Home,Gaming Consoles,1.0,50.35,60.42,19.944,0.33,Bronze,Small Business,False,-1.0,60.42,373690.81,1
+ORD-215169,2021-10-27,CUST-68092,France,Europe,Computing,Desktop Computers,2.0,21.77,52.248,7.836,0.15,Bronze,Consumer,False,3.0,52.25,250119.23,1
+ORD-199094,2021-10-28,CUST-91616,South Korea,Asia,Audio,Soundbars,5.0,66.63,399.792,99.948,0.25,Bronze,Enterprise,False,-1.0,399.79,56747.87,1
+ORD-177559,2021-10-30,CUST-50083,Canada,North America,Accessories,Adapters,4.0,29.66,142.344,62.62799999999999,0.44,Bronze,Education,False,2.0,142.34,373690.81,1
+ORD-163582,2021-11-06,CUST-39478,USA,North America,Computing,Desktop Computers,4.0,76.78,368.568,60.816,0.17,Bronze,Enterprise,False,0.0,368.57,373690.81,1
+ORD-132455,2021-11-08,CUST-91294,Netherlands,Europe,Audio,Earbuds,2.0,62.24,149.376,37.344,0.25,Bronze,Education,False,3.0,149.38,250119.23,1
+ORD-139588,2021-11-10,CUST-13881,USA,North America,Home,TVs,2.0,574.16,1377.972,454.728,0.33,Gold,Consumer,False,2.0,1377.97,373690.81,1
+ORD-241701,2021-11-11,CUST-43573,USA,North America,Accessories,Cables,2.0,77.43,185.832,81.768,0.44,Bronze,Consumer,False,3.0,185.83,373690.81,1
+ORD-149332,2021-11-12,CUST-35973,Canada,North America,Computing,Desktop Computers,3.0,69.24,249.276,41.136,0.17,Bronze,Enterprise,False,3.0,249.28,373690.81,1
+ORD-214480,2021-11-12,CUST-45372,Canada,North America,Mobile,Chargers,3.0,76.0,273.588,60.19199999999999,0.22,Bronze,Consumer,False,3.0,273.59,373690.81,1
+ORD-224963,2021-11-14,CUST-90587,USA,North America,Home,Gaming Consoles,2.0,90.51,217.212,71.67599999999999,0.33,Bronze,Enterprise,False,-1.0,217.21,373690.81,1
+ORD-196352,2021-11-14,CUST-19193,Germany,Europe,Computing,Monitors,2.0,83.78,201.06,33.18,0.17,Bronze,Consumer,False,3.0,201.06,250119.23,1
+ORD-191979,2021-11-19,CUST-31625,Australia,Oceania,Accessories,Batteries,3.0,89.34,321.612,128.652,0.4,Bronze,Small Business,False,0.0,321.61,32044.77,1
+ORD-108091,2021-11-23,CUST-22687,Spain,Europe,Home,TVs,4.0,1261.57,6055.524,1816.656,0.3,Gold,Consumer,False,2.0,6055.52,250119.23,1
+ORD-193963,2021-11-23,CUST-79333,Vietnam,Southeast Asia,Home,Smart Home Devices,1.0,426.21,511.452,153.432,0.3,Silver,Consumer,False,-1.0,511.45,70281.44,1
+ORD-175102,2021-11-23,CUST-76620,Germany,Europe,Audio,Bluetooth Speakers,2.0,66.97,160.716,44.196,0.27,Bronze,Consumer,False,2.0,160.72,250119.23,1
+ORD-248180,2021-12-01,CUST-11321,USA,North America,Mobile,Chargers,3.0,22.69,81.696,17.976,0.22,Bronze,Education,False,-1.0,81.7,373690.81,1
+ORD-207701,2021-12-01,CUST-82352,Germany,Europe,Computing,Laptops,3.0,1765.2,6354.708,1048.524,0.16,Gold,Consumer,False,-1.0,6354.71,250119.23,1
+ORD-190657,2021-12-02,CUST-88817,USA,North America,Computing,Desktop Computers,5.0,68.69,412.116,68.004,0.17,Bronze,Consumer,False,-1.0,412.12,373690.81,1
+ORD-233992,2021-12-03,CUST-57458,France,Europe,Mobile,Smartphones,2.0,686.08,1646.604,329.316,0.2,Gold,Consumer,False,1.0,1646.6,250119.23,1
+ORD-214989,2021-12-10,CUST-85232,South Korea,Asia,Computing,Desktop Computers,3.0,53.21,191.568,28.74,0.15,Bronze,Education,False,0.0,191.57,56747.87,1
+ORD-166841,2021-12-10,CUST-79566,USA,North America,Home,Cameras,1.0,99.67,119.604,39.468,0.33,Bronze,Enterprise,False,3.0,119.6,373690.81,1
+ORD-166615,2021-12-15,CUST-85662,USA,North America,Computing,Tablets,3.0,38.41,138.28799999999998,22.812,0.16,Bronze,Enterprise,False,3.0,138.29,373690.81,1
+ORD-201671,2021-12-16,CUST-27839,China,Asia,Computing,Desktop Computers,4.0,47.72,229.056,34.355999999999995,0.15,Bronze,Consumer,False,0.0,229.06,56747.87,1
+ORD-105330,2021-12-18,CUST-93603,Vietnam,Southeast Asia,Home,Gaming Consoles,2.0,29.78,71.484,21.444,0.3,Bronze,Small Business,False,-1.0,71.48,70281.44,1
+ORD-199184,2021-12-19,CUST-10954,France,Europe,Accessories,Cables,1.0,42.44,50.928,20.376,0.4,Bronze,Education,False,2.0,50.93,250119.23,1
+ORD-199482,2021-12-21,CUST-86067,Canada,North America,Computing,Laptops,4.0,808.51,3880.86,640.3439999999999,0.17,Gold,Consumer,True,2.0,3880.86,373690.81,1
+ORD-162516,2022-01-01,CUST-99368,USA,North America,Mobile,Phone Cases,5.0,66.23,463.582,101.98999999999998,0.22,Bronze,Consumer,False,-1.0,463.58,373690.81,1
+ORD-171009,2022-01-02,CUST-12620,Japan,Asia,Mobile,Chargers,4.0,77.49,433.93,86.786,0.2,Bronze,Education,False,3.0,433.93,56747.87,1
+ORD-162004,2022-01-02,CUST-51852,Germany,Europe,Audio,Soundbars,4.0,40.85,228.76,62.91599999999999,0.28,Bronze,Consumer,False,0.0,228.76,250119.23,1
+ORD-212812,2022-01-03,CUST-87239,USA,North America,Computing,Tablets,1.0,63.94,89.51599999999999,14.77,0.16,Bronze,Consumer,False,2.0,89.52,373690.81,1
+ORD-201443,2022-01-04,CUST-59707,USA,North America,Computing,Laptops,2.0,1323.94,3707.018,611.66,0.17,Gold,Consumer,False,0.0,3707.02,373690.81,1
+ORD-138279,2022-01-04,CUST-46867,USA,North America,Mobile,Chargers,3.0,25.26,106.106,23.338,0.22,Bronze,Consumer,False,0.0,106.11,373690.81,1
+ORD-197618,2022-01-09,CUST-14421,Canada,North America,Accessories,Batteries,6.0,25.22,211.834,93.19799999999998,0.44,Bronze,Small Business,False,1.0,211.83,373690.81,1
+ORD-132102,2022-01-13,CUST-55943,Canada,North America,Accessories,Adapters,5.0,31.09,217.616,95.76,0.44,Bronze,Consumer,True,-1.0,217.62,373690.81,1
+ORD-165362,2022-01-14,CUST-99523,USA,North America,Audio,Bluetooth Speakers,2.0,22.72,63.602,17.486,0.27,Bronze,Consumer,False,0.0,63.6,373690.81,1
+ORD-210322,2022-01-15,CUST-62023,Germany,Europe,Accessories,Adapters,3.0,83.87,352.254,154.99399999999997,0.44,Bronze,Small Business,False,3.0,352.25,250119.23,1
+ORD-199829,2022-01-16,CUST-20706,Singapore,Southeast Asia,Accessories,Cables,2.0,31.69,88.746,35.504,0.4,Bronze,Consumer,False,3.0,88.75,70281.44,1
+ORD-131895,2022-01-19,CUST-17410,Brazil,South America,Computing,Tablets,3.0,96.13,403.746,60.56399999999999,0.15,Bronze,Consumer,False,0.0,403.75,9366.88,1
+ORD-216269,2022-01-22,CUST-88925,Italy,Europe,Computing,Monitors,2.0,32.1,89.88,13.482,0.15,Bronze,Small Business,False,0.0,89.88,250119.23,1
+ORD-182730,2022-01-23,CUST-83740,Canada,North America,Computing,Desktop Computers,2.0,69.43,194.418,32.074,0.16,Bronze,Enterprise,False,-1.0,194.42,373690.81,1
+ORD-191958,2022-01-26,CUST-92915,USA,North America,Mobile,Smart Watches,3.0,46.31,194.488,42.784,0.22,Bronze,Consumer,False,2.0,194.49,373690.81,1
+ORD-153400,2022-01-26,CUST-18074,Australia,Oceania,Computing,Desktop Computers,1.0,92.57,129.59799999999998,19.446,0.15,Bronze,Small Business,False,-1.0,129.6,32044.77,1
+ORD-182972,2022-01-27,CUST-38375,Australia,Oceania,Mobile,Phone Cases,5.0,87.55,612.8639999999999,122.57,0.2,Silver,Consumer,False,2.0,612.86,32044.77,1
+ORD-248773,2022-01-27,CUST-72807,UK,Europe,Mobile,Smart Watches,3.0,50.55,212.31,42.462,0.2,Bronze,Consumer,False,-1.0,212.31,250119.23,1
+ORD-107492,2022-01-27,CUST-65522,USA,North America,Mobile,Chargers,2.0,70.39,197.106,43.358,0.22,Bronze,Consumer,False,2.0,197.11,373690.81,1
+ORD-153731,2022-01-28,CUST-28762,Canada,North America,Mobile,Smart Watches,4.0,29.65,166.012,36.526,0.22,Bronze,Consumer,False,2.0,166.01,373690.81,1
+ORD-214675,2022-01-29,CUST-18838,Singapore,Southeast Asia,Mobile,Phone Cases,2.0,85.46,239.302,47.86599999999999,0.2,Bronze,Consumer,False,1.0,239.3,70281.44,1
+ORD-137240,2022-01-31,CUST-86784,USA,North America,Audio,Bluetooth Speakers,1.0,61.15,85.61,23.548,0.28,Bronze,Consumer,False,3.0,85.61,373690.81,1
+ORD-127890,2022-02-01,CUST-88404,Vietnam,Southeast Asia,Audio,Wireless Headphones,2.0,292.36,818.622,204.652,0.25,Silver,Small Business,False,-1.0,818.62,70281.44,1
+ORD-133986,2022-02-09,CUST-71608,South Korea,Asia,Audio,Bluetooth Speakers,5.0,54.38,380.632,95.158,0.25,Bronze,Consumer,False,-1.0,380.63,56747.87,1
+ORD-107416,2022-02-10,CUST-25238,USA,North America,Accessories,Cables,2.0,77.62,217.322,95.62,0.44,Bronze,Consumer,False,3.0,217.32,373690.81,1
+ORD-187518,2022-02-12,CUST-54775,Thailand,Southeast Asia,Home,TVs,4.0,2350.22,13161.231999999998,3948.364,0.3,Gold,Consumer,False,2.0,13161.23,70281.44,1
+ORD-111501,2022-02-13,CUST-98397,Malaysia,Southeast Asia,Accessories,Batteries,3.0,67.57,283.78,113.512,0.4,Bronze,Small Business,True,-1.0,283.78,70281.44,1
+ORD-224088,2022-02-14,CUST-57475,Canada,North America,Audio,Earbuds,4.0,48.8,273.308,75.152,0.27,Bronze,Consumer,False,0.0,273.31,373690.81,1
+ORD-234180,2022-02-18,CUST-98233,Italy,Europe,Computing,Laptops,1.0,1203.82,1685.3479999999995,252.798,0.15,Gold,Consumer,False,3.0,1685.35,250119.23,1
+ORD-196339,2022-02-19,CUST-79799,France,Europe,Audio,Earbuds,5.0,85.81,600.6419999999999,150.164,0.25,Silver,Consumer,False,2.0,600.64,250119.23,1
+ORD-180724,2022-02-20,CUST-66973,China,Asia,Audio,Wireless Headphones,3.0,264.47,1110.7879999999998,277.704,0.25,Gold,Consumer,False,2.0,1110.79,56747.87,1
+ORD-182907,2022-02-21,CUST-12080,USA,North America,Accessories,Stands,5.0,48.23,337.624,148.554,0.44,Bronze,Consumer,False,-1.0,337.62,373690.81,1
+ORD-136930,2022-02-22,CUST-85853,Canada,North America,Audio,Wireless Headphones,3.0,251.79,1057.504,290.808,0.27,Gold,Consumer,True,-1.0,1057.5,373690.81,1
+ORD-231102,2022-02-26,CUST-30595,Spain,Europe,Audio,Bluetooth Speakers,5.0,41.58,291.04599999999994,72.758,0.25,Bronze,Consumer,False,2.0,291.05,250119.23,1
+ORD-126570,2022-02-26,CUST-80083,UK,Europe,Computing,Laptops,5.0,1267.77,8874.403999999999,1331.162,0.15,Gold,Education,False,-1.0,8874.4,250119.23,1
+ORD-131243,2022-02-26,CUST-57207,UAE,Middle East,Mobile,Smartphones,2.0,341.47,956.116,191.226,0.2,Silver,Small Business,False,2.0,956.12,12357.53,1
+ORD-207883,2022-02-27,CUST-90959,USA,North America,Computing,Tablets,1.0,30.88,43.232,7.126,0.16,Bronze,Consumer,True,2.0,43.23,373690.81,1
+ORD-190018,2022-03-04,CUST-79838,Canada,North America,Audio,Soundbars,1.0,51.17,71.63799999999999,19.698,0.27,Bronze,Consumer,False,-1.0,71.64,373690.81,1
+ORD-110395,2022-03-05,CUST-63023,UK,Europe,Audio,Wireless Headphones,2.0,240.37,673.0219999999999,168.252,0.25,Silver,Consumer,False,1.0,673.02,250119.23,1
+ORD-142246,2022-03-06,CUST-37725,Australia,Oceania,Audio,Earbuds,4.0,20.35,113.96,28.49,0.25,Bronze,Consumer,False,-1.0,113.96,32044.77,1
+ORD-107767,2022-03-07,CUST-50553,USA,North America,Computing,Desktop Computers,3.0,58.11,244.076,40.278,0.17,Bronze,Consumer,False,1.0,244.08,373690.81,1
+ORD-241621,2022-03-07,CUST-94071,Canada,North America,Mobile,Smart Watches,6.0,54.38,456.75,100.492,0.22,Bronze,Consumer,False,3.0,456.75,373690.81,1
+ORD-247040,2022-03-08,CUST-44251,Australia,Oceania,Home,TVs,4.0,1628.85,9121.56,2736.468,0.3,Gold,Enterprise,False,0.0,9121.56,32044.77,1
+ORD-134412,2022-03-16,CUST-49566,India,South Asia,Audio,Earbuds,2.0,62.01,173.614,43.4,0.25,Bronze,Small Business,False,1.0,173.61,27200.41,1
+ORD-131069,2022-03-19,CUST-52974,Germany,Europe,Accessories,Stands,3.0,21.51,90.342,39.746,0.44,Bronze,Consumer,False,1.0,90.34,250119.23,1
+ORD-110140,2022-03-21,CUST-20006,Canada,North America,Accessories,Cables,2.0,56.75,158.914,69.916,0.44,Bronze,Enterprise,False,1.0,175.38,373690.81,2
+ORD-105761,2022-03-22,CUST-14461,Italy,Europe,Audio,Wireless Headphones,4.0,283.79,1589.238,397.306,0.25,Gold,Consumer,False,2.0,1589.24,250119.23,1
+ORD-146383,2022-03-23,CUST-97428,Singapore,Southeast Asia,Home,Smart Home Devices,5.0,342.94,2400.552,720.16,0.3,Gold,Small Business,False,2.0,2400.55,70281.44,1
+ORD-154406,2022-03-25,CUST-48412,UK,Europe,Home,Gaming Consoles,5.0,98.96,692.706,207.816,0.3,Silver,Consumer,False,3.0,692.71,250119.23,1
+ORD-213686,2022-03-28,CUST-61816,India,South Asia,Mobile,Chargers,2.0,99.02,277.242,55.45399999999999,0.2,Bronze,Small Business,False,0.0,277.24,27200.41,1
+ORD-103469,2022-03-29,CUST-16387,Germany,Europe,Mobile,Phone Cases,4.0,75.92,425.152,93.534,0.22,Bronze,Consumer,False,3.0,425.15,250119.23,1
+ORD-180047,2022-04-02,CUST-65401,USA,North America,Audio,Earbuds,2.0,33.84,94.752,26.054,0.27,Bronze,Consumer,False,3.0,94.75,373690.81,1
+ORD-225744,2022-04-06,CUST-58153,USA,North America,Audio,Wireless Headphones,4.0,214.82,1202.9779999999998,330.82,0.28,Gold,Consumer,False,0.0,1202.98,373690.81,1
+ORD-236065,2022-04-06,CUST-74416,Canada,North America,Computing,Tablets,3.0,91.91,386.008,63.686,0.16,Bronze,Consumer,False,0.0,386.01,373690.81,1
+ORD-115110,2022-04-15,CUST-96800,Netherlands,Europe,Home,Smart Home Devices,3.0,253.45,1064.504,319.354,0.3,Gold,Consumer,False,1.0,1064.5,250119.23,1
+ORD-154706,2022-04-17,CUST-32671,USA,North America,Mobile,Smart Watches,3.0,43.14,181.188,39.858,0.22,Bronze,Consumer,False,0.0,181.19,373690.81,1
+ORD-212844,2022-04-26,CUST-47014,Spain,Europe,Audio,Soundbars,4.0,81.43,455.9939999999999,114.002,0.25,Bronze,Consumer,False,1.0,455.99,250119.23,1
+ORD-209544,2022-04-26,CUST-31833,Netherlands,Europe,Mobile,Phone Cases,2.0,47.46,132.888,26.572,0.2,Bronze,Small Business,False,1.0,132.89,250119.23,1
+ORD-220620,2022-04-27,CUST-13963,Thailand,Southeast Asia,Home,TVs,2.0,499.26,1397.914,419.37,0.3,Gold,Consumer,False,-1.0,1397.91,70281.44,1
+ORD-121003,2022-04-27,CUST-11632,Japan,Asia,Mobile,Smart Watches,3.0,95.49,401.0439999999999,80.20599999999999,0.2,Bronze,Education,False,3.0,401.04,56747.87,1
+ORD-240509,2022-04-30,CUST-47461,France,Europe,Home,Cameras,3.0,96.66,405.986,121.8,0.3,Bronze,Consumer,False,-1.0,405.99,250119.23,1
+ORD-152427,2022-05-02,CUST-28095,Netherlands,Europe,Computing,Laptops,4.0,1288.08,7213.234,1081.99,0.15,Gold,Consumer,False,2.0,7213.23,250119.23,1
+ORD-227757,2022-05-06,CUST-42519,Canada,North America,Computing,Laptops,1.0,908.37,1271.7179999999998,209.832,0.16,Gold,Education,False,3.0,1271.72,373690.81,1
+ORD-172217,2022-05-09,CUST-91482,USA,North America,Home,Smart Home Devices,2.0,429.29,1202.012,396.662,0.33,Gold,Consumer,False,2.0,1202.01,373690.81,1
+ORD-225908,2022-05-11,CUST-47794,USA,North America,Mobile,Phone Cases,3.0,76.85,322.784,71.008,0.22,Bronze,Consumer,False,3.0,322.78,373690.81,1
+ORD-244082,2022-05-11,CUST-76658,USA,North America,Audio,Soundbars,5.0,91.14,637.9939999999999,175.44799999999998,0.27,Silver,Consumer,False,-1.0,637.99,373690.81,1
+ORD-174669,2022-05-14,CUST-41499,Canada,North America,Accessories,Stands,3.0,46.26,194.292,85.484,0.44,Bronze,Consumer,False,2.0,194.29,373690.81,1
+ORD-240418,2022-05-14,CUST-10668,France,Europe,Home,Cameras,3.0,28.23,118.552,35.559999999999995,0.3,Bronze,Consumer,False,0.0,118.55,250119.23,1
+ORD-245039,2022-05-16,CUST-74557,Mexico,Latin America,Accessories,Adapters,2.0,63.78,178.59799999999998,71.442,0.4,Bronze,Consumer,False,-1.0,178.6,32549.43,1
+ORD-191183,2022-05-19,CUST-74121,Spain,Europe,Mobile,Smartphones,3.0,1046.97,4397.273999999999,879.4519999999999,0.2,Gold,Consumer,False,2.0,4397.27,250119.23,1
+ORD-162549,2022-05-19,CUST-25093,Japan,Asia,Accessories,Stands,4.0,66.47,372.232,148.89,0.4,Bronze,Consumer,False,2.0,372.23,56747.87,1
+ORD-190706,2022-05-21,CUST-26755,USA,North America,Home,Smart Home Devices,3.0,322.42,1354.178,446.88,0.33,Gold,Consumer,False,1.0,1354.18,373690.81,1
+ORD-233712,2022-05-24,CUST-63535,Vietnam,Southeast Asia,Computing,Monitors,3.0,59.91,251.636,37.744,0.15,Bronze,Consumer,False,-1.0,251.64,70281.44,1
+ORD-155642,2022-05-25,CUST-37546,USA,North America,Accessories,Adapters,2.0,90.97,254.73,112.084,0.44,Bronze,Enterprise,False,1.0,254.73,373690.81,1
+ORD-245751,2022-05-28,CUST-48729,USA,North America,Accessories,Adapters,2.0,98.79,276.612,121.716,0.44,Bronze,Consumer,False,-1.0,276.61,373690.81,1
+ORD-124339,2022-05-30,CUST-15024,China,Asia,Home,Cameras,6.0,20.93,175.826,52.752,0.3,Bronze,Enterprise,False,2.0,175.83,56747.87,1
+ORD-179008,2022-06-04,CUST-79340,USA,North America,Computing,Monitors,2.0,74.9,209.734,34.608,0.17,Bronze,Consumer,False,-1.0,209.73,373690.81,1
+ORD-180282,2022-06-14,CUST-94392,UK,Europe,Accessories,Adapters,4.0,97.13,543.9279999999999,217.574,0.4,Silver,Consumer,False,3.0,543.93,250119.23,1
+ORD-136737,2022-06-14,CUST-99499,Canada,North America,Mobile,Smart Watches,3.0,57.33,240.772,52.976,0.22,Bronze,Consumer,False,3.0,240.77,373690.81,1
+ORD-195182,2022-06-19,CUST-84858,USA,North America,Mobile,Chargers,4.0,38.95,218.148,47.992,0.22,Bronze,Consumer,False,1.0,218.15,373690.81,1
+ORD-180235,2022-06-21,CUST-46604,Japan,Asia,Home,Gaming Consoles,1.0,65.33,91.462,27.44,0.3,Bronze,Small Business,False,3.0,91.46,56747.87,1
+ORD-221710,2022-06-25,CUST-62600,Mexico,Latin America,Mobile,Smartphones,1.0,531.9,744.66,148.932,0.2,Silver,Consumer,False,1.0,744.66,32549.43,1
+ORD-199517,2022-06-27,CUST-39546,USA,North America,Accessories,Batteries,4.0,73.22,410.032,180.418,0.44,Bronze,Consumer,False,2.0,410.03,373690.81,1
+ORD-244498,2022-06-27,CUST-32349,Germany,Europe,Mobile,Chargers,1.0,49.3,69.02,15.189999999999998,0.22,Bronze,Education,False,2.0,69.02,250119.23,1
+ORD-161112,2022-06-29,CUST-51643,USA,North America,Computing,Desktop Computers,1.0,56.19,78.666,12.977999999999998,0.16,Bronze,Small Business,False,2.0,78.67,373690.81,1
+ORD-183564,2022-06-30,CUST-92559,USA,North America,Computing,Desktop Computers,3.0,50.0,210.014,34.65,0.16,Bronze,Enterprise,True,0.0,210.01,373690.81,1
+ORD-211109,2022-06-30,CUST-35414,France,Europe,Audio,Bluetooth Speakers,2.0,92.88,260.064,65.01599999999999,0.25,Bronze,Consumer,False,3.0,260.06,250119.23,1
+ORD-151513,2022-07-02,CUST-24587,Malaysia,Southeast Asia,Computing,Tablets,2.0,69.07,193.396,29.008,0.15,Bronze,Consumer,False,-1.0,193.4,70281.44,1
+ORD-210039,2022-07-03,CUST-79820,France,Europe,Audio,Earbuds,1.0,66.05,92.46999999999998,23.114,0.25,Bronze,Consumer,False,0.0,92.47,250119.23,1
+ORD-165757,2022-07-09,CUST-61087,Singapore,Southeast Asia,Audio,Earbuds,5.0,25.51,178.59799999999998,44.646,0.25,Bronze,Small Business,True,-1.0,178.6,70281.44,1
+ORD-174308,2022-07-14,CUST-22992,USA,North America,Computing,Tablets,2.0,42.68,119.48999999999998,19.712,0.16,Bronze,Small Business,False,1.0,119.49,373690.81,1
+ORD-220498,2022-07-17,CUST-87283,Australia,Oceania,Mobile,Smartphones,4.0,536.95,3006.92,601.384,0.2,Gold,Small Business,False,3.0,3006.92,32044.77,1
+ORD-172292,2022-07-27,CUST-56463,UAE,Middle East,Home,TVs,2.0,1205.66,3375.848,1012.76,0.3,Gold,Small Business,False,1.0,3375.85,12357.53,1
+ORD-101876,2022-07-30,CUST-41285,USA,North America,Mobile,Smartphones,4.0,379.01,2122.442,466.942,0.22,Gold,Consumer,False,3.0,2122.44,373690.81,1
+ORD-245918,2022-08-02,CUST-91587,USA,North America,Mobile,Smart Watches,2.0,50.35,140.98,31.009999999999994,0.22,Bronze,Consumer,False,0.0,140.98,373690.81,1
+ORD-233336,2022-08-10,CUST-18649,Canada,North America,Audio,Bluetooth Speakers,5.0,86.96,608.7479999999999,167.41199999999998,0.28,Silver,Consumer,False,-1.0,608.75,373690.81,1
+ORD-144032,2022-08-11,CUST-97167,USA,North America,Mobile,Smartphones,2.0,1185.85,3320.366,730.478,0.22,Gold,Enterprise,False,3.0,3320.37,373690.81,1
+ORD-180668,2022-08-12,CUST-77680,USA,North America,Computing,Laptops,3.0,814.02,3418.898,564.116,0.16,Gold,Consumer,False,1.0,3418.9,373690.81,1
+ORD-115276,2022-08-13,CUST-29317,USA,North America,Computing,Monitors,3.0,41.53,174.41199999999998,28.783999999999995,0.17,Bronze,Consumer,False,0.0,174.41,373690.81,1
+ORD-149400,2022-08-14,CUST-50045,USA,North America,Computing,Monitors,7.0,46.92,459.802,75.86599999999999,0.16,Bronze,Consumer,False,-1.0,459.8,373690.81,1
+ORD-149306,2022-08-15,CUST-53462,Spain,Europe,Home,Gaming Consoles,4.0,42.45,237.748,71.33,0.3,Bronze,Enterprise,True,1.0,237.75,250119.23,1
+ORD-166946,2022-08-17,CUST-46213,USA,North America,Home,Smart Home Devices,3.0,264.22,1109.7099999999998,366.198,0.33,Gold,Consumer,False,1.0,1109.71,373690.81,1
+ORD-221791,2022-08-26,CUST-67976,Italy,Europe,Audio,Wireless Headphones,1.0,109.06,152.684,38.178,0.25,Bronze,Consumer,False,0.0,152.68,250119.23,1
+ORD-199540,2022-08-26,CUST-13720,Japan,Asia,Mobile,Chargers,3.0,88.51,371.728,74.34,0.2,Gold,Consumer,False,2.0,865.22,56747.87,2
+ORD-107487,2022-08-27,CUST-44379,Singapore,Southeast Asia,Home,Cameras,2.0,50.6,141.68,42.504,0.3,Bronze,Consumer,False,-1.0,141.68,70281.44,1
+ORD-152250,2022-08-27,CUST-64002,USA,North America,Home,Cameras,3.0,67.4,283.094,93.422,0.33,Bronze,Consumer,False,3.0,283.09,373690.81,1
+ORD-124011,2022-08-31,CUST-43327,UAE,Middle East,Accessories,Adapters,2.0,29.04,81.312,32.522,0.4,Bronze,Consumer,False,1.0,81.31,12357.53,1
+ORD-118795,2022-08-31,CUST-39371,Japan,Asia,Audio,Wireless Headphones,3.0,97.53,409.64,102.41,0.25,Bronze,Enterprise,False,-1.0,409.64,56747.87,1
+ORD-226235,2022-09-02,CUST-15195,Singapore,Southeast Asia,Audio,Wireless Headphones,4.0,98.54,551.852,137.956,0.25,Silver,Consumer,False,3.0,551.85,70281.44,1
+ORD-110870,2022-09-05,CUST-69894,Singapore,Southeast Asia,Accessories,Stands,2.0,76.01,212.814,85.134,0.4,Bronze,Enterprise,False,1.0,212.81,70281.44,1
+ORD-189558,2022-09-06,CUST-63596,France,Europe,Audio,Bluetooth Speakers,5.0,64.44,451.0799999999999,112.76999999999998,0.25,Bronze,Consumer,False,2.0,451.08,250119.23,1
+ORD-180491,2022-09-07,CUST-44352,USA,North America,Mobile,Smartphones,2.0,564.69,1581.146,347.858,0.22,Gold,Consumer,False,2.0,1581.15,373690.81,1
+ORD-107703,2022-09-08,CUST-97857,China,Asia,Accessories,Cables,2.0,79.97,223.916,89.57199999999999,0.4,Bronze,Consumer,False,2.0,223.92,56747.87,1
+ORD-124257,2022-09-10,CUST-91366,Canada,North America,Home,Cameras,4.0,28.53,159.796,52.738,0.33,Bronze,Small Business,False,3.0,159.8,373690.81,1
+ORD-140208,2022-09-11,CUST-15185,USA,North America,Mobile,Phone Cases,4.0,62.82,351.778,77.392,0.22,Bronze,Consumer,False,-1.0,351.78,373690.81,1
+ORD-127964,2022-09-12,CUST-29843,USA,North America,Accessories,Adapters,3.0,91.83,385.7,169.708,0.44,Bronze,Consumer,False,3.0,385.7,373690.81,1
+ORD-202640,2022-09-14,CUST-43846,Canada,North America,Audio,Bluetooth Speakers,1.0,42.75,59.85,16.464,0.28,Bronze,Small Business,False,0.0,59.85,373690.81,1
+ORD-248177,2022-09-15,CUST-24906,Vietnam,Southeast Asia,Audio,Wireless Headphones,3.0,153.37,644.154,161.042,0.25,Silver,Consumer,False,-1.0,644.15,70281.44,1
+ORD-175273,2022-09-16,CUST-78821,Canada,North America,Audio,Wireless Headphones,3.0,182.91,768.208,211.26,0.28,Silver,Consumer,False,2.0,768.21,373690.81,1
+ORD-196345,2022-09-19,CUST-57826,South Korea,Asia,Audio,Bluetooth Speakers,1.0,75.31,105.434,26.361999999999995,0.25,Bronze,Consumer,False,1.0,105.43,56747.87,1
+ORD-156537,2022-09-19,CUST-35060,China,Asia,Computing,Tablets,3.0,68.03,285.712,42.854,0.15,Bronze,Enterprise,False,2.0,285.71,56747.87,1
+ORD-235390,2022-09-20,CUST-92229,Malaysia,Southeast Asia,Accessories,Adapters,3.0,57.09,239.764,95.9,0.4,Bronze,Consumer,False,-1.0,239.76,70281.44,1
+ORD-139797,2022-09-27,CUST-87793,USA,North America,Mobile,Smartphones,2.0,853.09,2388.666,525.504,0.22,Gold,Consumer,False,1.0,2388.67,373690.81,1
+ORD-113228,2022-09-29,CUST-75150,France,Europe,Home,Gaming Consoles,2.0,58.54,163.91199999999998,49.182,0.3,Bronze,Consumer,False,1.0,163.91,250119.23,1
+ORD-244166,2022-09-30,CUST-37149,Singapore,Southeast Asia,Computing,Desktop Computers,3.0,25.93,108.892,16.337999999999997,0.15,Bronze,Consumer,False,2.0,108.89,70281.44,1
+ORD-208457,2022-10-06,CUST-79885,Italy,Europe,Audio,Soundbars,3.0,61.36,257.726,64.428,0.25,Bronze,Small Business,False,-1.0,257.73,250119.23,1
+ORD-172835,2022-10-17,CUST-80169,Canada,North America,Audio,Earbuds,2.0,56.93,159.404,43.834,0.27,Bronze,Enterprise,False,-1.0,159.4,373690.81,1
+ORD-130969,2022-10-19,CUST-54177,UAE,Middle East,Computing,Desktop Computers,5.0,98.2,687.4,103.11,0.15,Silver,Consumer,False,0.0,687.4,12357.53,1
+ORD-216852,2022-10-19,CUST-84230,Australia,Oceania,Home,TVs,5.0,1271.82,8902.725999999999,2670.822,0.3,Gold,Consumer,False,3.0,8902.73,32044.77,1
+ORD-238011,2022-10-19,CUST-24029,USA,North America,Computing,Monitors,1.0,49.87,69.818,11.522,0.17,Bronze,Consumer,False,0.0,69.82,373690.81,1
+ORD-242821,2022-10-21,CUST-98854,France,Europe,Mobile,Chargers,2.0,30.82,86.30999999999999,17.262,0.2,Bronze,Consumer,False,-1.0,86.31,250119.23,1
+ORD-144274,2022-10-29,CUST-46405,UK,Europe,Audio,Bluetooth Speakers,3.0,74.14,311.374,77.84,0.25,Bronze,Small Business,False,0.0,311.37,250119.23,1
+ORD-247940,2022-10-29,CUST-16463,UK,Europe,Accessories,Batteries,2.0,35.49,99.372,39.746,0.4,Bronze,Education,False,1.0,99.37,250119.23,1
+ORD-123278,2022-10-31,CUST-83501,USA,North America,Audio,Bluetooth Speakers,4.0,33.3,186.466,51.282,0.28,Bronze,Small Business,False,2.0,186.47,373690.81,1
+ORD-220991,2022-11-06,CUST-67663,UK,Europe,Mobile,Smartphones,3.0,426.24,1790.194,358.036,0.2,Gold,Consumer,False,0.0,1790.19,250119.23,1
+ORD-204939,2022-11-08,CUST-35403,USA,North America,Computing,Laptops,2.0,1913.94,5359.032,884.24,0.16,Gold,Consumer,False,1.0,5359.03,373690.81,1
+ORD-143466,2022-11-08,CUST-91105,Canada,North America,Audio,Bluetooth Speakers,4.0,76.29,427.224,117.488,0.28,Bronze,Consumer,False,0.0,427.22,373690.81,1
+ORD-165730,2022-11-09,CUST-38155,USA,North America,Computing,Tablets,2.0,37.22,104.216,17.191999999999997,0.16,Bronze,Consumer,False,3.0,104.22,373690.81,1
+ORD-104335,2022-11-16,CUST-71044,Canada,North America,Audio,Earbuds,4.0,56.81,318.122,87.486,0.28,Bronze,Consumer,False,0.0,318.12,373690.81,1
+ORD-149880,2022-11-17,CUST-56305,France,Europe,Computing,Tablets,2.0,64.72,181.23,27.188,0.15,Bronze,Consumer,False,2.0,181.23,250119.23,1
+ORD-106059,2022-11-17,CUST-73509,USA,North America,Accessories,Batteries,4.0,42.91,240.296,105.728,0.44,Bronze,Consumer,False,-1.0,240.3,373690.81,1
+ORD-222904,2022-11-18,CUST-46690,Mexico,Latin America,Mobile,Phone Cases,4.0,60.67,339.73799999999994,67.942,0.2,Bronze,Small Business,False,1.0,339.74,32549.43,1
+ORD-129909,2022-11-23,CUST-36641,USA,North America,Audio,Wireless Headphones,1.0,274.36,384.104,105.63,0.28,Bronze,Small Business,True,2.0,384.1,373690.81,1
+ORD-247676,2022-11-29,CUST-99871,USA,North America,Mobile,Smart Watches,4.0,30.35,169.946,37.394,0.22,Bronze,Consumer,False,-1.0,169.95,373690.81,1
+ORD-151373,2022-12-03,CUST-88315,France,Europe,Computing,Laptops,3.0,959.16,4028.472,604.2679999999999,0.15,Gold,Consumer,False,3.0,4028.47,250119.23,1
+ORD-131258,2022-12-04,CUST-13828,Thailand,Southeast Asia,Accessories,Cables,4.0,54.65,306.068,122.43,0.4,Bronze,Consumer,False,0.0,306.07,70281.44,1
+ORD-199833,2022-12-04,CUST-75347,USA,North America,Computing,Monitors,5.0,76.63,536.396,88.508,0.17,Silver,Consumer,False,-1.0,536.4,373690.81,1
+ORD-171201,2022-12-05,CUST-36358,Canada,North America,Audio,Earbuds,2.0,30.43,85.204,23.436,0.28,Bronze,Consumer,False,-1.0,85.2,373690.81,1
+ORD-157927,2022-12-09,CUST-27640,Canada,North America,Mobile,Chargers,3.0,71.19,298.998,65.786,0.22,Bronze,Consumer,False,3.0,299.0,373690.81,1
+ORD-108693,2022-12-12,CUST-92318,Canada,North America,Accessories,Adapters,2.0,26.84,75.13799999999999,33.068,0.44,Bronze,Small Business,False,-1.0,75.14,373690.81,1
+ORD-243508,2022-12-17,CUST-59230,Malaysia,Southeast Asia,Mobile,Smartphones,3.0,323.14,1357.188,271.432,0.2,Gold,Small Business,False,-1.0,1357.19,70281.44,1
+ORD-219467,2022-12-20,CUST-43254,Netherlands,Europe,Accessories,Adapters,2.0,22.25,62.3,24.92,0.4,Bronze,Small Business,False,-1.0,62.3,250119.23,1
+ORD-179605,2022-12-25,CUST-37963,Malaysia,Southeast Asia,Mobile,Chargers,5.0,78.26,547.848,109.564,0.2,Silver,Consumer,False,1.0,547.85,70281.44,1
+ORD-125013,2022-12-27,CUST-65932,France,Europe,Mobile,Phone Cases,2.0,47.14,131.97799999999998,26.39,0.2,Bronze,Enterprise,False,0.0,131.98,250119.23,1
+ORD-211636,2022-12-29,CUST-56770,UK,Europe,Computing,Tablets,1.0,91.37,127.918,19.18,0.15,Bronze,Consumer,False,3.0,127.92,250119.23,1
+ORD-151212,2022-12-29,CUST-55519,USA,North America,Mobile,Phone Cases,2.0,39.7,111.146,24.458,0.22,Bronze,Education,False,0.0,111.15,373690.81,1
+ORD-238987,2023-01-05,CUST-55897,Canada,North America,Computing,Laptops,6.0,732.71,7034.0160000000005,1160.608,0.16,Gold,Enterprise,False,-1.0,7034.02,373690.81,1
+ORD-177182,2023-01-05,CUST-75617,Vietnam,Southeast Asia,Audio,Soundbars,3.0,24.41,117.152,29.296,0.25,Bronze,Consumer,False,2.0,117.15,70281.44,1
+ORD-131813,2023-01-06,CUST-18976,Brazil,South America,Home,Cameras,5.0,34.86,278.896,83.664,0.3,Bronze,Consumer,False,0.0,278.9,9366.88,1
+ORD-129353,2023-01-07,CUST-88633,UK,Europe,Home,Cameras,2.0,38.17,122.128,36.64,0.3,Bronze,Consumer,False,1.0,122.13,250119.23,1
+ORD-196353,2023-01-07,CUST-91738,USA,North America,Computing,Laptops,2.0,1242.4,3975.68,655.984,0.16,Gold,Consumer,False,0.0,3975.68,373690.81,1
+ORD-167265,2023-01-10,CUST-99463,France,Europe,Audio,Soundbars,4.0,35.34,226.17600000000004,56.54400000000001,0.25,Bronze,Consumer,False,3.0,226.18,250119.23,1
+ORD-222223,2023-01-11,CUST-20190,Germany,Europe,Home,Cameras,3.0,63.5,304.816,100.592,0.33,Bronze,Consumer,False,3.0,304.82,250119.23,1
+ORD-213590,2023-01-14,CUST-47172,Canada,North America,Accessories,Stands,1.0,92.34,147.744,65.00800000000001,0.44,Bronze,Consumer,False,3.0,147.74,373690.81,1
+ORD-100923,2023-01-15,CUST-78426,Singapore,Southeast Asia,Audio,Earbuds,3.0,70.76,339.648,84.912,0.25,Bronze,Consumer,False,0.0,339.65,70281.44,1
+ORD-205028,2023-01-16,CUST-66579,Canada,North America,Home,Cameras,2.0,81.02,259.28000000000003,85.568,0.33,Bronze,Consumer,False,3.0,259.28,373690.81,1
+ORD-144768,2023-01-18,CUST-26204,UAE,Middle East,Accessories,Batteries,3.0,85.25,409.2000000000001,163.68,0.4,Bronze,Consumer,False,2.0,409.2,12357.53,1
+ORD-113858,2023-01-21,CUST-53700,Canada,North America,Mobile,Chargers,2.0,42.92,137.36,30.224000000000004,0.22,Bronze,Small Business,False,1.0,137.36,373690.81,1
+ORD-205166,2023-01-24,CUST-12339,UAE,Middle East,Home,Gaming Consoles,2.0,85.59,273.904,82.176,0.3,Bronze,Consumer,False,0.0,273.9,12357.53,1
+ORD-208568,2023-01-28,CUST-82644,USA,North America,Computing,Tablets,4.0,23.1,147.84,24.4,0.17,Bronze,Enterprise,False,-1.0,147.84,373690.81,1
+ORD-131465,2023-01-31,CUST-12820,Vietnam,Southeast Asia,Audio,Earbuds,2.0,74.98,239.92,59.98400000000001,0.25,Bronze,Consumer,False,3.0,239.92,70281.44,1
+ORD-117023,2023-01-31,CUST-19769,USA,North America,Computing,Desktop Computers,5.0,90.05,720.368,118.86400000000002,0.17,Silver,Consumer,True,3.0,720.37,373690.81,1
+ORD-170973,2023-02-01,CUST-79144,Germany,Europe,Mobile,Phone Cases,3.0,91.53,439.328,96.656,0.22,Bronze,Consumer,False,1.0,439.33,250119.23,1
+ORD-191254,2023-02-09,CUST-48329,Mexico,Latin America,Accessories,Cables,3.0,53.46,256.624,102.64,0.4,Bronze,Enterprise,False,1.0,256.62,32549.43,1
+ORD-130282,2023-02-10,CUST-95667,UK,Europe,Home,Cameras,1.0,39.9,63.84,19.152,0.3,Bronze,Consumer,False,0.0,63.84,250119.23,1
+ORD-137184,2023-02-11,CUST-28211,Italy,Europe,Accessories,Adapters,3.0,20.72,99.44,39.776,0.4,Bronze,Education,False,-1.0,99.44,250119.23,1
+ORD-161985,2023-02-15,CUST-61637,Germany,Europe,Home,Cameras,3.0,45.17,216.816,71.552,0.33,Bronze,Consumer,False,0.0,216.82,250119.23,1
+ORD-105241,2023-02-22,CUST-43249,UK,Europe,Computing,Laptops,3.0,893.63,4289.408,643.408,0.15,Gold,Consumer,False,-1.0,4289.41,250119.23,1
+ORD-170329,2023-02-23,CUST-48183,USA,North America,Audio,Wireless Headphones,3.0,102.28,490.944,135.008,0.27,Bronze,Consumer,False,-1.0,490.94,373690.81,1
+ORD-126153,2023-02-27,CUST-98016,France,Europe,Audio,Soundbars,4.0,32.26,206.496,51.616,0.25,Bronze,Consumer,False,2.0,206.5,250119.23,1
+ORD-167686,2023-03-02,CUST-78887,USA,North America,Home,TVs,1.0,2135.13,3416.2080000000005,1127.344,0.33,Gold,Consumer,False,-1.0,3416.21,373690.81,1
+ORD-196196,2023-03-02,CUST-38357,Germany,Europe,Accessories,Cables,5.0,50.9,407.168,179.15200000000002,0.44,Bronze,Consumer,False,1.0,407.17,250119.23,1
+ORD-164768,2023-03-04,CUST-27759,USA,North America,Computing,Desktop Computers,2.0,46.36,148.352,24.480000000000004,0.17,Bronze,Consumer,False,-1.0,148.35,373690.81,1
+ORD-100803,2023-03-06,CUST-18263,Canada,North America,Home,Cameras,4.0,86.44,553.232,182.576,0.33,Silver,Consumer,False,3.0,553.23,373690.81,1
+ORD-215061,2023-03-07,CUST-21229,Canada,North America,Audio,Bluetooth Speakers,1.0,20.19,32.304,8.88,0.27,Bronze,Consumer,False,3.0,32.3,373690.81,1
+ORD-223500,2023-03-07,CUST-76122,France,Europe,Home,Cameras,2.0,69.18,221.392,66.416,0.3,Bronze,Consumer,False,1.0,221.39,250119.23,1
+ORD-118048,2023-03-08,CUST-54703,Australia,Oceania,Computing,Laptops,5.0,514.37,4114.992,617.248,0.15,Gold,Consumer,False,3.0,4114.99,32044.77,1
+ORD-162851,2023-03-08,CUST-64165,USA,North America,Computing,Desktop Computers,2.0,39.86,127.552,21.040000000000003,0.16,Bronze,Consumer,False,3.0,127.55,373690.81,1
+ORD-104272,2023-03-11,CUST-30570,Netherlands,Europe,Home,Gaming Consoles,4.0,72.08,461.2960000000001,138.384,0.3,Bronze,Consumer,False,1.0,461.3,250119.23,1
+ORD-108959,2023-03-19,CUST-19673,USA,North America,Accessories,Batteries,5.0,40.47,323.79200000000003,142.46400000000003,0.44,Bronze,Consumer,False,3.0,323.79,373690.81,1
+ORD-219866,2023-03-22,CUST-99329,UK,Europe,Home,Smart Home Devices,2.0,123.42,394.944,118.48,0.3,Bronze,Small Business,False,1.0,394.94,250119.23,1
+ORD-173883,2023-03-24,CUST-13227,USA,North America,Computing,Monitors,2.0,68.46,219.072,36.144,0.16,Bronze,Consumer,False,1.0,219.07,373690.81,1
+ORD-230090,2023-03-25,CUST-78241,UAE,Middle East,Audio,Wireless Headphones,3.0,298.05,1430.624,357.664,0.25,Gold,Consumer,False,1.0,1430.62,12357.53,1
+ORD-143440,2023-03-28,CUST-84141,USA,North America,Accessories,Adapters,2.0,56.82,181.824,80.0,0.44,Bronze,Consumer,False,2.0,181.82,373690.81,1
+ORD-179055,2023-03-29,CUST-61058,USA,North America,Home,Smart Home Devices,5.0,427.48,3419.856,1128.544,0.33,Gold,Consumer,False,0.0,3419.86,373690.81,1
+ORD-137032,2023-03-31,CUST-12112,USA,North America,Home,Cameras,3.0,22.94,110.128,36.336000000000006,0.33,Bronze,Consumer,False,0.0,110.13,373690.81,1
+ORD-170020,2023-04-03,CUST-48909,Canada,North America,Mobile,Smart Watches,4.0,43.06,275.6,60.64,0.22,Bronze,Consumer,False,1.0,275.6,373690.81,1
+ORD-247004,2023-04-04,CUST-16296,Germany,Europe,Audio,Wireless Headphones,2.0,165.56,529.808,145.696,0.27,Silver,Small Business,False,-1.0,529.81,250119.23,1
+ORD-146672,2023-04-06,CUST-16964,Netherlands,Europe,Accessories,Adapters,3.0,99.36,476.944,190.76800000000003,0.4,Bronze,Consumer,False,2.0,476.94,250119.23,1
+ORD-175576,2023-04-06,CUST-17307,Thailand,Southeast Asia,Audio,Soundbars,4.0,38.2,244.464,61.120000000000005,0.25,Bronze,Consumer,False,1.0,244.46,70281.44,1
+ORD-180798,2023-04-06,CUST-78384,Germany,Europe,Computing,Tablets,1.0,50.41,80.656,13.312,0.17,Bronze,Consumer,False,1.0,80.66,250119.23,1
+ORD-240994,2023-04-13,CUST-90199,UK,Europe,Computing,Monitors,4.0,32.94,210.816,31.616000000000003,0.15,Bronze,Consumer,False,2.0,210.82,250119.23,1
+ORD-224026,2023-04-15,CUST-85228,China,Asia,Audio,Wireless Headphones,5.0,117.92,943.392,235.856,0.25,Silver,Consumer,False,2.0,943.39,56747.87,1
+ORD-237402,2023-04-16,CUST-90256,Germany,Europe,Mobile,Chargers,2.0,59.02,188.88,41.552,0.22,Bronze,Consumer,False,-1.0,188.88,250119.23,1
+ORD-157071,2023-04-20,CUST-25134,Japan,Asia,Accessories,Stands,4.0,37.61,240.704,96.288,0.4,Bronze,Education,False,0.0,240.7,56747.87,1
+ORD-199803,2023-04-23,CUST-57667,Italy,Europe,Computing,Laptops,3.0,1176.8,5648.624,847.2959999999999,0.15,Gold,Consumer,False,2.0,5648.62,250119.23,1
+ORD-102495,2023-04-23,CUST-30273,Japan,Asia,Mobile,Chargers,3.0,56.13,269.424,53.888000000000005,0.2,Bronze,Small Business,False,0.0,269.42,56747.87,1
+ORD-173893,2023-04-23,CUST-79298,USA,North America,Audio,Earbuds,4.0,23.34,149.36,41.072,0.27,Bronze,Consumer,False,3.0,149.36,373690.81,1
+ORD-106256,2023-04-23,CUST-76842,China,Asia,Accessories,Batteries,1.0,71.28,114.048,45.61600000000001,0.4,Bronze,Consumer,False,1.0,114.05,56747.87,1
+ORD-216768,2023-04-24,CUST-12762,USA,North America,Audio,Bluetooth Speakers,5.0,69.49,555.9520000000001,152.88,0.27,Silver,Consumer,False,2.0,555.95,373690.81,1
+ORD-201068,2023-04-25,CUST-98269,Canada,North America,Audio,Soundbars,1.0,34.67,55.47200000000001,15.248,0.27,Bronze,Small Business,True,3.0,55.47,373690.81,1
+ORD-248456,2023-04-27,CUST-45798,Japan,Asia,Home,Cameras,3.0,73.28,351.72800000000007,105.52,0.3,Bronze,Education,False,2.0,351.73,56747.87,1
+ORD-100260,2023-04-28,CUST-92946,Germany,Europe,Accessories,Cables,2.0,28.25,90.416,39.776,0.44,Bronze,Consumer,False,0.0,90.42,250119.23,1
+ORD-116107,2023-05-01,CUST-26188,Canada,North America,Mobile,Chargers,2.0,95.64,306.048,67.328,0.22,Bronze,Consumer,True,2.0,306.05,373690.81,1
+ORD-107024,2023-05-02,CUST-37292,USA,North America,Audio,Soundbars,3.0,72.76,349.264,96.048,0.28,Bronze,Consumer,False,0.0,349.26,373690.81,1
+ORD-183409,2023-05-03,CUST-29498,Mexico,Latin America,Mobile,Smartphones,4.0,920.68,5892.32,1178.464,0.2,Gold,Consumer,False,1.0,5892.32,32549.43,1
+ORD-117169,2023-05-05,CUST-54752,USA,North America,Mobile,Smart Watches,5.0,85.9,687.216,151.184,0.22,Silver,Consumer,False,3.0,687.22,373690.81,1
+ORD-169357,2023-05-06,CUST-61364,India,South Asia,Home,TVs,2.0,2180.16,6976.512,2092.96,0.3,Gold,Consumer,True,-1.0,6976.51,27200.41,1
+ORD-186577,2023-05-06,CUST-17496,UK,Europe,Home,Cameras,1.0,44.45,71.12,21.344,0.3,Bronze,Consumer,False,-1.0,71.12,250119.23,1
+ORD-182449,2023-05-06,CUST-17647,UK,Europe,Home,Cameras,3.0,83.6,401.2960000000001,120.384,0.3,Bronze,Consumer,False,3.0,401.3,250119.23,1
+ORD-249072,2023-05-07,CUST-90500,Germany,Europe,Mobile,Phone Cases,3.0,22.47,107.84000000000002,23.728,0.22,Bronze,Consumer,False,0.0,107.84,250119.23,1
+ORD-156935,2023-05-11,CUST-23308,USA,North America,Home,Smart Home Devices,2.0,256.16,819.7120000000001,270.512,0.33,Silver,Small Business,False,-1.0,819.71,373690.81,1
+ORD-162199,2023-05-12,CUST-93761,Spain,Europe,Mobile,Smart Watches,1.0,57.44,91.904,18.384,0.2,Bronze,Consumer,False,3.0,91.9,250119.23,1
+ORD-155708,2023-05-14,CUST-87291,Canada,North America,Mobile,Smart Watches,3.0,28.91,138.768,30.528,0.22,Bronze,Consumer,False,1.0,138.77,373690.81,1
+ORD-145861,2023-05-14,CUST-37095,Germany,Europe,Computing,Desktop Computers,1.0,80.21,128.33599999999998,21.168000000000003,0.16,Bronze,Consumer,False,1.0,128.34,250119.23,1
+ORD-244448,2023-05-23,CUST-32333,France,Europe,Accessories,Stands,5.0,80.73,645.8560000000001,258.336,0.4,Silver,Enterprise,False,0.0,645.86,250119.23,1
+ORD-120182,2023-05-24,CUST-24952,USA,North America,Audio,Soundbars,4.0,34.77,222.512,61.184000000000005,0.27,Bronze,Consumer,False,-1.0,222.51,373690.81,1
+ORD-174827,2023-05-25,CUST-20231,Netherlands,Europe,Audio,Soundbars,2.0,33.73,107.952,26.992000000000004,0.25,Bronze,Enterprise,False,1.0,107.95,250119.23,1
+ORD-142027,2023-05-26,CUST-78547,France,Europe,Mobile,Smartphones,1.0,638.53,1021.648,204.336,0.2,Gold,Enterprise,False,-1.0,1021.65,250119.23,1
+ORD-235291,2023-06-02,CUST-47964,Canada,North America,Computing,Laptops,5.0,570.49,4563.888,753.04,0.16,Gold,Consumer,False,1.0,4563.89,373690.81,1
+ORD-121362,2023-06-06,CUST-78834,Italy,Europe,Audio,Bluetooth Speakers,3.0,42.7,204.944,51.232000000000006,0.25,Bronze,Small Business,False,3.0,204.94,250119.23,1
+ORD-119141,2023-06-07,CUST-33963,USA,North America,Accessories,Batteries,2.0,23.87,76.384,33.6,0.44,Bronze,Consumer,False,1.0,76.38,373690.81,1
+ORD-115983,2023-06-08,CUST-72022,UK,Europe,Mobile,Chargers,2.0,52.33,167.45600000000002,33.488,0.2,Bronze,Consumer,False,-1.0,167.46,250119.23,1
+ORD-199005,2023-06-09,CUST-82682,Mexico,Latin America,Home,Cameras,3.0,22.22,106.656,32.0,0.3,Bronze,Consumer,False,-1.0,106.66,32549.43,1
+ORD-147167,2023-06-10,CUST-42964,UK,Europe,Computing,Monitors,4.0,77.06,493.184,73.98400000000001,0.15,Bronze,Consumer,False,3.0,493.18,250119.23,1
+ORD-226477,2023-06-11,CUST-46525,USA,North America,Audio,Bluetooth Speakers,2.0,95.99,307.184,84.48,0.28,Bronze,Consumer,False,3.0,307.18,373690.81,1
+ORD-209509,2023-06-12,CUST-98495,Canada,North America,Audio,Bluetooth Speakers,4.0,46.99,300.752,82.70400000000001,0.27,Bronze,Consumer,False,3.0,300.75,373690.81,1
+ORD-141759,2023-06-12,CUST-93012,Canada,North America,Mobile,Phone Cases,2.0,70.6,225.92,49.696,0.22,Bronze,Enterprise,True,2.0,225.92,373690.81,1
+ORD-138758,2023-06-16,CUST-17668,USA,North America,Accessories,Batteries,2.0,61.95,198.24,87.21600000000001,0.44,Bronze,Consumer,False,-1.0,198.24,373690.81,1
+ORD-145445,2023-06-16,CUST-87875,Canada,North America,Audio,Bluetooth Speakers,5.0,75.19,601.536,165.424,0.28,Silver,Consumer,False,-1.0,601.54,373690.81,1
+ORD-143052,2023-06-16,CUST-95720,Canada,North America,Mobile,Smart Watches,4.0,75.04,480.2560000000001,105.648,0.22,Bronze,Consumer,False,0.0,480.26,373690.81,1
+ORD-165404,2023-06-18,CUST-45584,Spain,Europe,Audio,Earbuds,3.0,32.92,158.0,39.504000000000005,0.25,Bronze,Consumer,False,3.0,158.0,250119.23,1
+ORD-188375,2023-06-20,CUST-47806,USA,North America,Accessories,Cables,3.0,23.85,114.48,50.368,0.44,Bronze,Consumer,False,-1.0,114.48,373690.81,1
+ORD-179927,2023-06-21,CUST-62068,Australia,Oceania,Mobile,Phone Cases,4.0,61.81,395.6,79.12,0.2,Bronze,Consumer,False,0.0,395.6,32044.77,1
+ORD-217364,2023-06-21,CUST-77329,Canada,North America,Home,Smart Home Devices,4.0,442.32,2830.8320000000003,934.176,0.33,Gold,Consumer,False,2.0,2830.83,373690.81,1
+ORD-186630,2023-06-21,CUST-30208,USA,North America,Accessories,Cables,3.0,74.33,356.78400000000005,156.976,0.44,Bronze,Consumer,False,3.0,356.78,373690.81,1
+ORD-130154,2023-06-23,CUST-53882,USA,North America,Audio,Soundbars,4.0,68.39,437.68000000000006,120.368,0.28,Bronze,Enterprise,False,-1.0,437.68,373690.81,1
+ORD-151010,2023-06-27,CUST-85667,India,South Asia,Mobile,Chargers,4.0,67.03,428.992,85.792,0.2,Bronze,Consumer,False,3.0,428.99,27200.41,1
